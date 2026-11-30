@@ -47,19 +47,19 @@
   "type": "module",
   "devDependencies": {
     "@solid-design-system/versioning": "workspace:^",
-    "@tailwindcss/postcss": "^4.3.2",
-    "autoprefixer": "^10.6.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "autoprefixer": "^10.6.2",
     "command-line-args": "^6.0.2",
-    "cssnano": "^9.0.4",
-    "del": "^8.0.1",
+    "cssnano": "^9.9.0",
+    "del": "^9.0.1",
     "globby": "^16.2.4",
-    "ora": "^9.4.1",
+    "ora": "^10.0.0",
     "picocolors": "^1.1.1",
     "plop": "^4.0.5",
-    "postcss": "^8.5.28",
+    "postcss": "^8.5.32",
     "postcss-cli": "^12.0.0",
-    "postcss-nested": "^8.0.1",
-    "prettier": "^3.9.7",
-    "tailwindcss": "^4.3.2"
+    "postcss-nested": "^9.0.1",
+    "prettier": "^3.9.10",
+    "tailwindcss": "^4.3.5"
   }
 }

@@ -46,14 +46,14 @@
   "license": "MIT",
   "devDependencies": {
     "@figma-export/types": "^6.4.1",
-    "@figma/rest-api-spec": "^0.42.0",
-    "@tamtamchik/json-deep-sort": "^1.5.0",
+    "@figma/rest-api-spec": "^0.47.0",
+    "@tamtamchik/json-deep-sort": "^1.5.1",
     "@tokens-studio/sd-transforms": "^2.0.3",
-    "dotenv": "^17.4.2",
-    "ora": "^9.4.1",
+    "dotenv": "^18.0.10",
+    "ora": "^10.0.0",
     "picocolors": "^1.1.1",
-    "style-dictionary": "^5.5.3",
-    "tailwindcss": "^4.3.2",
+    "style-dictionary": "^5.8.0",
+    "tailwindcss": "^4.3.5",
     "tailwindcss-export-config": "^4.1.0"
   },
   "readme": "README.md"

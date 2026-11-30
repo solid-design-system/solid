@@ -5608,7 +5608,7 @@
         }
       },
       "sd-navigation-item": {
-        "-default": {
+        "--default": {
           "color": {
             "text": {
               "description": "Default icon color ",
@@ -9329,7 +9329,7 @@
         }
       },
       "sd-navigation-item": {
-        "-default": {
+        "--default": {
           "color": {
             "text": {
               "description": "Default icon color ",
@@ -13050,7 +13050,7 @@
         }
       },
       "sd-navigation-item": {
-        "-default": {
+        "--default": {
           "color": {
             "text": {
               "description": "Default icon color ",
@@ -16771,7 +16771,7 @@
         }
       },
       "sd-navigation-item": {
-        "-default": {
+        "--default": {
           "color": {
             "text": {
               "description": "Default icon color ",
@@ -20492,7 +20492,7 @@
         }
       },
       "sd-navigation-item": {
-        "-default": {
+        "--default": {
           "color": {
             "text": {
               "description": "Default icon color ",
