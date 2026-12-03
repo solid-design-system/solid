@@ -1441,13 +1441,8 @@
   },
   {
     "technicalId": "paddle",
-    "displayNameDe": "Paddle",
+    "displayNameDe": "Padel",
     "tags": ["Paddle", "Tennis", "Sport"]
-  },
-  {
-    "technicalId": "paddle",
-    "displayNameDe": "Paddle",
-    "tags": ["Sport", "Tennis", "Paddle"]
   },
   {
     "technicalId": "weight-euro-arrow-left",
@@ -2260,14 +2255,14 @@
     "tags": ["partnerschaftliches Unternehmen", "Vertragsabschluss", "Partnerschaft", "Partner"]
   },
   {
-    "technicalId": "person-mountain-goal",
-    "displayNameDe": "Person Berg/Ziel",
-    "tags": ["ZS-Campus", "Zukunftsschmiede", "Persönliche Wirksamkeit"]
-  },
-  {
     "technicalId": "group-presentation",
     "displayNameDe": "Gruppe Vorstellung",
     "tags": ["Präsentation", "Vorstellung", "Vorstellungsrunde", "Vortrag"]
+  },
+  {
+    "technicalId": "person-mountain-goal",
+    "displayNameDe": "Person Berg/Ziel",
+    "tags": ["ZS-Campus", "Zukunftsschmiede", "Persönliche Wirksamkeit"]
   },
   {
     "technicalId": "group-speech-bubble",

@@ -1,4 +1,4 @@
-Use the `useTags` attribute to display selected options as tags using the `sd-tag` component.
+Use the `useTags` attribute to display selected options as tags using the `sd-tag` component. The `floating-label` variant should always be combined with `sm` tags.
 **Hint:** It requires the `multiple` attribute to be set.
 
 ```html
