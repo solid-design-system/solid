@@ -109,6 +109,12 @@ test('maps allowlists, automatically skips incomplete collections and includes c
   const theme = fixture();
   theme[0].name = `${prefixes.system}calendar/set=UNKNOWN`;
   assert.throws(() => selectAssets(theme), /Unknown theme/);
+  const ignored = [
+    ...fixture(),
+    { id: 'calendar-PSD-false', name: `${prefixes.system}calendar/inverted=false--set=PSD` },
+    { id: 'coins-PSD', name: `${prefixes.content}coins/set=PSD` }
+  ];
+  assert.deepEqual(selectAssets(ignored, 'all'), selectAssets(fixture(), 'all'));
   assert.equal(
     selectAssets(
       fixture().filter(asset => asset.name.includes('set=UI')),
@@ -132,6 +138,9 @@ test('maps allowlists, automatically skips incomplete collections and includes c
     'celum'
   );
   assert(celum.every(asset => asset.path.startsWith('celum/')));
+  assert(celum.some(asset => asset.path === 'celum/vb/system/chevron-small-left.svg'));
+  assert(celum.some(asset => asset.path === 'celum/vb/internal/chevron-sm-left.svg'));
+  assert(!celum.some(asset => asset.path === 'celum/vb/system/chevron-sm-left.svg'));
   assert.throws(() => selectAssets(fixture(), 'unknown'), /Unknown export target/);
 });
 

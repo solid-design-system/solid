@@ -13,9 +13,11 @@ import {
   pageId,
   pageName,
   figmaThemeToFolder,
+  ignoredFigmaThemes,
   figmaPrefixToCategory,
   internalNames,
   figmaInternalToCode,
+  figmaSystemToCelum,
   figmaStatusToCode
 } from './config.js';
 
@@ -45,7 +47,8 @@ export function selectAssets(exported, target = 'all', skippedCollections = []) 
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(name)) throw new Error(`Unsafe icon name: ${name}`);
     const codeName = figmaInternalToCode[name] ?? name;
     const internalName = category === 'system' && internalNames.includes(codeName) ? codeName : undefined;
-    if (internalName) requiredInternal.add(`system/${name}`);
+    const celumName = category === 'system' ? (figmaSystemToCelum[name] ?? name) : name;
+    if (internalName) requiredInternal.add(`system/${celumName}`);
     if (target === 'bundled' && category === 'system' && !internalName) continue;
     const properties = Object.fromEntries(
       asset.name
@@ -62,6 +65,7 @@ export function selectAssets(exported, target = 'all', skippedCollections = []) 
     ) {
       throw new Error(`Unexpected variant property: ${asset.name}`);
     }
+    if (ignoredFigmaThemes.includes(properties.set)) continue;
     if (!['UI', ...Object.keys(figmaThemeToFolder)].includes(properties.set))
       throw new Error(`Unknown theme: ${properties.set}`);
     if (properties.inverted && !['false', 'true'].includes(properties.inverted))
@@ -74,11 +78,11 @@ export function selectAssets(exported, target = 'all', skippedCollections = []) 
       }
       continue;
     }
-    catalog.set(`${category}/${name}`, collection);
+    catalog.set(`${category}/${celumName}`, collection);
     if (properties.inverted === 'true') continue;
     const folder = figmaThemeToFolder[properties.set];
     if (folder) {
-      add(asset, `celum/${folder}/${category}/${name}.svg`);
+      add(asset, `celum/${folder}/${category}/${celumName}.svg`);
       if (internalName) add(asset, `celum/${folder}/internal/${internalName}.svg`);
     } else if (internalName) {
       add(asset, `bundled/_internal/${internalName}.svg`);

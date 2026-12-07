@@ -16,6 +16,12 @@ export const pageName = 'Theming Icons and Assets';
 export const figmaThemeToFolder = { VB: 'vb', BB: 'bbbank', SP: 'sparda' };
 
 /**
+ * Figma `set` variant values that exist in the file but are not exported yet (no CELUM folder).
+ * Their variants are skipped instead of failing the export; any other unknown value still throws.
+ */
+export const ignoredFigmaThemes = ['PSD'];
+
+/**
  * Keys: exact Figma component-set name prefixes. Values: code categories.
  * Example: `theming/content-icons/image` becomes category `content` with icon name `image`.
  */
@@ -66,6 +72,15 @@ export const internalNames = [
  * Public system exports keep the Figma name; names not listed here match directly.
  */
 export const figmaInternalToCode = { warning: 'risk' };
+
+/**
+ * Figma system-icon suffix (key) -> CELUM `system` filename (value), where CELUM uses another name.
+ * Only the public `system` folder is renamed; `_internal` keeps its runtime name (`chevron-sm-*`).
+ */
+export const figmaSystemToCelum = {
+  'chevron-sm-left': 'chevron-small-left',
+  'chevron-sm-right': 'chevron-small-right'
+};
 
 /**
  * Figma status-icon suffix (key) -> runtime `sd-status-assets` name (value).
