@@ -13,6 +13,7 @@ import {
   pageId,
   pageName,
   figmaThemeToFolder,
+  ignoredFigmaThemes,
   figmaPrefixToCategory,
   internalNames,
   figmaInternalToCode,
@@ -62,6 +63,7 @@ export function selectAssets(exported, target = 'all', skippedCollections = []) 
     ) {
       throw new Error(`Unexpected variant property: ${asset.name}`);
     }
+    if (ignoredFigmaThemes.includes(properties.set)) continue;
     if (!['UI', ...Object.keys(figmaThemeToFolder)].includes(properties.set))
       throw new Error(`Unknown theme: ${properties.set}`);
     if (properties.inverted && !['false', 'true'].includes(properties.inverted))

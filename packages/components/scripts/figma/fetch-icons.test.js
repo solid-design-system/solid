@@ -109,6 +109,12 @@ test('maps allowlists, automatically skips incomplete collections and includes c
   const theme = fixture();
   theme[0].name = `${prefixes.system}calendar/set=UNKNOWN`;
   assert.throws(() => selectAssets(theme), /Unknown theme/);
+  const ignored = [
+    ...fixture(),
+    { id: 'calendar-PSD-false', name: `${prefixes.system}calendar/inverted=false--set=PSD` },
+    { id: 'coins-PSD', name: `${prefixes.content}coins/set=PSD` }
+  ];
+  assert.deepEqual(selectAssets(ignored, 'all'), selectAssets(fixture(), 'all'));
   assert.equal(
     selectAssets(
       fixture().filter(asset => asset.name.includes('set=UI')),

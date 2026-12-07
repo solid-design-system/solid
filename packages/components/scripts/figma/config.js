@@ -16,6 +16,12 @@ export const pageName = 'Theming Icons and Assets';
 export const figmaThemeToFolder = { VB: 'vb', BB: 'bbbank', SP: 'sparda' };
 
 /**
+ * Figma `set` variant values that exist in the file but are not exported yet (no CELUM folder).
+ * Their variants are skipped instead of failing the export; any other unknown value still throws.
+ */
+export const ignoredFigmaThemes = ['PSD'];
+
+/**
  * Keys: exact Figma component-set name prefixes. Values: code categories.
  * Example: `theming/content-icons/image` becomes category `content` with icon name `image`.
  */
