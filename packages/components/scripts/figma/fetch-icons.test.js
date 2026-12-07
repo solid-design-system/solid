@@ -138,6 +138,9 @@ test('maps allowlists, automatically skips incomplete collections and includes c
     'celum'
   );
   assert(celum.every(asset => asset.path.startsWith('celum/')));
+  assert(celum.some(asset => asset.path === 'celum/vb/system/chevron-small-left.svg'));
+  assert(celum.some(asset => asset.path === 'celum/vb/internal/chevron-sm-left.svg'));
+  assert(!celum.some(asset => asset.path === 'celum/vb/system/chevron-sm-left.svg'));
   assert.throws(() => selectAssets(fixture(), 'unknown'), /Unknown export target/);
 });
 

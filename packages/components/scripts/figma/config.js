@@ -74,6 +74,15 @@ export const internalNames = [
 export const figmaInternalToCode = { warning: 'risk' };
 
 /**
+ * Figma system-icon suffix (key) -> CELUM `system` filename (value), where CELUM uses another name.
+ * Only the public `system` folder is renamed; `_internal` keeps its runtime name (`chevron-sm-*`).
+ */
+export const figmaSystemToCelum = {
+  'chevron-sm-left': 'chevron-small-left',
+  'chevron-sm-right': 'chevron-small-right'
+};
+
+/**
  * Figma status-icon suffix (key) -> runtime `sd-status-assets` name (value).
  * Maps every required status icon, not just exceptions: `theming/status-icons/check`
  * in Figma becomes `status-check` in code and `status-check.svg` in the bundled export.
