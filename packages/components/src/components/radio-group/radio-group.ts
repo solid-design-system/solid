@@ -43,6 +43,7 @@ import type SdRadioButton from '../../components/radio-button/radio-button';
  * @cssproperty --sd-radio-button-group-border-radius - The border radius for radio button groups.
  * @cssproperty --sd-radio-button-group-border-width - The border width for radio button groups.
  * @cssproperty --sd-radio-button-group-padding - The padding for radio button groups.
+ * @cssproperty --sd-radio-button-group-color-border - The border color for radio button groups.
  */
 
 @customElement('sd-radio-group')
@@ -466,7 +467,7 @@ export default class SdRadioGroup extends SolidElement implements SolidFormContr
             this.hasButtonGroup
               ? html`
                   <sd-button-group
-                    class="border border-primary sd-radio-button-group-border-radius sd-radio-button-group-border-width sd-radio-button-group-padding"
+                    class="border sd-radio-button-group-color-border sd-radio-button-group-border-radius sd-radio-button-group-border-width sd-radio-button-group-padding"
                     part="button-group"
                     exportparts="base:button-group__base"
                     role="presentation"

@@ -970,6 +970,10 @@
  border-width: var(--sd-radio-button-group-border-width, 0.0625rem);
 }
 
+@utility sd-radio-button-group-color-border {
+  border-color: rgba(var(--sd-radio-button-group-color-border, 0 53 142));
+}
+
 @utility sd-radio-button-group-padding {
  padding: var(--sd-radio-button-group-padding, 0);
 }

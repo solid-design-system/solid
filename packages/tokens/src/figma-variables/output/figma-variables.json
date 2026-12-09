@@ -3004,6 +3004,11 @@
               "type": "color",
               "value": "{ui-light.utilities.color.neutral.600}"
             },
+            "700": {
+              "description": "Default border color. \nUsed for sd-divider, teaser, table cell, ... sd-container,",
+              "type": "color",
+              "value": "{ui-light.utilities.color.neutral.700}"
+            },
             "800": {
               "description": "Used for form fields, switch, radio, checkbox",
               "type": "color",
@@ -4886,6 +4891,12 @@
           "description": "Top bottom left right padding for the sd-radio-button-group",
           "type": "float",
           "value": "0"
+        },
+        "color": {
+          "border": {
+            "type": "color",
+            "value": "{ui-light.utilities.color.border.primary.default}"
+          }
         }
       },
       "sd-radio-button": {
@@ -6516,7 +6527,7 @@
           },
           "550": {
             "type": "color",
-            "value": "{core.ui.green.500}"
+            "value": "{core.ui.green.550}"
           },
           "600": {
             "type": "color",
@@ -6841,6 +6852,11 @@
               "description": "Used for inverted disabled state",
               "type": "color",
               "value": "{ui-dark.utilities.color.neutral.600}"
+            },
+            "700": {
+              "description": "Default border color. \nUsed for sd-divider, teaser, table cell, ... sd-container,",
+              "type": "color",
+              "value": "{ui-dark.utilities.color.primary.400}"
             },
             "800": {
               "description": "Used for form fields, switch, radio, checkbox",
@@ -8724,6 +8740,12 @@
           "description": "Top bottom left right padding for the sd-radio-button-group",
           "type": "float",
           "value": "0"
+        },
+        "color": {
+          "border": {
+            "type": "color",
+            "value": "{ui-dark.utilities.color.border.primary.default}"
+          }
         }
       },
       "sd-radio-button": {
@@ -9052,12 +9074,12 @@
                 "background": {
                   "description": "Used for hover interaction",
                   "type": "color",
-                  "value": "{ui-dark.utilities.color.accent.default}"
+                  "value": "{ui-dark.utilities.color.accent.550}"
                 },
                 "_border": {
                   "description": "Used for hover interaction",
                   "type": "color",
-                  "value": "{ui-dark.utilities.color.accent.default}"
+                  "value": "{ui-dark.utilities.color.accent.550}"
                 }
               }
             },
@@ -9447,7 +9469,7 @@
               "background": {
                 "description": "Used for active / selected elements",
                 "type": "color",
-                "value": "{ui-dark.utilities.color.accent.default}"
+                "value": "{ui-dark.utilities.color.accent.550}"
               }
             }
           },
@@ -10679,6 +10701,11 @@
               "description": "Used for inverted disabled state",
               "type": "color",
               "value": "{vb.utilities.color.neutral.600}"
+            },
+            "700": {
+              "description": "Default border color. \nUsed for sd-divider, teaser, table cell, ... sd-container,",
+              "type": "color",
+              "value": "{vb.utilities.color.neutral.700}"
             },
             "800": {
               "description": "Used for form fields, switch, radio, checkbox",
@@ -12562,6 +12589,12 @@
           "description": "Top bottom left right padding for the sd-radio-button-group",
           "type": "float",
           "value": "{vb.utilities.spacing.1}"
+        },
+        "color": {
+          "border": {
+            "type": "color",
+            "value": "{vb.utilities.color.border.primary.default}"
+          }
         }
       },
       "sd-radio-button": {
@@ -14518,6 +14551,11 @@
               "type": "color",
               "value": "{sp.utilities.color.neutral.600}"
             },
+            "700": {
+              "description": "Default border color. \nUsed for sd-divider, teaser, table cell, ... sd-container,",
+              "type": "color",
+              "value": "{sp.utilities.color.neutral.600}"
+            },
             "800": {
               "description": "Used for form fields, switch, radio, checkbox",
               "type": "color",
@@ -16400,6 +16438,12 @@
           "description": "Top bottom left right padding for the sd-radio-button-group",
           "type": "float",
           "value": "{sp.utilities.spacing.1}"
+        },
+        "color": {
+          "border": {
+            "type": "color",
+            "value": "{sp.utilities.color.border.primary.default}"
+          }
         }
       },
       "sd-radio-button": {
@@ -18109,7 +18153,7 @@
         "success": {
           "default": {
             "type": "color",
-            "value": "{core.psd.status.success}"
+            "value": "{psd.utilities.color.primary.default}"
           }
         },
         "black": {
@@ -18355,6 +18399,11 @@
               "description": "Used for inverted disabled state",
               "type": "color",
               "value": "{psd.utilities.color.neutral.600}"
+            },
+            "700": {
+              "description": "Default border color. \nUsed for sd-divider, teaser, table cell, ... sd-container,",
+              "type": "color",
+              "value": "{psd.utilities.color.neutral.700}"
             },
             "800": {
               "description": "Used for form fields, switch, radio, checkbox",
@@ -19201,7 +19250,7 @@
           "color": {
             "text": {
               "type": "color",
-              "value": "{psd.utilities.color.neutral.600}"
+              "value": "{psd.utilities.color.text.neutral.700}"
             }
           }
         }
@@ -20238,6 +20287,12 @@
           "description": "Top bottom left right padding for the sd-radio-button-group",
           "type": "float",
           "value": "{psd.utilities.spacing.1}"
+        },
+        "color": {
+          "border": {
+            "type": "color",
+            "value": "{psd.utilities.color.border.neutral.600}"
+          }
         }
       },
       "sd-radio-button": {
@@ -20257,7 +20312,7 @@
             "background": {
               "description": "Primary brand color for text",
               "type": "color",
-              "value": "{psd.utilities.color.primary.100}"
+              "value": "{psd.utilities.color.background.neutral.200}"
             },
             "text": {
               "description": "Used for text and icon fill",
@@ -21205,7 +21260,7 @@
               "text": {
                 "description": "Default icon color ",
                 "type": "color",
-                "value": "{psd.utilities.color.primary.default}"
+                "value": "{psd.utilities.color.primary.700}"
               }
             }
           },
@@ -22193,6 +22248,11 @@
               "description": "Used for inverted disabled state",
               "type": "color",
               "value": "{bb.utilities.color.neutral.600}"
+            },
+            "700": {
+              "description": "Default border color. \nUsed for sd-divider, teaser, table cell, ... sd-container,",
+              "type": "color",
+              "value": "{bb.utilities.color.neutral.700}"
             },
             "800": {
               "description": "Used for form fields, switch, radio, checkbox",
@@ -24076,6 +24136,12 @@
           "description": "Top bottom left right padding for the sd-radio-button-group",
           "type": "float",
           "value": "{bb.utilities.spacing.1}"
+        },
+        "color": {
+          "border": {
+            "type": "color",
+            "value": "{bb.utilities.color.border.primary.default}"
+          }
         }
       },
       "sd-radio-button": {
@@ -24567,7 +24633,7 @@
         "__circle": {
           "border-width": {
             "type": "float",
-            "value": "{bb.utilities.border-width.2}"
+            "value": "{bb.utilities.border-width.default}"
           }
         }
       },
