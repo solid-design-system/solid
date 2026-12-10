@@ -2,6 +2,8 @@
 name: teaser-media
 title: Teaser Media
 components:
+  - sd-ai-label
+  - sd-ai-label--type-modified
   - sd-button
   - sd-copyright
   - sd-headline
@@ -162,4 +164,49 @@ version: 1.0.0
     </div>
   </sd-teaser-media>
 </div>
+```
+
+## Template: Teaser Media with AI-generated Label
+
+```html
+<sd-teaser-media variant="gradient-dark">
+  <h3 slot="headline" class="sd-headline sd-headline--inverted sd-headline--size-lg">
+    Healthy banking for a greener future
+  </h3>
+  <img
+    slot="media"
+    class="w-full aspect-video object-cover"
+    src="./placeholders/images/ai-generated-runner.png"
+    alt="AI-generated image of a woman jogging through a green park with a historic city skyline in the background."
+  />
+  <div class="flex flex-col gap-4">
+    <p class="sd-paragraph sd-paragraph--inverted pt-1">
+      Banks are increasingly linking lending to environmental and health goals. Discover how sustainable finance is
+      transforming the industry.
+    </p>
+    <div><span class="sd-ai-label"></span></div>
+  </div>
+</sd-teaser-media>
+```
+
+## Template: Teaser Media with AI-modified Label
+
+```html
+<sd-teaser-media variant="gradient-dark">
+  <h3 slot="headline" class="sd-headline sd-headline--inverted sd-headline--size-lg">
+    Coworking: demand is rising again
+  </h3>
+  <img
+    slot="media"
+    class="w-full aspect-video object-cover"
+    src="./placeholders/images/ai-modified-coworking.png"
+    alt="AI-modified image of a bright coworking space with a sofa, bookshelves and desks."
+  />
+  <div class="flex flex-col gap-4">
+    <p class="sd-paragraph sd-paragraph--inverted pt-1">
+      Hybrid working models are increasing the demand for flexible office space - and putting coworking back in focus.
+    </p>
+    <div><span class="sd-ai-label sd-ai-label--type-modified"></span></div>
+  </div>
+</sd-teaser-media>
 ```

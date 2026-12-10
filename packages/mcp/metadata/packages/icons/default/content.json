@@ -1441,13 +1441,8 @@
   },
   {
     "technicalId": "paddle",
-    "displayNameDe": "Paddle",
+    "displayNameDe": "Padel",
     "tags": ["Paddle", "Tennis", "Sport"]
-  },
-  {
-    "technicalId": "paddle",
-    "displayNameDe": "Paddle",
-    "tags": ["Sport", "Tennis", "Paddle"]
   },
   {
     "technicalId": "weight-euro-arrow-left",
@@ -2300,14 +2295,14 @@
     "tags": ["Immobilien", "Fläche", "Mietfläche", "mieten"]
   },
   {
-    "technicalId": "plot-size",
-    "displayNameDe": "Grundstück Größe",
-    "tags": ["Grundstücksgröße", "Grundstück", "Immobilien", "Fläche"]
-  },
-  {
     "technicalId": "compare-arrows",
     "displayNameDe": "Pfeile Vergleich",
     "tags": ["vergleichen", "gegenüberstellen", "wechseln", "tauschen"]
+  },
+  {
+    "technicalId": "plot-size",
+    "displayNameDe": "Grundstück Größe",
+    "tags": ["Grundstücksgröße", "Grundstück", "Immobilien", "Fläche"]
   },
   {
     "technicalId": "grandmother",

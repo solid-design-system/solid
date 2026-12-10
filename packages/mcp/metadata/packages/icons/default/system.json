@@ -855,14 +855,14 @@
     "tags": ["merken", "Markierung", "markiert", "Favoriten"]
   },
   {
-    "technicalId": "lightning",
-    "displayNameDe": "Blitz",
-    "tags": ["Pfeil", "Fehler", "falsch"]
-  },
-  {
     "technicalId": "arrow-right",
     "displayNameDe": "Pfeil rechts",
     "tags": ["Pfeil", "vorwärts", "weiter"]
+  },
+  {
+    "technicalId": "lightning",
+    "displayNameDe": "Blitz",
+    "tags": ["Pfeil", "Fehler", "falsch"]
   },
   {
     "technicalId": "arrow-top",
@@ -1095,14 +1095,14 @@
     "tags": ["hervorheben", "malen", "farbig", "wichtig"]
   },
   {
-    "technicalId": "arrow-top-left",
-    "displayNameDe": "Pfeil links oben",
-    "tags": ["zurück", "oben", "rückwärts"]
-  },
-  {
     "technicalId": "e-mail-forward",
     "displayNameDe": "E-Mail weiterleiten",
     "tags": ["Pfeil", "weiterleiten", "Brief"]
+  },
+  {
+    "technicalId": "arrow-top-left",
+    "displayNameDe": "Pfeil links oben",
+    "tags": ["zurück", "oben", "rückwärts"]
   },
   {
     "technicalId": "external-link",
