@@ -12,6 +12,7 @@ const skillNames = [
   'component-tests',
   'create-changeset',
   'icon-maintenance',
+  'multi-theming',
   'storybook-authoring',
   'style-development',
   'validate-pr-readiness',
