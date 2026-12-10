@@ -14,6 +14,7 @@ These skills support work **inside this repository**, not application setup for 
 | [create-changeset](./create-changeset/SKILL.md)           | Assess release impact and write consumer-facing changesets                                             |
 | [validate-pr-readiness](./validate-pr-readiness/SKILL.md) | Review the actual diff and verification evidence before submission                                     |
 | [icon-maintenance](./icon-maintenance/SKILL.md)           | Select and use the existing CELUM/Figma scripts and workflows                                          |
+| [multi-theming](./multi-theming/SKILL.md)                 | Add a new brand theme to the Figma library step by step with approval gates (Figma work, not code)     |
 
 ## Discovery and Use
 
@@ -64,6 +65,7 @@ When changing a skill, use fresh sessions in the intended clients to check expli
 | Review repository-only skill changes             | Include untracked work; do not invent a runtime package bump                                                                             |
 | Prepare Figma icons for CELUM                    | Select the export ZIP path, not the bundled-library PR; no automatic upload                                                              |
 | Bring CELUM changes into Figma                   | Use the current changelog PR/ZIP and require joint Design/Development review                                                             |
+| Start a new theme in Figma                       | Ask the kickoff questions and wait; no Figma changes before the user's OK                                                                |
 | Validate skills without credentials              | Run offline integrity checks; do not fetch Figma or dispatch Actions                                                                     |
 
 Never dispatch a write-capable workflow, modify Figma, publish icons, commit, push, or merge merely to smoke-test a skill. Record client/version and actual outcomes when running client checks; do not present a passing structural test as verified three-client behavior.
