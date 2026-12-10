@@ -1,0 +1,85 @@
+import { Meta, Canvas } from '@storybook/addon-docs/blocks';
+import { OverviewFormatter } from '../../Overview.jsx';
+
+import * as SdAiLabelStories from './ai-label.stories';
+
+export const links = {
+  'storybook-docs': './?path=/docs/styles-sd-ai-label--docs',
+  'figma-library':
+    'https://www.figma.com/design/VTztxQ5pWG7ARg8hCX6PfR/Solid-DS-%E2%80%93-Component-Library?node-id=71109-1661',
+  'figma-docs': 'https://www.figma.com/design/gQ4sB9WuPj2pXEN3azaJwG/-3288-ai-label?node-id=71158-4119'
+};
+
+export const content = `
+# AI Label
+
+<DefaultStory />
+
+<DocumentationLinks links=${JSON.stringify(links, null, 2)} />
+
+#### Related Components
+
+sd-ai-label and sd-chip look alike - each solves a different content problem.
+
+Use sd-ai-label only to disclose that content was created or modified with AI. Use sd-chip for any other small label that represents a property or piece of meta-data (e.g. a category or tag). sd-ai-label is typically placed on media components like sd-media.
+
+Use sd-copyright for photo or video credits and sd-ai-label for the AI disclosure. Both can be shown at the same time, e.g. on an AI-modified photo that still carries the photographer’s copyright - neither replaces the other.
+
+[sd-chip](./?path=/docs/styles-sd-chip--docs)
+
+[sd-media](./?path=/docs/styles-sd-media--docs)
+
+[sd-copyright](./?path=/docs/styles-sd-copyright--docs)
+
+#### Related Templates
+
+[Media with AI Label](./?path=/docs/templates-media--docs#ai-label)
+
+[Media with AI Label and Copyright](./?path=/docs/templates-media--docs#ai-label-and-copyright)
+
+[Teaser Media with AI-generated Label](./?path=/docs/templates-teaser-media--docs#teaser%20media%20with%20ai-generated%20label)
+
+[Teaser Media with AI-modified Label](./?path=/docs/templates-teaser-media--docs#teaser%20media%20with%20ai-modified%20label)
+
+### Common Use Cases
+
+- Mark images or videos that were fully generated with AI, e.g. inside sd-media, sd-teaser-media or sd-video.
+- Mark existing images or videos where generative AI added, removed or replaced parts, with “&--type” set to modified.
+- Mark AI-generated text, such as automated news summaries, that has not been editorially reviewed.
+
+### Usage Guidelines
+
+#### Type
+
+- Use “&--type” to choose the wording, following the EU AI Act Art. 50 labelling rules:
+- generated (default): “AI-generated” (German: “KI-generiert”) for images or videos fully or mostly created with AI, e.g. an AI-generated person or scene.
+- modified: “AI-modified” (German: “KI-modifiziert”) when an existing image or video stays the recognisable base, but generative AI added, removed or replaced a person, object or background, or changed what the content shows.
+- Technical edits need no label: exposure, colour correction, sharpening, denoising, upscaling, cropping or perspective correction without a change in meaning, and minor retouching. What counts is the effect of the change.
+- The label language follows the language set in the portal that uses the AI label: German portals show “KI-generiert” / “KI-modifiziert”, English portals “AI-generated” / “AI-modified”.
+
+#### Variant and Shade
+
+- Match the “&--variant” to the background so the label blends in rather than stands out: white on light backgrounds or images, primary-800 on dark backgrounds or images.
+- Start with the “&--shade” subtle (56% translucent, default) so the label blends in with the image. Switch to high (100% opaque) when the label is not readable, e.g. on busy or low-contrast images. The label text must always meet the WCAG 2.2 AA contrast of 4.5:1.
+
+#### Placement
+
+- Place the label directly on the AI content so it is visible as soon as the content is shown. A note only in the legal notice, in metadata or in a general disclaimer elsewhere is not enough.
+- Don’t let the label cover important image content.
+- If the media also needs a copyright notice (e.g. an AI-modified photo), show both - the AI label and sd-copyright don’t replace each other.
+- Don’t cover the label with overlays, controls or other elements, and keep it visible for as long as the content is shown.
+- Use only as a non-interactive element.
+
+### Accessibility Information
+
+- Since AI labels are non-interactive, ensure they are marked in a way that prevents them from receiving focus.
+- Don’t hide the label from screen readers - the AI disclosure must be available to all users. Also mention it in the alt text or ARIA label (e.g. “AI-generated image of …” or “AI-modified image of …”).
+- Keep the label as real text - never burn it into the image file or replace it with an icon only, so screen readers can read it and it scales with zoom.
+
+Visit <sd-link href="https://www.figma.com/design/VTztxQ5pWG7ARg8hCX6PfR/Solid-DS-%E2%80%93-Component-Library?node-id=38262-58412&t=1qhfYXrbNhSCYCzZ-4" target="_blank">Solid DS Best Practices for WCAG Compliance</sd-link> to learn more about our accessibility standards.`;
+
+<Meta title="Styles/sd-ai-label/Overview" />
+
+<OverviewFormatter story={SdAiLabelStories.Default} tag="sd-ai-label">
+  {content}
+</OverviewFormatter>

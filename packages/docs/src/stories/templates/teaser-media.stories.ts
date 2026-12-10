@@ -5,7 +5,7 @@ export default {
   tags: ['!dev', 'autodocs'],
   title: 'Templates/Teaser Media',
   parameters: {
-    relatedLinks: ['components/sd-teaser-media', 'styles/sd-copyright'],
+    relatedLinks: ['components/sd-teaser-media', 'styles/sd-copyright', 'styles/sd-ai-label'],
     chromatic: { disableSnapshot: true },
     design: {
       type: 'figma',
@@ -185,5 +185,59 @@ export const TeaserMediaExpandable = {
         </div>
       </sd-teaser-media>
     </div>
+  `
+};
+
+/**
+ * Example of a teaser media with an AI-generated label.
+ */
+export const TeaserMediaWithAiGeneratedLabel = {
+  name: 'Teaser Media with AI-generated Label',
+  render: () => html`
+    <sd-teaser-media variant="gradient-dark">
+      <h3 slot="headline" class="sd-headline sd-headline--inverted sd-headline--size-lg">
+        Healthy banking for a greener future
+      </h3>
+      <img
+        slot="media"
+        class="w-full aspect-video object-cover"
+        src="./placeholders/images/ai-generated-runner.png"
+        alt="AI-generated image of a woman jogging through a green park with a historic city skyline in the background."
+      />
+      <div class="flex flex-col gap-4">
+        <p class="sd-paragraph sd-paragraph--inverted pt-1">
+          Banks are increasingly linking lending to environmental and health goals. Discover how sustainable finance is
+          transforming the industry.
+        </p>
+        <div><span class="sd-ai-label"></span></div>
+      </div>
+    </sd-teaser-media>
+  `
+};
+
+/**
+ * Example from real estate marketing, where existing property photos are often edited with generative AI, e.g. furniture is added or a floor is replaced. The existing photo stays the recognisable base, so the AI label is set to `sd-ai-label--type-modified` and reads “AI-modified” (German: “KI-modifiziert”). Technical edits like colour correction or cropping need no label. If the photo also carries a copyright, show the copyright as well - the AI label does not replace it.
+ */
+export const TeaserMediaWithAiModifiedLabel = {
+  name: 'Teaser Media with AI-modified Label',
+  render: () => html`
+    <sd-teaser-media variant="gradient-dark">
+      <h3 slot="headline" class="sd-headline sd-headline--inverted sd-headline--size-lg">
+        Coworking: demand is rising again
+      </h3>
+      <img
+        slot="media"
+        class="w-full aspect-video object-cover"
+        src="./placeholders/images/ai-modified-coworking.png"
+        alt="AI-modified image of a bright coworking space with a sofa, bookshelves and desks."
+      />
+      <div class="flex flex-col gap-4">
+        <p class="sd-paragraph sd-paragraph--inverted pt-1">
+          Hybrid working models are increasing the demand for flexible office space - and putting coworking back in
+          focus.
+        </p>
+        <div><span class="sd-ai-label sd-ai-label--type-modified"></span></div>
+      </div>
+    </sd-teaser-media>
   `
 };

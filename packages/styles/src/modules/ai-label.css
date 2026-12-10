@@ -1,0 +1,57 @@
+/**
+ * Generates basic styles for AI labels.
+ * @summary Used to mark images, videos or text as created or modified with AI. Non-interactive label placed directly on the AI content.
+ * @name sd-ai-label
+ * @status stable
+ * @since 7.7.0
+ * @variant { modified } sd-ai-label--type-... The label's wording. Default is generated. The text is always set by CSS in the language of the page (lang attribute); any content of the element is hidden.
+ * @variant { primary-800 } sd-ai-label--variant-... The label's variant. Default is white.
+ * @variant { high } sd-ai-label--shade-... The label's shade. Default is subtle.
+ * @cssproperty --sd-ai-label--white-subtle-color-background - Background color of the white variant with subtle shade.
+ * @cssproperty --sd-ai-label--primary-800-subtle-color-background - Background color of the primary-800 variant with subtle shade.
+ * @cssproperty --sd-ai-label--primary-800-color-text - Text color of the primary-800 variant.
+ */
+
+.sd-ai-label {
+  @apply sd-ai-label--white-subtle-color-background inline-flex items-center justify-center h-5 px-3 rounded-full font-normal text-black whitespace-nowrap select-none overflow-hidden;
+  /* Hide any own content: the label text always comes from ::before */
+  font-size: 0;
+  line-height: 0;
+
+  > * {
+    @apply hidden;
+  }
+
+  /* Localized text, following the lang attribute of the page or a parent element */
+  &::before {
+    @apply text-xs;
+    line-height: 1.125rem;
+    content: 'AI-generated';
+  }
+
+  &:lang(de)::before {
+    content: 'KI-generiert';
+  }
+
+  &--type-modified {
+    &::before {
+      content: 'AI-modified';
+    }
+
+    &:lang(de)::before {
+      content: 'KI-modifiziert';
+    }
+  }
+
+  &--shade-high {
+    @apply bg-white;
+  }
+
+  &--variant-primary-800 {
+    @apply sd-ai-label--primary-800-color-text sd-ai-label--primary-800-subtle-color-background;
+
+    &.sd-ai-label--shade-high {
+      @apply bg-primary-800;
+    }
+  }
+}

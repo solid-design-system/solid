@@ -11,6 +11,9 @@
   --sd-accordion-color-text: var(--sd-color-primary);
   --sd-accordion-padding-block: var(--sd-spacing-3);
   --sd-accordion__indicator-color: var(--sd-color-accent);
+  --sd-ai-label--primary-800-color-text: var(--sd-color-white);
+  --sd-ai-label--primary-800-subtle-color-background: 5 21 48 / 0.56;
+  --sd-ai-label--white-subtle-color-background: 255 255 255 / 0.56;
   --sd-aspect-16\/10: 16 / 10;
   --sd-aspect-21\/9: 21 / 9;
   --sd-aspect-2\/1: 2 / 1;

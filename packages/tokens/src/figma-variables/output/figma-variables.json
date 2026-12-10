@@ -5608,7 +5608,7 @@
         }
       },
       "sd-navigation-item": {
-        "-default": {
+        "--default": {
           "color": {
             "text": {
               "description": "Default icon color ",
@@ -5659,6 +5659,34 @@
                 "type": "color",
                 "value": "{ui-light.utilities.color.accent.default}"
               }
+            }
+          }
+        }
+      },
+      "sd-ai-label": {
+        "--white-subtle": {
+          "color": {
+            "background": {
+              "description": "Default background color. Used for sd-chip, sd-flag, sd-container",
+              "type": "color",
+              "value": "rgba(255, 255, 255, 0.56)"
+            }
+          }
+        },
+        "--primary-800-subtle": {
+          "color": {
+            "background": {
+              "description": "Used for pressed interaction",
+              "type": "color",
+              "value": "rgba(5, 21, 48, 0.56)"
+            }
+          }
+        },
+        "--primary-800": {
+          "color": {
+            "text": {
+              "type": "color",
+              "value": "{ui-light.utilities.color.white.default}"
             }
           }
         }
@@ -9329,7 +9357,7 @@
         }
       },
       "sd-navigation-item": {
-        "-default": {
+        "--default": {
           "color": {
             "text": {
               "description": "Default icon color ",
@@ -9380,6 +9408,34 @@
                 "type": "color",
                 "value": "{ui-dark.utilities.color.accent.default}"
               }
+            }
+          }
+        }
+      },
+      "sd-ai-label": {
+        "--white-subtle": {
+          "color": {
+            "background": {
+              "description": "Default background color. Used for sd-chip, sd-flag, sd-container",
+              "type": "color",
+              "value": "rgba(2, 9, 32, 0.56)"
+            }
+          }
+        },
+        "--primary-800-subtle": {
+          "color": {
+            "background": {
+              "description": "Used for pressed interaction",
+              "type": "color",
+              "value": "rgba(224, 233, 243, 0.90)"
+            }
+          }
+        },
+        "--primary-800": {
+          "color": {
+            "text": {
+              "type": "color",
+              "value": "{ui-dark.utilities.color.primary.900}"
             }
           }
         }
@@ -13050,7 +13106,7 @@
         }
       },
       "sd-navigation-item": {
-        "-default": {
+        "--default": {
           "color": {
             "text": {
               "description": "Default icon color ",
@@ -13101,6 +13157,34 @@
                 "type": "color",
                 "value": "{vb.utilities.color.white.default}"
               }
+            }
+          }
+        }
+      },
+      "sd-ai-label": {
+        "--white-subtle": {
+          "color": {
+            "background": {
+              "description": "Default background color. Used for sd-chip, sd-flag, sd-container",
+              "type": "color",
+              "value": "rgba(255, 255, 255, 0.56)"
+            }
+          }
+        },
+        "--primary-800-subtle": {
+          "color": {
+            "background": {
+              "description": "Used for pressed interaction",
+              "type": "color",
+              "value": "rgba(0, 45, 103, 0.56)"
+            }
+          }
+        },
+        "--primary-800": {
+          "color": {
+            "text": {
+              "type": "color",
+              "value": "{vb.utilities.color.white.default}"
             }
           }
         }
@@ -16771,7 +16855,7 @@
         }
       },
       "sd-navigation-item": {
-        "-default": {
+        "--default": {
           "color": {
             "text": {
               "description": "Default icon color ",
@@ -16822,6 +16906,34 @@
                 "type": "color",
                 "value": "{sp.utilities.color.white.default}"
               }
+            }
+          }
+        }
+      },
+      "sd-ai-label": {
+        "--white-subtle": {
+          "color": {
+            "background": {
+              "description": "Default background color. Used for sd-chip, sd-flag, sd-container",
+              "type": "color",
+              "value": "rgba(255, 255, 255, 0.56)"
+            }
+          }
+        },
+        "--primary-800-subtle": {
+          "color": {
+            "background": {
+              "description": "Used for pressed interaction",
+              "type": "color",
+              "value": "rgba(0, 63, 144, 0.56)"
+            }
+          }
+        },
+        "--primary-800": {
+          "color": {
+            "text": {
+              "type": "color",
+              "value": "{sp.utilities.color.white.default}"
             }
           }
         }
@@ -20492,7 +20604,7 @@
         }
       },
       "sd-navigation-item": {
-        "-default": {
+        "--default": {
           "color": {
             "text": {
               "description": "Default icon color ",
@@ -20543,6 +20655,34 @@
                 "type": "color",
                 "value": "{bb.utilities.color.white.default}"
               }
+            }
+          }
+        }
+      },
+      "sd-ai-label": {
+        "--white-subtle": {
+          "color": {
+            "background": {
+              "description": "Default background color. Used for sd-chip, sd-flag, sd-container",
+              "type": "color",
+              "value": "rgba(255, 255, 255, 0.56)"
+            }
+          }
+        },
+        "--primary-800-subtle": {
+          "color": {
+            "background": {
+              "description": "Used for pressed interaction",
+              "type": "color",
+              "value": "rgba(0, 65, 143, 0.56)"
+            }
+          }
+        },
+        "--primary-800": {
+          "color": {
+            "text": {
+              "type": "color",
+              "value": "{bb.utilities.color.white.default}"
             }
           }
         }
