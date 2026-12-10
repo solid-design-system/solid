@@ -10180,7 +10180,7 @@
             "550": {
               "description": "Used for hover interaction",
               "type": "color",
-              "value": "{vb.utilities.color.primary.700}"
+              "value": "{vb.utilities.color.primary.600}"
             },
             "700": {
               "description": "Used for pressed interaction",
@@ -14029,7 +14029,7 @@
             "550": {
               "description": "Used for hover interaction",
               "type": "color",
-              "value": "{sp.utilities.color.primary.700}"
+              "value": "{sp.utilities.color.primary.600}"
             },
             "700": {
               "description": "Used for pressed interaction",
@@ -17878,7 +17878,7 @@
             "550": {
               "description": "Used for hover interaction",
               "type": "color",
-              "value": "{psd.utilities.color.primary.700}"
+              "value": "{psd.utilities.color.primary.600}"
             },
             "700": {
               "description": "Used for pressed interaction",
@@ -21727,7 +21727,7 @@
             "550": {
               "description": "Used for hover interaction",
               "type": "color",
-              "value": "{bb.utilities.color.primary.700}"
+              "value": "{bb.utilities.color.primary.600}"
             },
             "700": {
               "description": "Used for pressed interaction",
