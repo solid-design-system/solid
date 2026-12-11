@@ -186,6 +186,14 @@
   border-color: rgba(var(--sd-badge--inverted-color-border, 255 255 255));
 }
 
+@utility sd-badge--red--inverted-background {
+  background-color: rgba(var(--sd-badge--red--inverted-background, 204 25 55));
+}
+
+@utility sd-badge--red--inverted-text {
+  color: rgba(var(--sd-badge--red--inverted-text, 255 255 255));
+}
+
 @utility sd-badge--red-color-background {
   background-color: rgba(var(--sd-badge--red-color-background, 204 25 55));
 }

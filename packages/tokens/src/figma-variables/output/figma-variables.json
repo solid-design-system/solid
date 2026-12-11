@@ -4845,6 +4845,16 @@
               "type": "color",
               "value": "{ui-light.utilities.color.error.default}"
             }
+          },
+          "--inverted": {
+            "background": {
+              "type": "color",
+              "value": "{ui-light.utilities.color.error.default}"
+            },
+            "text": {
+              "type": "color",
+              "value": "{ui-light.utilities.color.white.default}"
+            }
           }
         },
         "--green": {
@@ -8693,6 +8703,16 @@
               "description": "Used in both sd-badge and sd-status-badge",
               "type": "color",
               "value": "{ui-dark.utilities.color.error.300}"
+            }
+          },
+          "--inverted": {
+            "background": {
+              "type": "color",
+              "value": "{ui-dark.utilities.color.error.300}"
+            },
+            "text": {
+              "type": "color",
+              "value": "{ui-dark.utilities.color.white.default}"
             }
           }
         },
@@ -12543,6 +12563,16 @@
               "type": "color",
               "value": "{vb.utilities.color.error.default}"
             }
+          },
+          "--inverted": {
+            "background": {
+              "type": "color",
+              "value": "{vb.utilities.color.error.default}"
+            },
+            "text": {
+              "type": "color",
+              "value": "{vb.utilities.color.white.default}"
+            }
           }
         },
         "--green": {
@@ -16391,6 +16421,16 @@
               "description": "Used in both sd-badge and sd-status-badge",
               "type": "color",
               "value": "{sp.utilities.color.error.default}"
+            }
+          },
+          "--inverted": {
+            "background": {
+              "type": "color",
+              "value": "{sp.utilities.color.error.default}"
+            },
+            "text": {
+              "type": "color",
+              "value": "{sp.utilities.color.white.default}"
             }
           }
         },
@@ -20241,6 +20281,16 @@
               "type": "color",
               "value": "{psd.utilities.color.error.default}"
             }
+          },
+          "--inverted": {
+            "background": {
+              "type": "color",
+              "value": "{psd.utilities.color.error.default}"
+            },
+            "text": {
+              "type": "color",
+              "value": "{psd.utilities.color.white.default}"
+            }
           }
         },
         "--green": {
@@ -24089,6 +24139,16 @@
               "description": "Used in both sd-badge and sd-status-badge",
               "type": "color",
               "value": "{bb.utilities.color.error.default}"
+            }
+          },
+          "--inverted": {
+            "background": {
+              "type": "color",
+              "value": "{bb.utilities.color.error.default}"
+            },
+            "text": {
+              "type": "color",
+              "value": "{bb.utilities.color.white.default}"
             }
           }
         },

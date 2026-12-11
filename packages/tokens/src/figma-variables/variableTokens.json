@@ -212,8 +212,8 @@
         "VariableID:44921:14706",
         "VariableID:44921:14707",
         "VariableID:44917:20154",
-        "VariableID:46172:9194",
         "VariableID:44917:20144",
+        "VariableID:46172:9194",
         "VariableID:43927:5029",
         "VariableID:48719:123821",
         "VariableID:46396:101311",
@@ -640,8 +640,8 @@
         "VariableID:43979:252",
         "VariableID:56149:47181",
         "VariableID:44271:64020",
-        "VariableID:58990:4429",
         "VariableID:44625:20357",
+        "VariableID:58990:4429",
         "VariableID:44762:16901",
         "VariableID:44271:64197",
         "VariableID:58510:2611",
@@ -895,8 +895,8 @@
         "VariableID:44883:20780",
         "VariableID:44883:24906",
         "VariableID:44883:24608",
-        "VariableID:47783:193767",
         "VariableID:54634:38691",
+        "VariableID:47783:193767",
         "VariableID:47783:193768",
         "VariableID:47783:193769",
         "VariableID:46871:963",
@@ -1136,7 +1136,9 @@
         "VariableID:72884:247164",
         "VariableID:73155:1631",
         "VariableID:73510:4764",
-        "VariableID:73621:32375"
+        "VariableID:73621:32375",
+        "VariableID:74106:266915",
+        "VariableID:74106:266916"
       ]
     }
   },
@@ -33562,6 +33564,90 @@
         },
         "72063:0": {
           "id": "VariableID:43979:220",
+          "type": "VARIABLE_ALIAS"
+        }
+      },
+      "variableCollectionId": "VariableCollectionId:43174:55999"
+    },
+    "VariableID:74106:266915": {
+      "codeSyntax": {
+        "WEB": "var(--sd-badge--red--inverted-background)"
+      },
+      "description": "",
+      "hiddenFromPublishing": false,
+      "id": "VariableID:74106:266915",
+      "key": "d1bec6e38dfc6ae19fbe83255d6689ad6d0f6fba",
+      "name": "components/sd-badge/--red/--inverted/background",
+      "remote": false,
+      "resolvedType": "COLOR",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "valuesByMode": {
+        "43174:13": {
+          "id": "VariableID:43979:251",
+          "type": "VARIABLE_ALIAS"
+        },
+        "43174:14": {
+          "id": "VariableID:43979:222",
+          "type": "VARIABLE_ALIAS"
+        },
+        "44883:0": {
+          "id": "VariableID:43979:251",
+          "type": "VARIABLE_ALIAS"
+        },
+        "56479:0": {
+          "id": "VariableID:43979:251",
+          "type": "VARIABLE_ALIAS"
+        },
+        "66194:0": {
+          "id": "VariableID:43979:251",
+          "type": "VARIABLE_ALIAS"
+        },
+        "72063:0": {
+          "id": "VariableID:43979:251",
+          "type": "VARIABLE_ALIAS"
+        }
+      },
+      "variableCollectionId": "VariableCollectionId:43174:55999"
+    },
+    "VariableID:74106:266916": {
+      "codeSyntax": {
+        "WEB": "var(--sd-badge--red--inverted-text)"
+      },
+      "description": "",
+      "hiddenFromPublishing": false,
+      "id": "VariableID:74106:266916",
+      "key": "2b927e7ef13a66dabced0e821ef20023b9a9e7b9",
+      "name": "components/sd-badge/--red/--inverted/text",
+      "remote": false,
+      "resolvedType": "COLOR",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "valuesByMode": {
+        "43174:13": {
+          "id": "VariableID:43979:227",
+          "type": "VARIABLE_ALIAS"
+        },
+        "43174:14": {
+          "id": "VariableID:43979:227",
+          "type": "VARIABLE_ALIAS"
+        },
+        "44883:0": {
+          "id": "VariableID:43979:227",
+          "type": "VARIABLE_ALIAS"
+        },
+        "56479:0": {
+          "id": "VariableID:43979:227",
+          "type": "VARIABLE_ALIAS"
+        },
+        "66194:0": {
+          "id": "VariableID:43979:227",
+          "type": "VARIABLE_ALIAS"
+        },
+        "72063:0": {
+          "id": "VariableID:43979:227",
           "type": "VARIABLE_ALIAS"
         }
       },
