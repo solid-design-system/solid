@@ -29,27 +29,26 @@ export const Copyright = {
 };
 
 /**
- * `AI Label` can be placed directly on the image to mark it as created or modified with AI.
+ * Example of a media with an AI-generated label. Use it when the image is fully or mostly created with AI.
  */
 
 export const AILabel = {
   name: 'AI Label',
   render: () => html`
     <figure class="sd-media p-4">
-      <div class="relative">
+      <div class="sd-ai-label sd-ai-label--variant-primary-800">
         <img
-          src="./placeholders/images/architecture.jpg"
-          alt="AI-generated image of a modern building."
+          src="./placeholders/images/runner-park.jpg"
+          alt="AI-generated image of a woman jogging along a gravel path through a green park by a lake, with the towers of Munich's Frauenkirche in the background."
           class="aspect-video object-cover"
         />
-        <span class="sd-ai-label absolute bottom-2 left-4"></span>
       </div>
     </figure>
   `
 };
 
 /**
- * `AI Label` and `Copyright` can be shown together at the bottom of the image: the AI label first, followed by the copyright. On narrow widths both wrap onto two lines.
+ * Example of a media that shows the AI label and the copyright at the same time. The AI label discloses that the image was modified with AI and the copyright credits the source.
  */
 export const AILabelAndCopyright = {
   name: 'AI Label and Copyright',
@@ -64,15 +63,15 @@ export const AILabelAndCopyright = {
     <figure class="sd-media p-4">
       <div class="relative">
         <img
-          src="./placeholders/images/architecture.jpg"
-          alt="AI-modified image of a modern building."
+          src="./placeholders/images/new-york-night.jpg"
+          alt="AI-modified image of the illuminated Brooklyn Bridge and the Manhattan skyline at night, reflected in the East River."
           class="aspect-video object-cover"
         />
         <div
           class="media-attribution absolute bottom-0 left-0 right-0 flex flex-wrap items-center gap-x-3 gap-y-1 px-4 pb-2"
         >
-          <span class="sd-ai-label sd-ai-label--type-modified"></span>
-          <span class="sd-copyright" style="--copyright: '© Union Investment 2025'"></span>
+          <span class="sd-ai-label sd-ai-label--variant-primary-800 sd-ai-label--type-modified"></span>
+          <span class="sd-copyright" style="--copyright: '© Jan Kowalski'"></span>
         </div>
       </div>
     </figure>

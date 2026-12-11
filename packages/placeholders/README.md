@@ -115,6 +115,9 @@ You can find their respective photographer and source below:
 - [Laptop working - SHVETS production](https://www.pexels.com/pt-br/foto/mao-computador-portatil-laptop-notebook-7561704/)
   — ALT (EN): "This is a detailed shot of a left hand resting on the keyboard of a MacBook."
   — ALT (DE): "Es handelt sich um eine Detailaufnahme von einer linken Hand, die auf einer Tastatur eines MacBooks liegt."
+- New York night - AI-modified version of [City night 01 - Carlos Oliva](https://www.pexels.com/photo/city-skyline-across-body-of-water-during-night-time-3586966/)
+  — ALT (EN): "AI-modified image of the illuminated Brooklyn Bridge and the Manhattan skyline at night, reflected in the East River."
+  — ALT (DE): "KI-modifiziertes Bild der beleuchteten Brooklyn Bridge und der Skyline von Manhattan bei Nacht, die sich im East River spiegeln."
 - [Office talk - Edmond Dantès](https://www.pexels.com/photo/high-angle-shot-of-a-people-having-a-business-meeting-4343028/)
   — ALT (EN): "Two women and two men are sitting opposite each other on benches, talking to each other. Between them is a table with glasses and a basket of notebooks."
   — ALT (DE): "Auf Sitzbänken sitzen zwei Frauen und zwei Männer gegenüber und reden miteinander. Zwischen ihnen steht ein Tisch mit Gläsern und einem Korb mit Heften."
@@ -145,6 +148,9 @@ You can find their respective photographer and source below:
 - [Profile picture woman 07 - Yan Krukau](https://www.pexels.com/photo/women-with-their-arms-crossed-8837166/)
   — ALT (EN): "Portrait of a smiling woman with light shoulder-length hair and large dark glasses."
   — ALT (DE): "Portrait einer lächelnden Frau mit hellen schulterlangen Haaren und einer großen dunklen Brille."
+- Runner park - AI-generated
+  — ALT (EN): "AI-generated image of a woman jogging along a gravel path through a green park by a lake, with the towers of Munich's Frauenkirche in the background."
+  — ALT (DE): "KI-generiertes Bild einer Frau, die auf einem Kiesweg durch einen grünen Park an einem See joggt, im Hintergrund die Türme der Münchner Frauenkirche."
 - [Senior Coffee - MART PRODUCTION](https://www.pexels.com/photo/man-and-woman-holding-white-ceramic-mugs-7330130/)
   — ALT (EN): "An elderly woman and an elderly man stand arm in arm, gazing into the distance with a cup in their hands."
   — ALT (DE): "Eine ältere Frau und ein älterer Mann stehen Arm in Arm und blicken mit einer Tasse in die Ferne."

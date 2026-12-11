@@ -98,4 +98,33 @@ export const TypeAndLang = {
   }
 };
 
-export const Combination = generateScreenshotStory([Default, VariantAndShade, TypeAndLang]);
+export const OrientationAndPlacement = {
+  name: 'Orientation × Placement on Media',
+  render: (args: any) => {
+    return generateTemplate({
+      axis: {
+        x: [
+          {
+            type: 'attribute',
+            name: 'sd-ai-label--orientation',
+            values: ['default', 'sd-ai-label--orientation-vertical']
+          }
+        ],
+        y: [
+          {
+            type: 'attribute',
+            name: 'sd-ai-label--placement',
+            values: ['default', 'sd-ai-label--placement-top']
+          }
+        ]
+      },
+      args,
+      options: {
+        templateContent:
+          '<div class="%CLASSES% w-[320px]"><img src="./placeholders/images/generic.jpg" alt="" class="aspect-video object-cover" /></div>'
+      }
+    });
+  }
+};
+
+export const Combination = generateScreenshotStory([Default, VariantAndShade, TypeAndLang, OrientationAndPlacement]);

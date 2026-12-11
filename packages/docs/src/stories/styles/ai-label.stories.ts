@@ -86,3 +86,39 @@ export const Shade = {
     </div>
   `
 };
+
+/**
+ * Use the `sd-ai-label--orientation-*` classes to set the axis of the label:
+ *
+ * - horizontal is the default orientation
+ * - `sd-ai-label--orientation-vertical`
+ */
+export const Orientation = {
+  render: () =>
+    html` <div class="grid grid-cols-2 gap-4">
+      <div class="sd-ai-label">
+        <img src="./placeholders/images/generic.jpg" alt="" class="aspect-video object-cover" />
+      </div>
+      <div class="sd-ai-label sd-ai-label--orientation-vertical">
+        <img src="./placeholders/images/generic.jpg" alt="" class="aspect-video object-cover" />
+      </div>
+    </div>`
+};
+
+/**
+ * Use the `sd-ai-label--placement-*` classes to set the placement of the label:
+ *
+ * - bottom is the default placement
+ * - `sd-ai-label--placement-top`
+ */
+export const Placement = {
+  render: () =>
+    html` <div class="grid grid-cols-2 gap-4">
+      <div class="sd-ai-label">
+        <img src="./placeholders/images/generic.jpg" alt="" class="aspect-video object-cover" />
+      </div>
+      <div class="sd-ai-label sd-ai-label--placement-top">
+        <img src="./placeholders/images/generic.jpg" alt="" class="aspect-video object-cover" />
+      </div>
+    </div>`
+};

@@ -189,7 +189,7 @@ export const TeaserMediaExpandable = {
 };
 
 /**
- * Example of a teaser media with an AI-generated label.
+ * Example of a teaser media with an AI-generated label. Use it when the image is fully or mostly created with AI.
  */
 export const TeaserMediaWithAiGeneratedLabel = {
   name: 'Teaser Media with AI-generated Label',
@@ -201,42 +201,51 @@ export const TeaserMediaWithAiGeneratedLabel = {
       <img
         slot="media"
         class="w-full aspect-video object-cover"
-        src="./placeholders/images/ai-generated-runner.png"
-        alt="AI-generated image of a woman jogging through a green park with a historic city skyline in the background."
+        src="./placeholders/images/runner-park.jpg"
+        alt="AI-generated image of a woman jogging along a gravel path through a green park by a lake, with the towers of Munich's Frauenkirche in the background."
       />
       <div class="flex flex-col gap-4">
         <p class="sd-paragraph sd-paragraph--inverted pt-1">
           Banks are increasingly linking lending to environmental and health goals. Discover how sustainable finance is
           transforming the industry.
         </p>
-        <div><span class="sd-ai-label"></span></div>
+        <div><span class="sd-ai-label sd-ai-label--variant-primary-800"></span></div>
       </div>
     </sd-teaser-media>
   `
 };
 
 /**
- * Example from real estate marketing, where existing property photos are often edited with generative AI, e.g. furniture is added or a floor is replaced. The existing photo stays the recognisable base, so the AI label is set to `sd-ai-label--type-modified` and reads “AI-modified” (German: “KI-modifiziert”). Technical edits like colour correction or cropping need no label. If the photo also carries a copyright, show the copyright as well - the AI label does not replace it.
+ * Example of a teaser media that shows the AI label and the copyright at the same time. The AI label discloses that the image was modified with AI and the copyright credits the source.
  */
-export const TeaserMediaWithAiModifiedLabel = {
-  name: 'Teaser Media with AI-modified Label',
+export const TeaserMediaWithAiModifiedLabelAndCopyright = {
+  name: 'Teaser Media with AI-modified Label and Copyright',
   render: () => html`
+    <style>
+      .teaser-attribution .sd-copyright::after {
+        position: static;
+        padding: 0;
+        width: auto;
+      }
+    </style>
     <sd-teaser-media variant="gradient-dark">
       <h3 slot="headline" class="sd-headline sd-headline--inverted sd-headline--size-lg">
-        Coworking: demand is rising again
+        New York: new momentum for the office market
       </h3>
       <img
         slot="media"
         class="w-full aspect-video object-cover"
-        src="./placeholders/images/ai-modified-coworking.png"
-        alt="AI-modified image of a bright coworking space with a sofa, bookshelves and desks."
+        src="./placeholders/images/new-york-night.jpg"
+        alt="AI-modified image of the illuminated Brooklyn Bridge and the Manhattan skyline at night, reflected in the East River."
       />
       <div class="flex flex-col gap-4">
         <p class="sd-paragraph sd-paragraph--inverted pt-1">
-          Hybrid working models are increasing the demand for flexible office space - and putting coworking back in
-          focus.
+          The skyline stays the same, the outlook brightens: demand for modern office space is picking up again.
         </p>
-        <div><span class="sd-ai-label sd-ai-label--type-modified"></span></div>
+        <div class="teaser-attribution flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span class="sd-ai-label sd-ai-label--variant-primary-800 sd-ai-label--type-modified"></span>
+          <span class="sd-copyright" style="--copyright: '© Jan Kowalski'"></span>
+        </div>
       </div>
     </sd-teaser-media>
   `

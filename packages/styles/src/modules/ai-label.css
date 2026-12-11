@@ -4,29 +4,27 @@
  * @name sd-ai-label
  * @status stable
  * @since 7.7.0
- * @variant { modified } sd-ai-label--type-... The label's wording. Default is generated. The text is always set by CSS in the language of the page (lang attribute); any content of the element is hidden.
+ * @variant { modified } sd-ai-label--type-... The label's wording. Default is generated. The text is always set by CSS in the language of the page (lang attribute).
  * @variant { primary-800 } sd-ai-label--variant-... The label's variant. Default is white.
  * @variant { high } sd-ai-label--shade-... The label's shade. Default is subtle.
+ * @variant { vertical } sd-ai-label--orientation-... The label's orientation. Default is horizontal.
+ * @variant { top } sd-ai-label--placement-... The label's placement on the media. Default is bottom.
  * @cssproperty --sd-ai-label--white-subtle-color-background - Background color of the white variant with subtle shade.
  * @cssproperty --sd-ai-label--primary-800-subtle-color-background - Background color of the primary-800 variant with subtle shade.
  * @cssproperty --sd-ai-label--primary-800-color-text - Text color of the primary-800 variant.
  */
 
 .sd-ai-label {
-  @apply sd-ai-label--white-subtle-color-background inline-flex items-center justify-center h-5 px-3 rounded-full font-normal text-black whitespace-nowrap select-none overflow-hidden;
-  /* Hide any own content: the label text always comes from ::before */
-  font-size: 0;
-  line-height: 0;
+  @apply relative;
 
-  > * {
-    @apply hidden;
-  }
-
-  /* Localized text, following the lang attribute of the page or a parent element */
   &::before {
-    @apply text-xs;
+    @apply sd-ai-label--white-subtle-color-background inline-flex items-center justify-center h-5 px-3 rounded-full font-normal text-xs text-black whitespace-nowrap;
     line-height: 1.125rem;
     content: 'AI-generated';
+  }
+
+  &:not(:empty)::before {
+    @apply absolute bottom-2 left-4;
   }
 
   &:lang(de)::before {
@@ -43,15 +41,37 @@
     }
   }
 
-  &--shade-high {
+  &--shade-high::before {
     @apply bg-white;
   }
 
   &--variant-primary-800 {
-    @apply sd-ai-label--primary-800-color-text sd-ai-label--primary-800-subtle-color-background;
+    &::before {
+      @apply sd-ai-label--primary-800-color-text sd-ai-label--primary-800-subtle-color-background;
+    }
 
-    &.sd-ai-label--shade-high {
+    &.sd-ai-label--shade-high::before {
       @apply bg-primary-800;
     }
+  }
+
+  &--orientation-vertical {
+    &::before {
+      @apply h-auto w-5;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+    }
+
+    &:not(:empty)::before {
+      @apply bottom-4 left-auto right-2;
+    }
+  }
+
+  &--placement-top:not(:empty)::before {
+    @apply bottom-auto left-auto top-2 right-4;
+  }
+
+  &--orientation-vertical.sd-ai-label--placement-top:not(:empty)::before {
+    @apply right-2 top-4;
   }
 }
