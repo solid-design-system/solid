@@ -287,29 +287,32 @@ Use primitive tokens when no semantic token exists for your use case, or when yo
   <sd-tab slot="nav" panel="scss" variant="container">SCSS</sd-tab>
 
   <sd-tab-panel name="css">
+
 ```css
 .my-element {
   background-color: rgba(var(--sd-color-background-primary));
   color: rgba(var(--sd-color-white));
 }
 ```
+
   </sd-tab-panel>
   <sd-tab-panel name="scss">
+
 ```scss
 @import '@solid-design-system/tokens/dist/scss';
 
 .my-element {
-background-color: rgba($sd-color-primary);
+  background-color: rgba($sd-color-primary);
   color: rgba($sd-color-white);
 }
+```
 
-````
   </sd-tab-panel>
 </sd-tab-group>
 
 ## Semantic tokens
 
-Semantic tokens give meaning to raw values — they describe the *intent* (e.g. "primary background", "error text") rather than the actual value. They resolve to primitive tokens under the hood, but can vary per theme.
+Semantic tokens give meaning to raw values — they describe the _intent_ (e.g. "primary background", "error text") rather than the actual value. They resolve to primitive tokens under the hood, but can vary per theme.
 
 Prefer semantic tokens over primitive tokens in your custom components. This ensures your styles adapt automatically when the Theme Host switches themes (e.g. light → dark, brand variants).
 
@@ -322,29 +325,32 @@ Prefer semantic tokens over primitive tokens in your custom components. This ens
   <sd-tab slot="nav" panel="tw" variant="container">TailwindCSS</sd-tab>
 
   <sd-tab-panel name="css">
+
 ```css
 .my-element {
   background-color: rgba(var(--sd-color-background-primary-100));
   color: rgba(var(--sd-color-text-black));
 }
-````
+```
 
   </sd-tab-panel>
   <sd-tab-panel name="scss">
+
 ```scss
 @import '@solid-design-system/tokens/dist/scss';
 
 .my-element {
-background-color: rgba($sd-color-background-primary-100);
+  background-color: rgba($sd-color-background-primary-100);
   color: rgba($sd-color-text-black);
 }
+```
 
-````
   </sd-tab-panel>
   <sd-tab-panel name="tw">
+
 ```html
 <div class="bg-primary-100 text-black">...</div>
-````
+```
 
   </sd-tab-panel>
 </sd-tab-group>

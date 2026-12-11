@@ -6,22 +6,22 @@
     "solid-mcp": "./dist/bin/start.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.30.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "globby": "^16.2.4",
-    "zod": "^4.6.5"
+    "zod": "^4.6.7"
   },
   "description": "MCP Server for the Solid Design System",
   "devDependencies": {
     "@solid-design-system/components": "workspace:*",
     "@solid-design-system/styles": "workspace:*",
     "@solid-design-system/tokens": "workspace:*",
-    "@types/node": "^26.6.1",
+    "@types/node": "^26.6.6",
     "change-case": "^5.4.4",
     "custom-elements-manifest": "^2.1.0",
-    "eslint": "^10.10.0",
-    "ora": "^9.4.1",
-    "prettier": "^3.9.7",
-    "tsx": "^4.23.13",
+    "eslint": "^10.14.0",
+    "ora": "^10.0.0",
+    "prettier": "^3.9.10",
+    "tsx": "^4.23.15",
     "typescript": "^5.9.3"
   },
   "exports": {

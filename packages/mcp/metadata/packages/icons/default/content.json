@@ -2255,14 +2255,14 @@
     "tags": ["partnerschaftliches Unternehmen", "Vertragsabschluss", "Partnerschaft", "Partner"]
   },
   {
-    "technicalId": "group-presentation",
-    "displayNameDe": "Gruppe Vorstellung",
-    "tags": ["Präsentation", "Vorstellung", "Vorstellungsrunde", "Vortrag"]
-  },
-  {
     "technicalId": "person-mountain-goal",
     "displayNameDe": "Person Berg/Ziel",
     "tags": ["ZS-Campus", "Zukunftsschmiede", "Persönliche Wirksamkeit"]
+  },
+  {
+    "technicalId": "group-presentation",
+    "displayNameDe": "Gruppe Vorstellung",
+    "tags": ["Präsentation", "Vorstellung", "Vorstellungsrunde", "Vortrag"]
   },
   {
     "technicalId": "group-speech-bubble",
@@ -2295,14 +2295,14 @@
     "tags": ["Immobilien", "Fläche", "Mietfläche", "mieten"]
   },
   {
-    "technicalId": "plot-size",
-    "displayNameDe": "Grundstück Größe",
-    "tags": ["Grundstücksgröße", "Grundstück", "Immobilien", "Fläche"]
-  },
-  {
     "technicalId": "compare-arrows",
     "displayNameDe": "Pfeile Vergleich",
     "tags": ["vergleichen", "gegenüberstellen", "wechseln", "tauschen"]
+  },
+  {
+    "technicalId": "plot-size",
+    "displayNameDe": "Grundstück Größe",
+    "tags": ["Grundstücksgröße", "Grundstück", "Immobilien", "Fläche"]
   },
   {
     "technicalId": "grandmother",

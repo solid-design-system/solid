@@ -50,7 +50,16 @@ export async function processTailwind(
     }
 
     /**
-     * Step 2: Compile the css content with tailwindcss
+     * Step 2: Flatten nested CSS before tailwindcss.
+     * Since tailwindcss 4.3.5 the compiler resolves nesting natively (`&` -> `:is(parent)`),
+     * which breaks Sass-like suffix concatenation such as `&--modifier`.
+     */
+    css = await postcss([cssnested])
+      .process(css, { from: undefined })
+      .then(r => r.css);
+
+    /**
+     * Step 3: Compile the css content with tailwindcss
      */
     css = `${prepend.join('\n')} ${css}`;
 
@@ -74,7 +83,7 @@ export async function processTailwind(
     css = compiler.build(candidates);
 
     /**
-     * Step 3: Use PostCSS to resolve nested CSS, autoprefix and minify
+     * Step 4: Use PostCSS to resolve nested CSS, autoprefix and minify
      */
     const plugins = [cssnested, tailwindcss, autoprefixer];
     css = await postcss(plugins)
