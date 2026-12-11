@@ -462,7 +462,7 @@ export default class SdDropdown extends SolidElement {
           class=${cx(
             'panel-color-border border shadow sd-dropdown-color-background block',
             this.open ? 'pointer-events-auto' : 'pointer-events-none',
-            this.rounded && 'rounded-md'
+            this.rounded && 'rounded'
           )}
           aria-hidden=${this.open ? 'false' : 'true'}
           aria-labelledby="dropdown"
