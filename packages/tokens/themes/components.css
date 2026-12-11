@@ -142,6 +142,18 @@
   background-color: rgba(var(--sd-accordion__indicator-color, 45 157 0));
 }
 
+@utility sd-ai-label--primary-800-color-text {
+  color: rgba(var(--sd-ai-label--primary-800-color-text, 255 255 255));
+}
+
+@utility sd-ai-label--primary-800-subtle-color-background {
+  background-color: rgba(var(--sd-ai-label--primary-800-subtle-color-background, 5 21 48 / 0.56));
+}
+
+@utility sd-ai-label--white-subtle-color-background {
+  background-color: rgba(var(--sd-ai-label--white-subtle-color-background, 255 255 255 / 0.56));
+}
+
 @utility sd-audio__slide-bar--inverted-color-background {
   background-color: rgba(var(--sd-audio__slide-bar--inverted-color-background, 153 171 208));
 }
