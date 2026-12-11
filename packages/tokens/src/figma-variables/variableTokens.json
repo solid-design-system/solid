@@ -185,8 +185,8 @@
         "VariableID:43927:5024",
         "VariableID:43927:5025",
         "VariableID:43927:5026",
-        "VariableID:43927:5027",
         "VariableID:43927:5038",
+        "VariableID:43927:5027",
         "VariableID:43979:190",
         "VariableID:44917:19938",
         "VariableID:44917:19939",
@@ -590,8 +590,8 @@
         "VariableID:43979:261",
         "VariableID:43979:262",
         "VariableID:43979:263",
-        "VariableID:43979:299",
         "VariableID:43979:264",
+        "VariableID:43979:299",
         "VariableID:43979:300",
         "VariableID:43979:265",
         "VariableID:43979:301",
@@ -640,8 +640,8 @@
         "VariableID:43979:252",
         "VariableID:56149:47181",
         "VariableID:44271:64020",
-        "VariableID:44625:20357",
         "VariableID:58990:4429",
+        "VariableID:44625:20357",
         "VariableID:44762:16901",
         "VariableID:44271:64197",
         "VariableID:58510:2611",
@@ -799,8 +799,8 @@
         "VariableID:44029:1676",
         "VariableID:44029:1677",
         "VariableID:44029:1678",
-        "VariableID:44029:1679",
         "VariableID:44029:1684",
+        "VariableID:44029:1679",
         "VariableID:44029:1681",
         "VariableID:44029:1682",
         "VariableID:44029:1683",
@@ -1137,8 +1137,8 @@
         "VariableID:73155:1631",
         "VariableID:73510:4764",
         "VariableID:73621:32375",
-        "VariableID:74106:266915",
-        "VariableID:74106:266916"
+        "VariableID:74112:110",
+        "VariableID:74112:111"
       ]
     }
   },
@@ -33569,14 +33569,14 @@
       },
       "variableCollectionId": "VariableCollectionId:43174:55999"
     },
-    "VariableID:74106:266915": {
+    "VariableID:74112:110": {
       "codeSyntax": {
         "WEB": "var(--sd-badge--red--inverted-background)"
       },
       "description": "",
       "hiddenFromPublishing": false,
-      "id": "VariableID:74106:266915",
-      "key": "d1bec6e38dfc6ae19fbe83255d6689ad6d0f6fba",
+      "id": "VariableID:74112:110",
+      "key": "5dbfac99258d02e5d171e90ab46f282c309130fb",
       "name": "components/sd-badge/--red/--inverted/background",
       "remote": false,
       "resolvedType": "COLOR",
@@ -33611,14 +33611,14 @@
       },
       "variableCollectionId": "VariableCollectionId:43174:55999"
     },
-    "VariableID:74106:266916": {
+    "VariableID:74112:111": {
       "codeSyntax": {
         "WEB": "var(--sd-badge--red--inverted-text)"
       },
       "description": "",
       "hiddenFromPublishing": false,
-      "id": "VariableID:74106:266916",
-      "key": "2b927e7ef13a66dabced0e821ef20023b9a9e7b9",
+      "id": "VariableID:74112:111",
+      "key": "229a95ab8b5b0b0b0bd4b3cb9bd7f9abbb8a0600",
       "name": "components/sd-badge/--red/--inverted/text",
       "remote": false,
       "resolvedType": "COLOR",
