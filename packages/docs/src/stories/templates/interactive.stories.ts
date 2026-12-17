@@ -133,11 +133,11 @@ export const InputWithIconOnly = {
 export const TabGroupWithIconOnly = {
   name: 'Tab Group with Icon Only Interactive',
   render: () => html`
-    <div class="max-w-[410px]">
+    <div class="max-w-[368px]">
       <sd-tab-group activation="auto">
         <sd-tab slot="nav" panel="brand-manager">Brand Manager</sd-tab>
         <sd-tab-panel name="brand-manager">
-          <h3 class="sd-headline sd-headline--size-3xl">Cohesive Brand Experience</h3>
+          <h3 class="sd-headline sd-headline--size-xl !text-primary">Cohesive Brand Experience</h3>
           <p class="sd-leadtext sd-leadtext--size-lg">
             Brand managers benefit from a design system that ensures consistency, CD compliance, and a consistent user
             experience.
@@ -145,21 +145,21 @@ export const TabGroupWithIconOnly = {
         </sd-tab-panel>
         <sd-tab slot="nav" panel="product-team">Product Team</sd-tab>
         <sd-tab-panel name="product-team">
-          <h3 class="sd-headline sd-headline--size-3xl">Faster Product Delivery</h3>
+          <h3 class="sd-headline sd-headline--size-xl !text-primary">Faster Product Delivery</h3>
           <p class="sd-leadtext sd-leadtext--size-lg">
             Product teams ship faster with ready-to-use, tested and accessible components.
           </p>
         </sd-tab-panel>
         <sd-tab slot="nav" panel="developers">Developers</sd-tab>
         <sd-tab-panel name="developers">
-          <h3 class="sd-headline sd-headline--size-3xl">Reliable Building Blocks</h3>
+          <h3 class="sd-headline sd-headline--size-xl !text-primary">Reliable Building Blocks</h3>
           <p class="sd-leadtext sd-leadtext--size-lg">
             Developers rely on documented components that behave the same across projects.
           </p>
         </sd-tab-panel>
         <sd-tab slot="nav" panel="designers">Designers</sd-tab>
         <sd-tab-panel name="designers">
-          <h3 class="sd-headline sd-headline--size-3xl">One Source of Truth</h3>
+          <h3 class="sd-headline sd-headline--size-xl !text-primary">One Source of Truth</h3>
           <p class="sd-leadtext sd-leadtext--size-lg">
             Designers work with the same tokens and components that end up in code.
           </p>
