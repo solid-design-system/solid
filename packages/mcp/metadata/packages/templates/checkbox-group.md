@@ -60,7 +60,7 @@ version: 1.0.0
       Select a checkbox to proceed.
     </div>
   </div>
-  <div class="flex flex-col mt-6 md:flex-row md:justify-end">
+  <div class="flex flex-col mt-8 md:flex-row md:justify-end">
     <sd-tooltip id="submit-tooltip" trigger="hover focus" content="Select a checkbox to proceed.">
       <sd-button id="submit-button" class="w-full md:w-auto" type="submit" visually-disabled>Submit</sd-button>
     </sd-tooltip>
@@ -106,9 +106,6 @@ version: 1.0.0
     submitTooltip.disabled = hasSelection();
   }
 
-  // A visually disabled button swallows its click, so listen in the capture phase to show the error.
-  submitButton.addEventListener('click', () => !hasSelection() && handleError(), true);
-
   form.onsubmit = event => {
     event.preventDefault();
     handleSuccess();
@@ -119,7 +116,11 @@ version: 1.0.0
     checkbox.addEventListener('sd-change', () => {
       updateSubmitButton();
       if (hasSelection()) handleSuccess();
+      else handleError();
     })
   );
+
+  // Like the radio group template, the error text is shown by default.
+  handleError();
 </script>
 ```
