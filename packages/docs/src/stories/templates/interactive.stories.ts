@@ -55,7 +55,9 @@ export const RightIconWithLabel = {
   render: () => html`
     <div class="flex flex-wrap gap-8">
       <div class="flex items-center gap-2">
-        <img src="./images/brand-storybook.svg" alt="" width="40" height="40" />
+        <span class="flex items-center justify-center w-10 h-10 rounded-full bg-neutral-200">
+          <img src="./images/icon-storybook.svg" alt="" class="h-5" />
+        </span>
         <a
           href="https://storybook.js.org"
           target="_blank"
@@ -66,7 +68,9 @@ export const RightIconWithLabel = {
         </a>
       </div>
       <div class="flex items-center gap-2">
-        <img src="./images/brand-figma.svg" alt="" width="40" height="40" />
+        <span class="flex items-center justify-center w-10 h-10 rounded-full bg-neutral-200">
+          <img src="./images/icon-figma.svg" alt="" class="h-5" />
+        </span>
         <a
           href="https://www.figma.com"
           target="_blank"
