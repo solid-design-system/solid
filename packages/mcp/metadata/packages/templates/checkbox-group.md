@@ -2,7 +2,6 @@
 name: checkbox-group
 title: Checkbox Group
 components:
-  - sd-button
   - sd-change
   - sd-checkbox
   - sd-checkbox-group
@@ -10,72 +9,88 @@ components:
 version: 1.0.0
 ---
 
-## Template: Default
+## Template: Selectable Checkbox Group
 
 ```html
-<sd-checkbox-group size="lg">
-  <label slot="label">Checkbox group label</label>
-  <sd-checkbox value="1" checked>Checkbox 1</sd-checkbox>
-  <sd-checkbox value="2" checked>Checkbox 2</sd-checkbox>
-  <sd-checkbox value="3">Checkbox 3</sd-checkbox>
-</sd-checkbox-group>
+<div id="selectable-checkbox-group" class="flex flex-col gap-2">
+  <sd-checkbox id="select-all" size="lg" indeterminate><strong>Investment preferences</strong></sd-checkbox>
+  <sd-checkbox-group size="lg" class="pl-6" aria-labelledby="select-all">
+    <sd-checkbox value="sustainable" checked>Sustainable investments</sd-checkbox>
+    <sd-checkbox value="high-growth" checked>High-growth opportunities</sd-checkbox>
+    <sd-checkbox value="low-risk">Low-risk portfolios</sd-checkbox>
+  </sd-checkbox-group>
+</div>
+<script type="module">
+  await Promise.all([customElements.whenDefined('sd-checkbox'), customElements.whenDefined('sd-checkbox-group')]);
+
+  const root = document.getElementById('selectable-checkbox-group');
+  const selectAll = root.querySelector('#select-all');
+  const checkboxes = [...root.querySelectorAll('sd-checkbox-group sd-checkbox')];
+
+  const syncSelectAll = () => {
+    const checkedCount = checkboxes.filter(checkbox => checkbox.checked).length;
+    selectAll.checked = checkedCount === checkboxes.length;
+    selectAll.indeterminate = checkedCount > 0 && checkedCount < checkboxes.length;
+  };
+
+  selectAll.addEventListener('sd-change', () => {
+    checkboxes.forEach(checkbox => (checkbox.checked = selectAll.checked));
+    syncSelectAll();
+  });
+  checkboxes.forEach(checkbox => checkbox.addEventListener('sd-change', syncSelectAll));
+</script>
 ```
 
-## Template: Required Checkbox Group
+## Template: Checkbox Group with Error text
 
 ```html
-<form id="checkbox-group-form">
-  <sd-checkbox-group id="checkbox-group" aria-required="true">
-    <label slot="label">Required checkbox group*</label>
-    <sd-checkbox value="1">Checkbox 1</sd-checkbox>
-    <sd-checkbox value="2">Checkbox 2</sd-checkbox>
-    <sd-checkbox value="3">Checkbox 3</sd-checkbox>
-  </sd-checkbox-group>
-  <div id="group-invalid-icon-message" class="flex items-center gap-2 mt-2 hidden">
-    <sd-icon id="invalid-icon" part="invalid-icon" class="text-error" name="system/warning"></sd-icon>
-    <div id="invalid-message" class="text-error text-left" part="invalid-message" aria-live="polite">
-      Please fill in this field.
-    </div>
+<sd-checkbox-group id="checkbox-group" aria-required="true">
+  <label slot="label">Select the ETF updates you’d like to receive: *</label>
+  <sd-checkbox value="market-insights">Market insights</sd-checkbox>
+  <sd-checkbox value="performance-reports">Performance reports</sd-checkbox>
+  <sd-checkbox value="investment-opportunities">Investment opportunities</sd-checkbox>
+  <sd-checkbox value="educational-resources">Educational resources</sd-checkbox>
+</sd-checkbox-group>
+<div id="group-invalid-icon-message" class="flex items-center gap-2 mt-2">
+  <sd-icon id="invalid-icon" part="invalid-icon" class="text-error" name="system/warning"></sd-icon>
+  <div id="invalid-message" class="text-error text-left" part="invalid-message" aria-live="polite">
+    Select a checkbox to proceed.
   </div>
-  <sd-button type="submit" class="mt-4">Submit</sd-button>
-</form>
+</div>
 <script type="module">
-  await Promise.all([customElements.whenDefined('sd-button'), customElements.whenDefined('sd-checkbox')]).then(() => {
-    const form = document.getElementById('checkbox-group-form');
-    const checkboxGroup = form.querySelector('#checkbox-group');
-    const checkboxes = checkboxGroup.querySelectorAll('sd-checkbox');
-    const errorMessage = document.getElementById('group-invalid-icon-message');
+  await customElements.whenDefined('sd-checkbox');
 
-    function handleError() {
-      errorMessage.classList.remove('hidden');
-      checkboxes.forEach(checkbox => {
-        checkbox.setCustomValidity('Please fill in this field');
-        checkbox.shadowRoot?.querySelector('#invalid-icon-message')?.style.setProperty('display', 'none');
-      });
-      checkboxGroup.setAttribute('aria-invalid', 'true');
-    }
+  const checkboxGroup = document.getElementById('checkbox-group');
+  const checkboxes = checkboxGroup.querySelectorAll('sd-checkbox');
+  const errorMessage = document.getElementById('group-invalid-icon-message');
 
-    function handleSuccess() {
-      errorMessage.classList.add('hidden');
-      checkboxes.forEach(checkbox => {
-        checkbox.setCustomValidity('');
-        checkbox.reportValidity();
-      });
-    }
+  function handleError() {
+    errorMessage.classList.remove('hidden');
+    checkboxes.forEach(checkbox => {
+      checkbox.setCustomValidity('Select a checkbox to proceed.');
+      checkbox.shadowRoot?.querySelector('#invalid-icon-message')?.style.setProperty('display', 'none');
+      checkbox.reportValidity();
+    });
+    checkboxGroup.setAttribute('aria-invalid', 'true');
+  }
 
-    form.onsubmit = event => {
-      event.preventDefault();
-      const selectedValues = Array.from(checkboxes).filter(checkbox => checkbox.hasAttribute('checked'));
+  function handleSuccess() {
+    errorMessage.classList.add('hidden');
+    checkboxes.forEach(checkbox => {
+      checkbox.setCustomValidity('');
+      checkbox.reportValidity();
+    });
+    checkboxGroup.removeAttribute('aria-invalid');
+  }
 
-      if (selectedValues.length === 0) {
-        handleError();
-      } else {
-        handleSuccess();
-        alert('Login form submitted');
-      }
-    };
+  checkboxes.forEach(checkbox =>
+    checkbox.addEventListener('sd-change', () => {
+      if (Array.from(checkboxes).some(item => item.checked)) handleSuccess();
+      else handleError();
+    })
+  );
 
-    checkboxes.forEach(checkbox => checkbox.addEventListener('sd-change', handleSuccess));
-  });
+  // Like the radio group template, the error text is shown by default.
+  handleError();
 </script>
 ```
