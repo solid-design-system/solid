@@ -78,9 +78,11 @@ export const RequiredCheckboxGroup = {
           Select a checkbox to proceed.
         </div>
       </div>
-      <sd-tooltip id="submit-tooltip" trigger="hover focus" content="Select a checkbox to proceed." class="mt-4">
-        <sd-button id="submit-button" type="submit" visually-disabled>Submit</sd-button>
-      </sd-tooltip>
+      <div class="flex flex-col mt-6 md:flex-row md:justify-end">
+        <sd-tooltip id="submit-tooltip" trigger="hover focus" content="Select a checkbox to proceed.">
+          <sd-button id="submit-button" class="w-full md:w-auto" type="submit" visually-disabled>Submit</sd-button>
+        </sd-tooltip>
+      </div>
     </form>
     <script type="module">
       await Promise.all([
