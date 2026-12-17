@@ -17,31 +17,14 @@ components:
 version: 1.0.0
 ---
 
-## Template: Examples
-
-```html
-<div class="flex flex-col gap-12">
-  <button class="sd-interactive sd-interactive--reset" title="Action name">Text</button>
-  <button class="sd-interactive sd-interactive--reset" title="Action name">
-    <sd-icon name="system/image" label="Icon only button"></sd-icon>
-  </button>
-  <button class="sd-interactive sd-interactive--reset flex flex-row items-center gap-2" title="Action name">
-    <sd-icon name="system/image"></sd-icon>
-    <span>Text</span>
-  </button>
-  <button class="sd-interactive sd-interactive--reset flex flex-row items-center gap-2" title="Action name">
-    <span>Text</span>
-    <sd-icon name="system/image"></sd-icon>
-  </button>
-</div>
-```
-
 ## Template: Interactive with Right Icon with Label
 
 ```html
 <div class="flex flex-wrap gap-8">
   <div class="flex items-center gap-2">
-    <img src="./images/brand-storybook.svg" alt="" width="40" height="40" />
+    <span class="flex items-center justify-center w-10 h-10 rounded-full bg-neutral-200">
+      <img src="./images/icon-storybook.svg" alt="" class="h-5" />
+    </span>
     <a
       href="https://storybook.js.org"
       target="_blank"
@@ -52,7 +35,9 @@ version: 1.0.0
     </a>
   </div>
   <div class="flex items-center gap-2">
-    <img src="./images/brand-figma.svg" alt="" width="40" height="40" />
+    <span class="flex items-center justify-center w-10 h-10 rounded-full bg-neutral-200">
+      <img src="./images/icon-figma.svg" alt="" class="h-5" />
+    </span>
     <a
       href="https://www.figma.com"
       target="_blank"

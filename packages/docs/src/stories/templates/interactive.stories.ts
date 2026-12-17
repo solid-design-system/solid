@@ -21,33 +21,6 @@ export default {
 };
 
 /**
- * Examples of the `sd-interactive` class:
- *
- * - Label only
- * - Icon only
- * - Left icon with label
- * - Label with right icon
- */
-export const Examples = {
-  render: () => html`
-    <div class="flex flex-col gap-12">
-      <button class="sd-interactive sd-interactive--reset" title="Action name">Text</button>
-      <button class="sd-interactive sd-interactive--reset" title="Action name">
-        <sd-icon name="system/image" label="Icon only button"></sd-icon>
-      </button>
-      <button class="sd-interactive sd-interactive--reset flex flex-row items-center gap-2" title="Action name">
-        <sd-icon name="system/image"></sd-icon>
-        <span>Text</span>
-      </button>
-      <button class="sd-interactive sd-interactive--reset flex flex-row items-center gap-2" title="Action name">
-        <span>Text</span>
-        <sd-icon name="system/image"></sd-icon>
-      </button>
-    </div>
-  `
-};
-
-/**
  * Example of how to use the interactive component with a leading brand icon and a trailing arrow icon to create labelled link elements. Use this pattern to direct users to external tools or resources, such as Storybook or Figma.
  */
 export const RightIconWithLabel = {
