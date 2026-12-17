@@ -3,12 +3,13 @@ name: interactive
 title: Interactive
 components:
   - sd-headline
-  - sd-headline--size-2xl
+  - sd-headline--size-3xl
   - sd-icon
   - sd-input
   - sd-interactive
   - sd-interactive--reset
   - sd-leadtext
+  - sd-leadtext--size-lg
   - sd-navigation-item
   - sd-tab
   - sd-tab-group
@@ -54,7 +55,7 @@ version: 1.0.0
 
 ```html
 <div class="max-w-[391px]">
-  <sd-navigation-item vertical>
+  <sd-navigation-item vertical separated href="javascript:void(0)">
     <span class="font-bold">Sustainable investing</span>
     <span slot="description">
       Investing helps your money grow over time, opening doors to financial freedom and long-term security. Start small,
@@ -115,26 +116,32 @@ version: 1.0.0
   <sd-tab-group activation="auto">
     <sd-tab slot="nav" panel="brand-manager">Brand Manager</sd-tab>
     <sd-tab-panel name="brand-manager">
-      <h3 class="sd-headline sd-headline--size-2xl">Cohesive Brand Experience</h3>
-      <p class="sd-leadtext">
+      <h3 class="sd-headline sd-headline--size-3xl">Cohesive Brand Experience</h3>
+      <p class="sd-leadtext sd-leadtext--size-lg">
         Brand managers benefit from a design system that ensures consistency, CD compliance, and a consistent user
         experience.
       </p>
     </sd-tab-panel>
     <sd-tab slot="nav" panel="product-team">Product Team</sd-tab>
     <sd-tab-panel name="product-team">
-      <h3 class="sd-headline sd-headline--size-2xl">Faster Product Delivery</h3>
-      <p class="sd-leadtext">Product teams ship faster with ready-to-use, tested and accessible components.</p>
+      <h3 class="sd-headline sd-headline--size-3xl">Faster Product Delivery</h3>
+      <p class="sd-leadtext sd-leadtext--size-lg">
+        Product teams ship faster with ready-to-use, tested and accessible components.
+      </p>
     </sd-tab-panel>
     <sd-tab slot="nav" panel="developers">Developers</sd-tab>
     <sd-tab-panel name="developers">
-      <h3 class="sd-headline sd-headline--size-2xl">Reliable Building Blocks</h3>
-      <p class="sd-leadtext">Developers rely on documented components that behave the same across projects.</p>
+      <h3 class="sd-headline sd-headline--size-3xl">Reliable Building Blocks</h3>
+      <p class="sd-leadtext sd-leadtext--size-lg">
+        Developers rely on documented components that behave the same across projects.
+      </p>
     </sd-tab-panel>
     <sd-tab slot="nav" panel="designers">Designers</sd-tab>
     <sd-tab-panel name="designers">
-      <h3 class="sd-headline sd-headline--size-2xl">One Source of Truth</h3>
-      <p class="sd-leadtext">Designers work with the same tokens and components that end up in code.</p>
+      <h3 class="sd-headline sd-headline--size-3xl">One Source of Truth</h3>
+      <p class="sd-leadtext sd-leadtext--size-lg">
+        Designers work with the same tokens and components that end up in code.
+      </p>
     </sd-tab-panel>
   </sd-tab-group>
 </div>
