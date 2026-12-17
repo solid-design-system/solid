@@ -143,7 +143,6 @@ export const TabGroupWithIconOnly = {
       <sd-tab-group id="interactive-tab-group" activation="auto">
         <sd-tab slot="nav" panel="brand-manager">Brand Manager</sd-tab>
         <sd-tab-panel name="brand-manager">
-          <h3 class="sd-headline sd-headline--size-3xl !text-2xl">Cohesive Brand Experience</h3>
           <p class="sd-leadtext sd-leadtext--size-lg">
             Brand managers benefit from a design system that ensures consistency, CD compliance, and a consistent user
             experience.
@@ -151,21 +150,18 @@ export const TabGroupWithIconOnly = {
         </sd-tab-panel>
         <sd-tab slot="nav" panel="product-team">Product Team</sd-tab>
         <sd-tab-panel name="product-team">
-          <h3 class="sd-headline sd-headline--size-3xl !text-2xl">Faster Product Delivery</h3>
           <p class="sd-leadtext sd-leadtext--size-lg">
             Product teams ship faster with ready-to-use, tested and accessible components.
           </p>
         </sd-tab-panel>
         <sd-tab slot="nav" panel="developers">Developers</sd-tab>
         <sd-tab-panel name="developers">
-          <h3 class="sd-headline sd-headline--size-3xl !text-2xl">Reliable Building Blocks</h3>
           <p class="sd-leadtext sd-leadtext--size-lg">
             Developers rely on documented components that behave the same across projects.
           </p>
         </sd-tab-panel>
         <sd-tab slot="nav" panel="designers">Designers</sd-tab>
         <sd-tab-panel name="designers">
-          <h3 class="sd-headline sd-headline--size-3xl !text-2xl">One Source of Truth</h3>
           <p class="sd-leadtext sd-leadtext--size-lg">
             Designers work with the same tokens and components that end up in code.
           </p>
