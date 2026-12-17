@@ -64,41 +64,25 @@ export const Default = {
 export const RequiredCheckboxGroup = {
   name: 'Checkbox Group with Error text',
   render: () => html`
-    <form id="checkbox-group-form">
-      <sd-checkbox-group id="checkbox-group" aria-required="true">
-        <label slot="label">Select the ETF updates you’d like to receive: *</label>
-        <sd-checkbox value="market-insights">Market insights</sd-checkbox>
-        <sd-checkbox value="performance-reports">Performance reports</sd-checkbox>
-        <sd-checkbox value="investment-opportunities">Investment opportunities</sd-checkbox>
-        <sd-checkbox value="educational-resources">Educational resources</sd-checkbox>
-      </sd-checkbox-group>
-      <div id="group-invalid-icon-message" class="flex items-center gap-2 mt-2 hidden">
-        <sd-icon id="invalid-icon" part="invalid-icon" class="text-error" name="system/warning"></sd-icon>
-        <div id="invalid-message" class="text-error text-left" part="invalid-message" aria-live="polite">
-          Select a checkbox to proceed.
-        </div>
+    <sd-checkbox-group id="checkbox-group" aria-required="true">
+      <label slot="label">Select the ETF updates you’d like to receive: *</label>
+      <sd-checkbox value="market-insights">Market insights</sd-checkbox>
+      <sd-checkbox value="performance-reports">Performance reports</sd-checkbox>
+      <sd-checkbox value="investment-opportunities">Investment opportunities</sd-checkbox>
+      <sd-checkbox value="educational-resources">Educational resources</sd-checkbox>
+    </sd-checkbox-group>
+    <div id="group-invalid-icon-message" class="flex items-center gap-2 mt-2">
+      <sd-icon id="invalid-icon" part="invalid-icon" class="text-error" name="system/warning"></sd-icon>
+      <div id="invalid-message" class="text-error text-left" part="invalid-message" aria-live="polite">
+        Select a checkbox to proceed.
       </div>
-      <div class="flex flex-col mt-8 md:flex-row md:justify-end">
-        <sd-tooltip id="submit-tooltip" trigger="hover focus" content="Select a checkbox to proceed.">
-          <sd-button id="submit-button" class="w-full md:w-auto" type="submit" visually-disabled>Submit</sd-button>
-        </sd-tooltip>
-      </div>
-    </form>
+    </div>
     <script type="module">
-      await Promise.all([
-        customElements.whenDefined('sd-button'),
-        customElements.whenDefined('sd-checkbox'),
-        customElements.whenDefined('sd-tooltip')
-      ]);
+      await customElements.whenDefined('sd-checkbox');
 
-      const form = document.getElementById('checkbox-group-form');
-      const checkboxGroup = form.querySelector('#checkbox-group');
+      const checkboxGroup = document.getElementById('checkbox-group');
       const checkboxes = checkboxGroup.querySelectorAll('sd-checkbox');
       const errorMessage = document.getElementById('group-invalid-icon-message');
-      const submitButton = document.getElementById('submit-button');
-      const submitTooltip = document.getElementById('submit-tooltip');
-
-      const hasSelection = () => Array.from(checkboxes).some(checkbox => checkbox.checked);
 
       function handleError() {
         errorMessage.classList.remove('hidden');
@@ -119,21 +103,9 @@ export const RequiredCheckboxGroup = {
         checkboxGroup.removeAttribute('aria-invalid');
       }
 
-      function updateSubmitButton() {
-        submitButton.visuallyDisabled = !hasSelection();
-        submitTooltip.disabled = hasSelection();
-      }
-
-      form.onsubmit = event => {
-        event.preventDefault();
-        handleSuccess();
-        alert('Login form submitted');
-      };
-
       checkboxes.forEach(checkbox =>
         checkbox.addEventListener('sd-change', () => {
-          updateSubmitButton();
-          if (hasSelection()) handleSuccess();
+          if (Array.from(checkboxes).some(item => item.checked)) handleSuccess();
           else handleError();
         })
       );
