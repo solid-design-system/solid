@@ -15,15 +15,16 @@ version: 1.0.0
 ## Template: Accordion Group with White Background
 
 ```html
-<div class="bg-white p-8">
+<div class="bg-white border border-neutral-400 p-8">
   <sd-accordion-group>
-    <sd-accordion summary="Shareholder structure">
+    <sd-accordion summary="Shareholder structure" open>
       <figure class="sd-media">
         <img
           class="w-full aspect-ratio"
-          src="./placeholders/images/collaboration.jpg"
-          alt="Two men in business attire sitting on a sofa in a modern office, smiling and looking at a laptop screen."
+          src="./images/accordion-shareholder-structure.jpg"
+          alt="Donut chart of the shareholder structure: DZ BANK AG holds 72.34%, VR GbR 24.35% and German local cooperative banks 3.41%."
         />
+        <figcaption>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula</figcaption>
       </figure>
       <p class="sd-paragraph mt-4">
         Union Investment is the dedicated asset manager within the German cooperative financial network. All
@@ -38,8 +39,8 @@ version: 1.0.0
       <figure class="sd-media">
         <img
           class="w-full aspect-ratio"
-          src="./placeholders/images/coins.jpg"
-          alt="Close-up of hands stacking coins into small piles on a table, suggesting financial planning or saving."
+          src="./images/accordion-cooperative-network.jpg"
+          alt="Logos of the German cooperative financial network, including Union Investment, R+V, easyCredit, DZ BANK, DZ HYP and Volksbanken Raiffeisenbanken."
         />
       </figure>
     </sd-accordion>
@@ -71,9 +72,10 @@ version: 1.0.0
       <figure class="sd-media">
         <img
           class="w-full aspect-ratio"
-          src="./placeholders/images/collaboration.jpg"
-          alt="Two men in business attire sitting on a sofa in a modern office, smiling and looking at a laptop screen."
+          src="./images/accordion-shareholder-structure.jpg"
+          alt="Donut chart of the shareholder structure: DZ BANK AG holds 72.34%, VR GbR 24.35% and German local cooperative banks 3.41%."
         />
+        <figcaption>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula</figcaption>
       </figure>
       <p class="sd-paragraph mt-4">
         Union Investment is the dedicated asset manager within the German cooperative financial network. All
@@ -81,15 +83,15 @@ version: 1.0.0
         us to maintain a sustainable business model and develop strong, long-term client relationships.
       </p>
     </sd-accordion>
-    <sd-accordion summary="Cooperative financial network">
+    <sd-accordion summary="Cooperative financial network" open>
       <h3 class="sd-headline sd-headline--size-xl mb-4">
         Union Investment is the asset manager within the German cooperative financial Network.
       </h3>
       <figure class="sd-media">
         <img
           class="w-full aspect-ratio"
-          src="./placeholders/images/coins.jpg"
-          alt="Close-up of hands stacking coins into small piles on a table, suggesting financial planning or saving."
+          src="./images/accordion-cooperative-network.jpg"
+          alt="Logos of the German cooperative financial network, including Union Investment, R+V, easyCredit, DZ BANK, DZ HYP and Volksbanken Raiffeisenbanken."
         />
       </figure>
     </sd-accordion>
@@ -121,9 +123,10 @@ version: 1.0.0
       <figure class="sd-media">
         <img
           class="w-full aspect-ratio"
-          src="./placeholders/images/collaboration.jpg"
-          alt="Two men in business attire sitting on a sofa in a modern office, smiling and looking at a laptop screen."
+          src="./images/accordion-shareholder-structure.jpg"
+          alt="Donut chart of the shareholder structure: DZ BANK AG holds 72.34%, VR GbR 24.35% and German local cooperative banks 3.41%."
         />
+        <figcaption>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula</figcaption>
       </figure>
       <p class="sd-paragraph mt-4">
         Union Investment is the dedicated asset manager within the German cooperative financial network. All
@@ -138,12 +141,12 @@ version: 1.0.0
       <figure class="sd-media">
         <img
           class="w-full aspect-ratio"
-          src="./placeholders/images/coins.jpg"
-          alt="Close-up of hands stacking coins into small piles on a table, suggesting financial planning or saving."
+          src="./images/accordion-cooperative-network.jpg"
+          alt="Logos of the German cooperative financial network, including Union Investment, R+V, easyCredit, DZ BANK, DZ HYP and Volksbanken Raiffeisenbanken."
         />
       </figure>
     </sd-accordion>
-    <sd-accordion summary="Investment philosophy">
+    <sd-accordion summary="Investment philosophy" open>
       <div class="sd-prose">
         <p>
           Our investment philosophy is based on our belief that markets are inefficient. Long-term outperformance is,
