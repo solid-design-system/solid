@@ -87,27 +87,30 @@ version: 1.0.0
   }
 </style>
 
-<sd-header class="max-w-[650px]" fixed shadow>
-  <div class="flex justify-between items-center">
-    <a class="flex flex-shrink" href="#">
-      <img class="h-8 w-auto object-contain" src="${currentTheme.logoLg}" alt="${currentTheme.logoAlt}" />
-    </a>
-    <div class="flex">
-      <sd-navigation-item class="relative">
-        <sd-icon name="system/bell" class="text-xl" label="Open Notifications"></sd-icon>
+<div class="w-[375px] max-w-full border border-neutral-400 pb-24">
+  <sd-header shadow>
+    <div class="flex justify-between items-center">
+      <a class="flex flex-shrink" href="#">
+        <img class="h-8 w-auto object-contain" src="${currentTheme.logoLg}" alt="${currentTheme.logoAlt}" />
+      </a>
+      <div class="flex">
+        <sd-navigation-item>
+          <span class="relative inline-flex">
+            <sd-icon name="system/bell" class="text-xl" label="Open Notifications"></sd-icon>
+            <sd-badge class="absolute -top-2 left-[calc(100%-0.5rem)]" size="md">
+              +99
+              <span class="sr-only">Notifications</span>
+            </sd-badge>
+          </span>
+        </sd-navigation-item>
 
-        <sd-badge class="absolute -top-2 -right-5" size="md">
-          +99
-          <span class="sr-only">Notifications</span>
-        </sd-badge>
-      </sd-navigation-item>
-
-      <sd-navigation-item>
-        <sd-icon name="system/menu" class="text-xl" label="Open menu"></sd-icon>
-      </sd-navigation-item>
+        <sd-navigation-item>
+          <sd-icon name="system/menu" class="text-xl" label="Open menu"></sd-icon>
+        </sd-navigation-item>
+      </div>
     </div>
-  </div>
-</sd-header>
+  </sd-header>
+</div>
 ```
 
 ## Template: Interactive Increment
