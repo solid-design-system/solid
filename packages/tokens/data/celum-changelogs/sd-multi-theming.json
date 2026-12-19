@@ -2386,6 +2386,42 @@
             }
           ]
         }
+      },
+      {
+        "date": "2026-10-16",
+        "icons": {
+          "added": [
+            {
+              "name": "KI.svg",
+              "technicalId": "ai",
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1103781_KI.svg",
+              "tags": ["KI", "AI", "generative KI"]
+            }
+          ],
+          "removed": [],
+          "modified": []
+        }
+      },
+      {
+        "date": "2026-11-06",
+        "icons": {
+          "added": [],
+          "removed": [],
+          "modified": [
+            {
+              "name": "Auge_durchgestrichen.svg",
+              "technicalId": "eye-crossed-out",
+              "urlSvg": "https://cdn.dam.union-investment.de/original/564119_Auge_durchgestrichen.svg",
+              "tags": ["Passwort ausblenden", "Passwort verstecken"]
+            },
+            {
+              "name": "Kalender_hinzufuegen.svg",
+              "technicalId": "calendar-plus",
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1013618_Kalender_hinzufuegen.svg",
+              "tags": ["abonnieren", "planen", "erstellen"]
+            }
+          ]
+        }
       }
     ],
     "content": [
@@ -16976,9 +17012,81 @@
             }
           ]
         }
+      },
+      {
+        "date": "2026-10-13",
+        "icons": {
+          "added": [
+            {
+              "name": "Muehle_Pfeffer_UI-Blau_UI-Gruen.svg",
+              "technicalId": "mill-pepper",
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1102633_Muehle_Pfeffer_UI-Blau_UI-Gruen.svg",
+              "tags": ["Gewürze", "Essen"]
+            },
+            {
+              "name": "Muehle_Salz_UI-Blau_UI-Gruen.svg",
+              "technicalId": "mill-salt",
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1102637_Muehle_Salz_UI-Blau_UI-Gruen.svg",
+              "tags": ["Gewürze", "Essen"]
+            },
+            {
+              "name": "Pause_UI-Blau_UI-Gruen.svg",
+              "technicalId": "pause",
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1102641_Pause_UI-Blau_UI-Gruen.svg",
+              "tags": ["unterbrechen", "Wiedergabesteuerung", "anhalten", "Steuerung"]
+            }
+          ],
+          "removed": [],
+          "modified": []
+        }
+      },
+      {
+        "date": "2026-10-16",
+        "icons": {
+          "added": [],
+          "removed": [],
+          "modified": [
+            {
+              "name": "Herz_Hand_UI-Blau_UI-Gruen.svg",
+              "technicalId": "heart-hand",
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1103050_Herz_Hand_UI-Blau_UI-Gruen.svg",
+              "tags": ["Geste", "koreanisches Herz", "Handgeste"]
+            }
+          ]
+        }
+      },
+      {
+        "date": "2026-11-06",
+        "icons": {
+          "added": [
+            {
+              "name": "Padel_UI-Blau_UI-Gruen.svg",
+              "technicalId": "paddle",
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1110955_Padel_UI-Blau_UI-Gruen.svg",
+              "tags": ["Paddle", "Tennis", "Sport"]
+            }
+          ],
+          "removed": ["Paddle_UI-Blau_UI-Gruen_Pfad.svg", "Paddle_Weiss_UI-Gruen_Pfad.svg"],
+          "modified": []
+        }
+      },
+      {
+        "date": "2026-12-04",
+        "icons": {
+          "added": [],
+          "removed": [],
+          "modified": [
+            {
+              "name": "Pizza_UI-Blau_UI-Gruen.svg",
+              "technicalId": "pizza",
+              "urlSvg": "https://cdn.dam.union-investment.de/original/497532_Pizza_UI-Blau_UI-Gruen.svg",
+              "tags": ["Mischfond", "Mischung", "Komponenten"]
+            }
+          ]
+        }
       }
     ],
-    "lastCheck": "9/29/2026"
+    "lastCheck": "12/19/2026"
   },
   "bb": {
     "system": [
@@ -17714,6 +17822,436 @@
             }
           ]
         }
+      },
+      {
+        "date": "2026-12-11",
+        "icons": {
+          "added": [
+            {
+              "name": "dialog.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124863_dialog.svg",
+              "tags": []
+            },
+            {
+              "name": "file-mb.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124867_file-mb.svg",
+              "tags": []
+            },
+            {
+              "name": "leaf.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124864_leaf.svg",
+              "tags": []
+            },
+            {
+              "name": "piggy-bank.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124865_piggy-bank.svg",
+              "tags": []
+            },
+            {
+              "name": "play-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124866_play-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "sort-down-filled.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124869_sort-down-filled.svg",
+              "tags": []
+            },
+            {
+              "name": "sort-down.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124868_sort-down.svg",
+              "tags": []
+            },
+            {
+              "name": "sort-up-filled.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124871_sort-up-filled.svg",
+              "tags": []
+            },
+            {
+              "name": "sort-up.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124870_sort-up.svg",
+              "tags": []
+            },
+            {
+              "name": "trash.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124872_trash.svg",
+              "tags": []
+            }
+          ],
+          "removed": [],
+          "modified": [
+            {
+              "name": "anchor-link.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052353_anchor-link.svg",
+              "tags": []
+            },
+            {
+              "name": "arrow-left.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052354_arrow-left.svg",
+              "tags": []
+            },
+            {
+              "name": "arrow-right.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052355_arrow-right.svg",
+              "tags": []
+            },
+            {
+              "name": "calendar.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052322_calendar.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-bottom.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073702_chevron-bottom.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-left.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052320_chevron-left.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-right.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073703_chevron-right.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-small-left.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1069944_chevron-small-left.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-small-right.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1069943_chevron-small-right.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-top.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052326_chevron-top.svg",
+              "tags": []
+            },
+            {
+              "name": "chevrons-small-left.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1069946_chevrons-small-left.svg",
+              "tags": []
+            },
+            {
+              "name": "chevrons-small-right.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1069945_chevrons-small-right.svg",
+              "tags": []
+            },
+            {
+              "name": "clock.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073697_clock.svg",
+              "tags": []
+            },
+            {
+              "name": "close-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052330_close-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "close.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073699_close.svg",
+              "tags": []
+            },
+            {
+              "name": "confirm-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052331_confirm-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "dashboard.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052356_dashboard.svg",
+              "tags": []
+            },
+            {
+              "name": "download.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052357_download.svg",
+              "tags": []
+            },
+            {
+              "name": "e-mail.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052358_e-mail.svg",
+              "tags": []
+            },
+            {
+              "name": "exclamation-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052332_exclamation-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "external-link.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052360_external-link.svg",
+              "tags": []
+            },
+            {
+              "name": "eye-crossed-out.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052334_eye-crossed-out.svg",
+              "tags": []
+            },
+            {
+              "name": "eye-open.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1069947_eye-open.svg",
+              "tags": []
+            },
+            {
+              "name": "file-pdf.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052359_file-pdf.svg",
+              "tags": []
+            },
+            {
+              "name": "folder.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052361_folder.svg",
+              "tags": []
+            },
+            {
+              "name": "globe.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052335_globe.svg",
+              "tags": []
+            },
+            {
+              "name": "home.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052337_home.svg",
+              "tags": []
+            },
+            {
+              "name": "image.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052362_image.svg",
+              "tags": []
+            },
+            {
+              "name": "info-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073696_info-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "list.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052363_list.svg",
+              "tags": []
+            },
+            {
+              "name": "lock-locked.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052365_lock-locked.svg",
+              "tags": []
+            },
+            {
+              "name": "lock-open.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052364_lock-open.svg",
+              "tags": []
+            },
+            {
+              "name": "log-out.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052366_log-out.svg",
+              "tags": []
+            },
+            {
+              "name": "magnifying-glass.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052338_magnifying-glass.svg",
+              "tags": []
+            },
+            {
+              "name": "menu.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052339_menu.svg",
+              "tags": []
+            },
+            {
+              "name": "minus-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073700_minus-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "minus.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052340_minus.svg",
+              "tags": []
+            },
+            {
+              "name": "more-functions.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052342_more-functions.svg",
+              "tags": []
+            },
+            {
+              "name": "mute.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052343_mute.svg",
+              "tags": []
+            },
+            {
+              "name": "pause.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052344_pause.svg",
+              "tags": []
+            },
+            {
+              "name": "pen.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052367_pen.svg",
+              "tags": []
+            },
+            {
+              "name": "phone.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052368_phone.svg",
+              "tags": []
+            },
+            {
+              "name": "play.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052345_play.svg",
+              "tags": []
+            },
+            {
+              "name": "plus-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073698_plus-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "position.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052369_position.svg",
+              "tags": []
+            },
+            {
+              "name": "print.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052370_print.svg",
+              "tags": []
+            },
+            {
+              "name": "reload.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052347_reload.svg",
+              "tags": []
+            },
+            {
+              "name": "share.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052371_share.svg",
+              "tags": []
+            },
+            {
+              "name": "shopping-cart-crossed-out.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052373_shopping-cart-crossed-out.svg",
+              "tags": []
+            },
+            {
+              "name": "shopping-cart.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052372_shopping-cart.svg",
+              "tags": []
+            },
+            {
+              "name": "slider.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052348_slider.svg",
+              "tags": []
+            },
+            {
+              "name": "star-empty.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1074012_star-empty.svg",
+              "tags": []
+            },
+            {
+              "name": "star-filled.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1074011_star-filled.svg",
+              "tags": []
+            },
+            {
+              "name": "table.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052376_table.svg",
+              "tags": []
+            },
+            {
+              "name": "transcript.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073701_transcript.svg",
+              "tags": []
+            },
+            {
+              "name": "upload.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073761_upload.svg",
+              "tags": []
+            },
+            {
+              "name": "user.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052377_user.svg",
+              "tags": []
+            },
+            {
+              "name": "volume.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052350_volume.svg",
+              "tags": []
+            },
+            {
+              "name": "warning.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052351_warning.svg",
+              "tags": []
+            },
+            {
+              "name": "website.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052352_website.svg",
+              "tags": []
+            }
+          ]
+        }
       }
     ],
     "content": [
@@ -17755,9 +18293,157 @@
             }
           ]
         }
+      },
+      {
+        "date": "2026-12-11",
+        "icons": {
+          "added": [
+            {
+              "name": "bricks.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125763_bricks.svg",
+              "tags": []
+            },
+            {
+              "name": "circle-hook.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124459_circle-hook.svg",
+              "tags": []
+            },
+            {
+              "name": "circuit-euro.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124460_circuit-euro.svg",
+              "tags": []
+            },
+            {
+              "name": "coins.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124461_coins.svg",
+              "tags": []
+            },
+            {
+              "name": "compare-arrows.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124462_compare-arrows.svg",
+              "tags": []
+            },
+            {
+              "name": "euro-hand.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124463_euro-hand.svg",
+              "tags": []
+            },
+            {
+              "name": "fluctuation-range.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124464_fluctuation-range.svg",
+              "tags": []
+            },
+            {
+              "name": "hand-plant.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124465_hand-plant.svg",
+              "tags": []
+            },
+            {
+              "name": "microphone.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125761_microphone.svg",
+              "tags": []
+            },
+            {
+              "name": "people-files.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124467_people-files.svg",
+              "tags": []
+            },
+            {
+              "name": "piggy-bank-euro.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125762_piggy-bank-euro.svg",
+              "tags": []
+            },
+            {
+              "name": "protective-shield-hook.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124471_protective-shield-hook.svg",
+              "tags": []
+            },
+            {
+              "name": "rocket-cloud.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125764_rocket-cloud.svg",
+              "tags": []
+            },
+            {
+              "name": "rocket.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125765_rocket.svg",
+              "tags": []
+            },
+            {
+              "name": "scale-question-answer.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124470_scale-question-answer.svg",
+              "tags": []
+            },
+            {
+              "name": "screen-person.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124472_screen-person.svg",
+              "tags": []
+            },
+            {
+              "name": "signpost.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125766_signpost.svg",
+              "tags": []
+            },
+            {
+              "name": "statement.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124473_statement.svg",
+              "tags": []
+            }
+          ],
+          "removed": [],
+          "modified": [
+            {
+              "name": "calculator.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124458_calculator.svg",
+              "tags": []
+            },
+            {
+              "name": "image.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124466_image.svg",
+              "tags": []
+            },
+            {
+              "name": "person-newspaper.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124469_person-newspaper.svg",
+              "tags": []
+            },
+            {
+              "name": "podcast.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124468_podcast.svg",
+              "tags": []
+            },
+            {
+              "name": "video.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124474_video.svg",
+              "tags": []
+            }
+          ]
+        }
       }
     ],
-    "lastCheck": "9/29/2026"
+    "lastCheck": "12/19/2026"
   },
   "sp": {
     "system": [],
@@ -18498,6 +19184,655 @@
             }
           ]
         }
+      },
+      {
+        "date": "2026-12-11",
+        "icons": {
+          "added": [
+            {
+              "name": "dialog.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124893_dialog.svg",
+              "tags": []
+            },
+            {
+              "name": "file-mb.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124894_file-mb.svg",
+              "tags": []
+            },
+            {
+              "name": "leaf.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124895_leaf.svg",
+              "tags": []
+            },
+            {
+              "name": "piggy-bank.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124896_piggy-bank.svg",
+              "tags": []
+            },
+            {
+              "name": "play-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124887_play-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "sort-down-filled.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124889_sort-down-filled.svg",
+              "tags": []
+            },
+            {
+              "name": "sort-down.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124888_sort-down.svg",
+              "tags": []
+            },
+            {
+              "name": "sort-up-filled.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124891_sort-up-filled.svg",
+              "tags": []
+            },
+            {
+              "name": "sort-up.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124890_sort-up.svg",
+              "tags": []
+            },
+            {
+              "name": "trash.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124892_trash.svg",
+              "tags": []
+            }
+          ],
+          "removed": [],
+          "modified": [
+            {
+              "name": "arrow-left.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073785_arrow-left.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-bottom.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073787_chevron-bottom.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-left.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073788_chevron-left.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-right.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073789_chevron-right.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-top.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073794_chevron-top.svg",
+              "tags": []
+            },
+            {
+              "name": "close.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073796_close.svg",
+              "tags": []
+            },
+            {
+              "name": "dashboard.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073799_dashboard.svg",
+              "tags": []
+            },
+            {
+              "name": "download.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073800_download.svg",
+              "tags": []
+            },
+            {
+              "name": "external-link.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073803_external-link.svg",
+              "tags": []
+            },
+            {
+              "name": "file-pdf.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073807_file-pdf.svg",
+              "tags": []
+            },
+            {
+              "name": "globe.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073808_globe.svg",
+              "tags": []
+            },
+            {
+              "name": "home.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073810_home.svg",
+              "tags": []
+            },
+            {
+              "name": "list.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073811_list.svg",
+              "tags": []
+            },
+            {
+              "name": "lock-open.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073815_lock-open.svg",
+              "tags": []
+            },
+            {
+              "name": "position.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073767_position.svg",
+              "tags": []
+            },
+            {
+              "name": "share.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073770_share.svg",
+              "tags": []
+            },
+            {
+              "name": "shopping-cart-crossed-out.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073772_shopping-cart-crossed-out.svg",
+              "tags": []
+            },
+            {
+              "name": "shopping-cart.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073771_shopping-cart.svg",
+              "tags": []
+            },
+            {
+              "name": "star-empty.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073774_star-empty.svg",
+              "tags": []
+            },
+            {
+              "name": "table.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073776_table.svg",
+              "tags": []
+            },
+            {
+              "name": "transcript.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073777_transcript.svg",
+              "tags": []
+            },
+            {
+              "name": "user.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073779_user.svg",
+              "tags": []
+            },
+            {
+              "name": "volume.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073780_volume.svg",
+              "tags": []
+            },
+            {
+              "name": "warning.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073781_warning.svg",
+              "tags": []
+            },
+            {
+              "name": "website.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073782_website.svg",
+              "tags": []
+            }
+          ]
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "icons": {
+          "added": [],
+          "removed": [],
+          "modified": [
+            {
+              "name": "anchor-link.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073783_anchor-link.svg",
+              "tags": []
+            },
+            {
+              "name": "arrow-left.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073785_arrow-left.svg",
+              "tags": []
+            },
+            {
+              "name": "arrow-right.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073784_arrow-right.svg",
+              "tags": []
+            },
+            {
+              "name": "calendar.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073786_calendar.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-bottom.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073787_chevron-bottom.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-left.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073788_chevron-left.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-right.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073789_chevron-right.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-small-left.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073790_chevron-small-left.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-small-right.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073791_chevron-small-right.svg",
+              "tags": []
+            },
+            {
+              "name": "chevron-top.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073794_chevron-top.svg",
+              "tags": []
+            },
+            {
+              "name": "chevrons-small-left.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073792_chevrons-small-left.svg",
+              "tags": []
+            },
+            {
+              "name": "chevrons-small-right.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073793_chevrons-small-right.svg",
+              "tags": []
+            },
+            {
+              "name": "clock.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073795_clock.svg",
+              "tags": []
+            },
+            {
+              "name": "close-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073797_close-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "close.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073796_close.svg",
+              "tags": []
+            },
+            {
+              "name": "confirm-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073798_confirm-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "dashboard.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073799_dashboard.svg",
+              "tags": []
+            },
+            {
+              "name": "dialog.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124893_dialog.svg",
+              "tags": []
+            },
+            {
+              "name": "download.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073800_download.svg",
+              "tags": []
+            },
+            {
+              "name": "e-mail.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073801_e-mail.svg",
+              "tags": []
+            },
+            {
+              "name": "exclamation-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073802_exclamation-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "external-link.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073803_external-link.svg",
+              "tags": []
+            },
+            {
+              "name": "eye-crossed-out.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073805_eye-crossed-out.svg",
+              "tags": []
+            },
+            {
+              "name": "eye-open.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073804_eye-open.svg",
+              "tags": []
+            },
+            {
+              "name": "file-mb.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124894_file-mb.svg",
+              "tags": []
+            },
+            {
+              "name": "file-pdf.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073807_file-pdf.svg",
+              "tags": []
+            },
+            {
+              "name": "folder.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073806_folder.svg",
+              "tags": []
+            },
+            {
+              "name": "globe.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073808_globe.svg",
+              "tags": []
+            },
+            {
+              "name": "home.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073810_home.svg",
+              "tags": []
+            },
+            {
+              "name": "image.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073809_image.svg",
+              "tags": []
+            },
+            {
+              "name": "info-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073812_info-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "leaf.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124895_leaf.svg",
+              "tags": []
+            },
+            {
+              "name": "list.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073811_list.svg",
+              "tags": []
+            },
+            {
+              "name": "lock-locked.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073813_lock-locked.svg",
+              "tags": []
+            },
+            {
+              "name": "lock-open.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073815_lock-open.svg",
+              "tags": []
+            },
+            {
+              "name": "log-out.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073814_log-out.svg",
+              "tags": []
+            },
+            {
+              "name": "magnifying-glass.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073816_magnifying-glass.svg",
+              "tags": []
+            },
+            {
+              "name": "menu.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073817_menu.svg",
+              "tags": []
+            },
+            {
+              "name": "minus-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073819_minus-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "minus.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073818_minus.svg",
+              "tags": []
+            },
+            {
+              "name": "more-functions.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073820_more-functions.svg",
+              "tags": []
+            },
+            {
+              "name": "mute.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073821_mute.svg",
+              "tags": []
+            },
+            {
+              "name": "pause.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073762_pause.svg",
+              "tags": []
+            },
+            {
+              "name": "pen.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073763_pen.svg",
+              "tags": []
+            },
+            {
+              "name": "phone.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073765_phone.svg",
+              "tags": []
+            },
+            {
+              "name": "piggy-bank.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124896_piggy-bank.svg",
+              "tags": []
+            },
+            {
+              "name": "play-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124887_play-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "play.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073766_play.svg",
+              "tags": []
+            },
+            {
+              "name": "plus-circle.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073764_plus-circle.svg",
+              "tags": []
+            },
+            {
+              "name": "position.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073767_position.svg",
+              "tags": []
+            },
+            {
+              "name": "print.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073769_print.svg",
+              "tags": []
+            },
+            {
+              "name": "reload.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073768_reload.svg",
+              "tags": []
+            },
+            {
+              "name": "share.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073770_share.svg",
+              "tags": []
+            },
+            {
+              "name": "shopping-cart-crossed-out.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073772_shopping-cart-crossed-out.svg",
+              "tags": []
+            },
+            {
+              "name": "shopping-cart.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073771_shopping-cart.svg",
+              "tags": []
+            },
+            {
+              "name": "slider.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073773_slider.svg",
+              "tags": []
+            },
+            {
+              "name": "sort-down-filled.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124889_sort-down-filled.svg",
+              "tags": []
+            },
+            {
+              "name": "sort-down.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124888_sort-down.svg",
+              "tags": []
+            },
+            {
+              "name": "sort-up-filled.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124891_sort-up-filled.svg",
+              "tags": []
+            },
+            {
+              "name": "sort-up.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124890_sort-up.svg",
+              "tags": []
+            },
+            {
+              "name": "star-empty.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073774_star-empty.svg",
+              "tags": []
+            },
+            {
+              "name": "star-filled.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073775_star-filled.svg",
+              "tags": []
+            },
+            {
+              "name": "table.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073776_table.svg",
+              "tags": []
+            },
+            {
+              "name": "transcript.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073777_transcript.svg",
+              "tags": []
+            },
+            {
+              "name": "trash.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124892_trash.svg",
+              "tags": []
+            },
+            {
+              "name": "upload.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073778_upload.svg",
+              "tags": []
+            },
+            {
+              "name": "user.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073779_user.svg",
+              "tags": []
+            },
+            {
+              "name": "volume.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073780_volume.svg",
+              "tags": []
+            },
+            {
+              "name": "warning.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073781_warning.svg",
+              "tags": []
+            },
+            {
+              "name": "website.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1073782_website.svg",
+              "tags": []
+            }
+          ]
+        }
       }
     ],
     "content": [
@@ -18539,8 +19874,291 @@
             }
           ]
         }
+      },
+      {
+        "date": "2026-12-11",
+        "icons": {
+          "added": [
+            {
+              "name": "bricks.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125774_bricks.svg",
+              "tags": []
+            },
+            {
+              "name": "circle-hook.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124909_circle-hook.svg",
+              "tags": []
+            },
+            {
+              "name": "circuit-euro.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124907_circuit-euro.svg",
+              "tags": []
+            },
+            {
+              "name": "coins.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124908_coins.svg",
+              "tags": []
+            },
+            {
+              "name": "compare-arrows.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124911_compare-arrows.svg",
+              "tags": []
+            },
+            {
+              "name": "euro-hand.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124910_euro-hand.svg",
+              "tags": []
+            },
+            {
+              "name": "fluctuation-range.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124912_fluctuation-range.svg",
+              "tags": []
+            },
+            {
+              "name": "hand-plant.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124913_hand-plant.svg",
+              "tags": []
+            },
+            {
+              "name": "microphone.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125775_microphone.svg",
+              "tags": []
+            },
+            {
+              "name": "people-files.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124914_people-files.svg",
+              "tags": []
+            },
+            {
+              "name": "piggy-bank-euro.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125776_piggy-bank-euro.svg",
+              "tags": []
+            },
+            {
+              "name": "protective-shield-hook.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124915_protective-shield-hook.svg",
+              "tags": []
+            },
+            {
+              "name": "rocket-cloud.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125777_rocket-cloud.svg",
+              "tags": []
+            },
+            {
+              "name": "rocket.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125778_rocket.svg",
+              "tags": []
+            },
+            {
+              "name": "scale-question-answer.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124916_scale-question-answer.svg",
+              "tags": []
+            },
+            {
+              "name": "screen-person.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124917_screen-person.svg",
+              "tags": []
+            },
+            {
+              "name": "signpost.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125779_signpost.svg",
+              "tags": []
+            },
+            {
+              "name": "statement.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124918_statement.svg",
+              "tags": []
+            }
+          ],
+          "removed": [],
+          "modified": [
+            {
+              "name": "calculator.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052445_calculator.svg",
+              "tags": []
+            },
+            {
+              "name": "person-newspaper.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052446_person-newspaper.svg",
+              "tags": []
+            },
+            {
+              "name": "podcast.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052449_podcast.svg",
+              "tags": []
+            }
+          ]
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "icons": {
+          "added": [],
+          "removed": [],
+          "modified": [
+            {
+              "name": "bricks.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125774_bricks.svg",
+              "tags": []
+            },
+            {
+              "name": "calculator.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052445_calculator.svg",
+              "tags": []
+            },
+            {
+              "name": "circle-hook.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124909_circle-hook.svg",
+              "tags": []
+            },
+            {
+              "name": "circuit-euro.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124907_circuit-euro.svg",
+              "tags": []
+            },
+            {
+              "name": "coins.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124908_coins.svg",
+              "tags": []
+            },
+            {
+              "name": "compare-arrows.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124911_compare-arrows.svg",
+              "tags": []
+            },
+            {
+              "name": "euro-hand.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124910_euro-hand.svg",
+              "tags": []
+            },
+            {
+              "name": "fluctuation-range.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124912_fluctuation-range.svg",
+              "tags": []
+            },
+            {
+              "name": "hand-plant.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124913_hand-plant.svg",
+              "tags": []
+            },
+            {
+              "name": "image.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052447_image.svg",
+              "tags": []
+            },
+            {
+              "name": "microphone.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125775_microphone.svg",
+              "tags": []
+            },
+            {
+              "name": "people-files.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124914_people-files.svg",
+              "tags": []
+            },
+            {
+              "name": "person-newspaper.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052446_person-newspaper.svg",
+              "tags": []
+            },
+            {
+              "name": "piggy-bank-euro.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125776_piggy-bank-euro.svg",
+              "tags": []
+            },
+            {
+              "name": "podcast.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052449_podcast.svg",
+              "tags": []
+            },
+            {
+              "name": "protective-shield-hook.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124915_protective-shield-hook.svg",
+              "tags": []
+            },
+            {
+              "name": "rocket-cloud.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125777_rocket-cloud.svg",
+              "tags": []
+            },
+            {
+              "name": "rocket.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125778_rocket.svg",
+              "tags": []
+            },
+            {
+              "name": "scale-question-answer.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124916_scale-question-answer.svg",
+              "tags": []
+            },
+            {
+              "name": "screen-person.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124917_screen-person.svg",
+              "tags": []
+            },
+            {
+              "name": "signpost.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1125779_signpost.svg",
+              "tags": []
+            },
+            {
+              "name": "statement.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1124918_statement.svg",
+              "tags": []
+            },
+            {
+              "name": "video.svg",
+              "technicalId": null,
+              "urlSvg": "https://cdn.dam.union-investment.de/original/1052448_video.svg",
+              "tags": []
+            }
+          ]
+        }
       }
     ],
-    "lastCheck": "9/29/2026"
+    "lastCheck": "12/19/2026"
   }
 }
