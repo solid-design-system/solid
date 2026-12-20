@@ -14,6 +14,8 @@
   --sd-button--size-md-border-radius: var(--sd-button-border-radius, 0.25rem);
   --sd-button--size-sm-border-radius: var(--sd-button-border-radius, 0.25rem);
   --sd-button--secondary--inverted--color-border: var(--sd-button-secondary-inverted-color-border, 255 255 255);
+  --sd-badge--green-color--inverted-background: var(--sd-badge--green--inverted-color-background, 54 123 40);
+  --sd-badge--green-color--inverted-text: var(--sd-badge--green--inverted-color-text, 255 255 255);
   --sd-chip-font-size: var(--sd-marker-font-size, 0.875rem);
   --sd-chip-font-weight: var(--sd-marker-font-weight, 400);
   --sd-chip--primary-200-color-background: var(--sd-chip--primary-low-color-background, 224 233 243);

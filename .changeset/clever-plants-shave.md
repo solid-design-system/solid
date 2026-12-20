@@ -16,3 +16,5 @@ Added PSD theme:
 - Minor fixes and improvements:
   - `sd-dropdown`: Reduced the border radius across all themes
   - `sd-step`: Aligned the border color with the Figma specifications across all themes
+- Deprecated CSS properties:
+  - `sd-badge`: `--sd-badge--green-color--inverted-background` and `--sd-badge--green-color--inverted-text` are deprecated. Use `--sd-badge--green--inverted-color-background` and `--sd-badge--green--inverted-color-text` instead. The deprecated properties keep working until the next major version.

@@ -25,3 +25,6 @@ Added PSD theme:
     - Fixed the secondary interactive text color
     - Reduced the step circle border width from `spacing-0.5` to `spacing-0.25`
   - BBBank and SP: Adjusted the audio and video play button border radius, ensuring square play buttons
+- Deprecated variables:
+  - `--sd-badge--green-color--inverted-background`: use `--sd-badge--green--inverted-color-background` instead
+  - `--sd-badge--green-color--inverted-text`: use `--sd-badge--green--inverted-color-text` instead
