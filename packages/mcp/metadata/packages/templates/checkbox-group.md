@@ -12,7 +12,7 @@ version: 1.0.0
 ## Template: Selectable Checkbox Group
 
 ```html
-<div id="selectable-checkbox-group" class="flex flex-col gap-2">
+<div id="investment-preferences" class="flex flex-col gap-2">
   <sd-checkbox id="select-all" size="lg" indeterminate><strong>Investment preferences</strong></sd-checkbox>
   <sd-checkbox-group size="lg" class="pl-6" aria-labelledby="select-all">
     <sd-checkbox value="sustainable" checked>Sustainable investments</sd-checkbox>
@@ -23,7 +23,7 @@ version: 1.0.0
 <script type="module">
   await Promise.all([customElements.whenDefined('sd-checkbox'), customElements.whenDefined('sd-checkbox-group')]);
 
-  const root = document.getElementById('selectable-checkbox-group');
+  const root = document.getElementById('investment-preferences');
   const selectAll = root.querySelector('#select-all');
   const checkboxes = [...root.querySelectorAll('sd-checkbox-group sd-checkbox')];
 
