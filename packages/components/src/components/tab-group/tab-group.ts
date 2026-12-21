@@ -71,6 +71,9 @@ export default class SdTabGroup extends SolidElement {
    */
   @property({ type: String, reflect: true }) activation: 'auto' | 'manual' = 'auto';
 
+  /** Centers the tabs within the tab group. */
+  @property({ type: Boolean, reflect: true }) centered = false;
+
   connectedCallback() {
     const whenAllDefined = Promise.all([
       customElements.whenDefined('sd-tab'),
@@ -105,11 +108,20 @@ export default class SdTabGroup extends SolidElement {
 
       // Wait for tabs and tab panels to be registered
       whenAllDefined.then(() => {
+        const activateInitialTab = () => {
+          this.setAriaLabels();
+          this.setActiveTab(this.activeTab ?? this.tabs[0], { emitEvents: false });
+        };
+
+        if (this.tabGroup.getClientRects().length > 0) {
+          activateInitialTab();
+          return;
+        }
+
         // Set initial tab state when the tabs become visible
         const intersectionObserver = new IntersectionObserver((entries, observer) => {
           if (entries[0].intersectionRatio > 0) {
-            this.setAriaLabels();
-            this.setActiveTab(this.activeTab ?? this.tabs[0], { emitEvents: false });
+            activateInitialTab();
             observer.unobserve(entries[0].target);
           }
         });
@@ -119,6 +131,10 @@ export default class SdTabGroup extends SolidElement {
   }
 
   updated(changedProperties: Map<string | number | symbol, unknown>) {
+    if (changedProperties.has('centered')) {
+      this.repositionIndicator();
+    }
+
     const oldValue = changedProperties.get('canScroll');
     if (!oldValue && this.canScroll) {
       this.handleScroll();
@@ -346,7 +362,7 @@ export default class SdTabGroup extends SolidElement {
 
     const tabRect = currentTab.getBoundingClientRect();
     const containerRect = tabsContainer.getBoundingClientRect();
-    const isCentered = getComputedStyle(tabsContainer).justifyContent === 'center';
+    const isCentered = this.centered || getComputedStyle(tabsContainer).justifyContent === 'center';
 
     const containerCenter = containerRect.left + containerRect.width / 2;
     const tabCenter = tabRect.left + tabRect.width / 2;
@@ -405,7 +421,11 @@ export default class SdTabGroup extends SolidElement {
           }
 
           <div part="scroll-container" class="flex overflow-x-auto focus-visible:focus-outline !outline-offset-0">
-            <div part="tabs" class=${cx('flex flex-auto relative flex-row')} role="tablist">
+            <div
+              part="tabs"
+              class=${cx('flex flex-auto relative flex-row', this.centered && 'justify-center')}
+              role="tablist"
+            >
               ${
                 this.activeTab?.variant !== 'container'
                   ? html` <div

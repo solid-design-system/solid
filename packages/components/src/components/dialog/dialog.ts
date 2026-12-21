@@ -1,6 +1,4 @@
-import '../button/button';
 import '../icon/icon';
-import '../theme-listener/theme-listener';
 import { animateTo, stopAnimations } from '../../internal/animate';
 import { css, html } from 'lit';
 import { customElement } from '../../internal/register-custom-element';
@@ -10,6 +8,7 @@ import { ifDefined } from 'lit/directives/if-defined.js';
 import { LocalizeController } from '../../utilities/localize';
 import { property, query } from 'lit/decorators.js';
 import { waitForEvent } from '../../internal/event';
+import { isUiTheme, readTheme } from '../../internal/theme-observer';
 import { watch } from '../../internal/watch';
 import cx from 'classix';
 import SolidElement from '../../internal/solid-element';
@@ -20,14 +19,11 @@ import SolidElement from '../../internal/solid-element';
  * @status stable
  * @since 1.40.0
  *
- * @dependency sd-button
  * @dependency sd-icon
- * @dependency sd-theme-listener
  *
  * @slot - The dialog's main content.
  * @slot headline - The dialog's headline. Alternatively, you can use the `headline` attribute.
  * @slot footer - The dialog's footer, usually one or more buttons representing various options.
- * @slot close-button - The dialog's close button. Works best with `<sd-button>` and `<sd-icon>`.
  *
  * @event sd-show - Emitted when the dialog opens.
  * @event sd-after-show - Emitted after the dialog opens and all animations are complete.
@@ -45,7 +41,7 @@ import SolidElement from '../../internal/solid-element';
  * @csspart panel - The dialog's panel (where the dialog and its content are rendered).
  * @csspart header - The dialog's header. This element wraps the title and header actions.
  * @csspart title - The dialog's title.
- * @csspart close-button - The close button, an `<sd-button>`.
+ * @csspart close-button - The close button, a `<button>` styled with `sd-interactive`.
  * @csspart body - The dialog's body.
  * @csspart footer - The dialog's footer.
  *
@@ -85,11 +81,6 @@ export default class SdDialog extends SolidElement {
    */
   @property({ attribute: 'no-close-button', type: Boolean, reflect: true }) noCloseButton = false;
 
-  connectedCallback() {
-    super.connectedCallback();
-    this.updateMotionTheme();
-  }
-
   firstUpdated() {
     this.dialog.addEventListener('cancel', (event: Event) => {
       event.preventDefault();
@@ -101,13 +92,9 @@ export default class SdDialog extends SolidElement {
     }
   }
 
-  protected onThemeChange(): void {
-    this.updateMotionTheme();
-  }
-
+  /** Checks the theme right before an animation runs, instead of observing it for every dialog on the page. */
   private updateMotionTheme(): void {
-    const theme = getComputedStyle(this).getPropertyValue('--sd-theme').trim().replace(/['"]/g, '');
-    this.hasUiMotion = theme === '' || theme === 'ui-light' || theme === 'ui-dark';
+    this.hasUiMotion = isUiTheme(readTheme(this));
   }
 
   private get prefersReducedMotion() {
@@ -121,6 +108,7 @@ export default class SdDialog extends SolidElement {
     });
 
     if (sdRequestClose.defaultPrevented) {
+      this.updateMotionTheme();
       const animation = getAnimation(this, this.hasUiMotion ? 'dialog.denyClose' : 'dialog.denyCloseSimple', {
         dir: this.localize.dir()
       });
@@ -133,6 +121,8 @@ export default class SdDialog extends SolidElement {
 
   @watch('open', { waitUntilFirstUpdate: true })
   async handleOpenChange() {
+    this.updateMotionTheme();
+
     if (this.open) {
       // Show
       this.emit('sd-show');
@@ -240,7 +230,6 @@ export default class SdDialog extends SolidElement {
   render() {
     /* eslint-disable lit-a11y/click-events-have-key-events */
     return html`
-      <sd-theme-listener></sd-theme-listener>
       <dialog
         part="base"
         class=${cx(
@@ -271,22 +260,20 @@ export default class SdDialog extends SolidElement {
             ${
               !this.noCloseButton
                 ? html`
-                    <sd-button
+                    <button
                       part="close-button"
-                      variant="tertiary"
-                      exportparts="base:close-button__base"
-                      class=${cx('absolute top-2 right-2')}
-                      name="x-lg"
+                      class="absolute top-2 right-2 flex items-center justify-center w-12 h-12 rounded-sm sd-interactive"
                       @click="${() => this.requestClose('close-button')}"
                       type="button"
                     >
                       <sd-icon
+                        class="w-6 h-6"
                         label=${this.localize.term('close')}
                         name="close"
                         library="_internal"
                         color="currentColor"
                       ></sd-icon>
-                    </sd-button>
+                    </button>
                   `
                 : ''
             }

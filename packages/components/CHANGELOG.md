@@ -1,79 +1,149 @@
 # @solid-design-system/components
 
-## 7.0.0-next.12
-
-### Major Changes
-
-- - Added usage and installation documentation for the removal of deprecated values and addition of the `dist/legacy-variables.css` as an optional fallback stylesheet for these varibles. _[`#3240`](https://github.com/solid-design-system/solid/pull/3240) [`d645fd7`](https://github.com/solid-design-system/solid/commit/d645fd7f6c3fe24dda2644b79dd88c4222baddb5) [@martascorreia](https://github.com/martascorreia)_
-
-    - Updated documentation requirements about the need for a theme installation.
-
-### 📈 Stats
-* Uncompressed: 632 KB (-2 KB / 0%)
-* Gzipped: 142 KB (unchanged)
-
-## 7.0.0-next.11
-
-## 7.0.0-next.10
-
-### Major Changes
-
-- Updated `sd-dialog` to display the footer at full width across all viewport sizes. _[`#3221`](https://github.com/solid-design-system/solid/pull/3221) [`5159c3c`](https://github.com/solid-design-system/solid/commit/5159c3ca2284e606688222b7df3769bec5ce2479) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
-
-## 7.0.0-next.9
+## 7.6.1
 
 ### Patch Changes
 
-- Removed the CDN installation instructions from the documentation and added a "CDN Hosting" page for self-hosting, as Solid Design System no longer provides a hosted CDN. _[`#3239`](https://github.com/solid-design-system/solid/pull/3239) [`c825a22`](https://github.com/solid-design-system/solid/commit/c825a22d9f6f984d3b6268fe30a7ea19be008f63) [@mariohamann](https://github.com/mariohamann)_
+- Improved render performance on pages with many components: _[`#3437`](https://github.com/solid-design-system/solid/pull/3437) [`1f1b35b`](https://github.com/solid-design-system/solid/commit/1f1b35bb8361d480ac3b457b274ed75922b61dde) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
 
-## 7.0.0-next.8
+  - Replaced the per-component `sd-theme-listener` with one shared `style-observer`.
+  - `sd-button` and `sd-dialog` check theme only before animations, not continuously.
+  - Fixed theme listeners not being removed when components disconnect.
+
+### 📈 Stats
+* Uncompressed: 639 KB (+1 KB / +0%)
+* Gzipped: 144 KB (unchanged)
+
+## 7.6.0
+
+### Minor Changes
+
+- Added `centered` property to `sd-tab-group` to center the tabs within the tab group. _[`#3400`](https://github.com/solid-design-system/solid/pull/3400) [`0824505`](https://github.com/solid-design-system/solid/commit/0824505774384ed04ff22110b3834098fd99a8af) [@MartaPintoTeixeira](https://github.com/MartaPintoTeixeira)_
+
+## 7.5.3
+
+### Patch Changes
+
+- Updated bundled component and status icons from the Figma asset library. _[`#3396`](https://github.com/solid-design-system/solid/pull/3396) [`fb8b6e6`](https://github.com/solid-design-system/solid/commit/fb8b6e6d937b5115a27b6b57275091084a115c35) [@mariohamann](https://github.com/mariohamann)_
+- Updated bundled component and status icons from the Figma asset library. _[`#3396`](https://github.com/solid-design-system/solid/pull/3396) [`fb8b6e6`](https://github.com/solid-design-system/solid/commit/fb8b6e6d937b5115a27b6b57275091084a115c35) [@mariohamann](https://github.com/mariohamann)_
 
 ### 📈 Stats
 
-- Uncompressed: 634 KB (+12 KB / +2%)
-- Gzipped: 142 KB (+3 KB / +2%)
+- Uncompressed: 638 KB (+2 KB / +0%)
+- Gzipped: 144 KB (+1 KB / +1%)
 
-## 7.0.0-next.7
+## 7.5.2
 
-### Major Changes
+### Patch Changes
 
-- Added `shadow` attribute to `sd-header` to control the drop shadow independently of the `fixed` attribute. _[`#3246`](https://github.com/solid-design-system/solid/pull/3246) [`cef7219`](https://github.com/solid-design-system/solid/commit/cef72199fa824909c31e636902e9f24aaa4db4ae) [@balco0110](https://github.com/balco0110)_
+- Fix(sd-breadcrumb): keep separator spacing when a CSS reset is applied _[`#3406`](https://github.com/solid-design-system/solid/pull/3406) [`442288d`](https://github.com/solid-design-system/solid/commit/442288d93722aeb41b8bc417fab1ff95b57226de) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
 
-## 7.0.0-next.6
-
-### Major Changes
-
-- Removed margin from `sd-notification` to improve inline styling. _[`#3147`](https://github.com/solid-design-system/solid/pull/3147) [`331332f`](https://github.com/solid-design-system/solid/commit/331332f5fdecf42abccdbdd74dda53a09bbf68f1) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
-
-## 7.0.0-next.5
-
-### Major Changes
-
-- Replaced custom modal/overlay implementation in `sd-dialog` and `sd-drawer` with the browser-native `<dialog>` element and its `showModal()`/`close()` APIs. _[`#3238`](https://github.com/solid-design-system/solid/pull/3238) [`a444acb`](https://github.com/solid-design-system/solid/commit/a444acbaa5fb374ac5587bd5eef8575a8d6b16c1) [@mariohamann](https://github.com/mariohamann)_
+  The spacing around the breadcrumb separators is now created with flex gaps instead of margins on `::slotted()` pseudo-elements. Outer CSS resets such as Tailwind v4 Preflight take precedence over margins on slotted content, which made the separators collapse. Consuming apps can now ship their own reset without losing the breadcrumb spacing.
 
 ### 📈 Stats
 
-- Uncompressed: 622 KB (-3 KB / 0%)
-- Gzipped: 139 KB (-1 KB / -1%)
+- Uncompressed: 636 KB (+1 KB / +0%)
+- Gzipped: 143 KB (unchanged)
 
-## 7.0.0-next.4
+## 7.5.1
+
+## 7.5.0
+
+### Minor Changes
+
+- Added `sd-interactive--variant-secondary` to `sd-interactive`. Updated the sd-dialog, sd-drawer and sd-notification to use this variable. _[`#3327`](https://github.com/solid-design-system/solid/pull/3327) [`59d6c7d`](https://github.com/solid-design-system/solid/commit/59d6c7de9af1384a8f11200503b50f1c6b8f2a33) [@balco0110](https://github.com/balco0110)_
+
+### 📈 Stats
+
+- Uncompressed: 635 KB (+1 KB / +0%)
+- Gzipped: 143 KB (unchanged)
+
+## 7.4.3
+
+### Patch Changes
+
+- Updated dependencies. See details in the Pull request. _[`#3352`](https://github.com/solid-design-system/solid/pull/3352) [`ae74189`](https://github.com/solid-design-system/solid/commit/ae7418912567d35f031b0540d0b12d8ef942cbd6) [@balco0110](https://github.com/balco0110)_
+
+## 7.4.2
+
+### Patch Changes
+
+- Fixed `sd-combobox` and `sd-select` to use small tags when floating labels are enabled. _[`#3337`](https://github.com/solid-design-system/solid/pull/3337) [`ed960f9`](https://github.com/solid-design-system/solid/commit/ed960f9dc9358668d2e2ec57636c032953d18b53) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
+
+## 7.4.1
+
+### Patch Changes
+
+- Fixed sd-change not being triggered in `sd-datepicker`. _[`#3338`](https://github.com/solid-design-system/solid/pull/3338) [`347cb00`](https://github.com/solid-design-system/solid/commit/347cb00b5341c986d0a73984cd1b385afc8aa23f) [@balco0110](https://github.com/balco0110)_
+
+## 7.4.0
+
+## 7.3.0
+
+### Minor Changes
+
+- Removing `kid-starter` theme from documentation. _[`#3318`](https://github.com/solid-design-system/solid/pull/3318) [`6e0087f`](https://github.com/solid-design-system/solid/commit/6e0087fa75da5ff6d4220a1f4842894cc5eb46a6) [@martascorreia](https://github.com/martascorreia)_
+
+## 7.2.0
+
+## 7.1.1
+
+## 7.1.0
+
+### Minor Changes
+
+- Added `clearable` attribute for the `sd-datepicker`. _[`#3304`](https://github.com/solid-design-system/solid/pull/3304) [`2ae7b81`](https://github.com/solid-design-system/solid/commit/2ae7b81a3e5bd57e451f652a25984021faab8620) [@balco0110](https://github.com/balco0110)_
+
+### 📈 Stats
+
+- Uncompressed: 634 KB (+1 KB / +0%)
+- Gzipped: 143 KB (+1 KB / +1%)
+
+## 7.0.3
+
+### Patch Changes
+
+- Removed focus on the mousedown event for the `sd-carousel` dots variant. _[`#3289`](https://github.com/solid-design-system/solid/pull/3289) [`3be23ef`](https://github.com/solid-design-system/solid/commit/3be23ef6ec13f9c01c4d6da11427d38581703f05) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
+
+## 7.0.2
+
+### Patch Changes
+
+- Fixed the border style of `sd-combobox` and `sd-datepicker` in valid and invalid states when the flyout is open for better consistency across components. _[`#3284`](https://github.com/solid-design-system/solid/pull/3284) [`8440250`](https://github.com/solid-design-system/solid/commit/8440250444eeeca15c6d0285a914cf48c2d4dfb9) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
+## 7.0.1
+
+### Patch Changes
+
+- Fixes for keyboard focus in `sd-datepicker`: _[`#3225`](https://github.com/solid-design-system/solid/pull/3225) [`8d1a601`](https://github.com/solid-design-system/solid/commit/8d1a6013786402427b601074a932f4d0491d3a08) [@balco0110](https://github.com/balco0110)_
+
+  - Improved range start and end date focus states for better visual consistency.
+  - Improved calendar focus behavior by focusing today when no date or range is selected.
+  - Improved calendar keyboard navigation: Tab now moves focus from the input to the calendar and then to the navigation buttons, while Escape closes the calendar from any focused element.
+  - Improved calendar accessibility by allowing unavailable dates to receive focus and be announced as unavailable instead of being skipped.
+
+### 📈 Stats
+
+- Uncompressed: 633 KB (+1 KB / +0%)
+- Gzipped: 142 KB (unchanged)
+
+## 7.0.0
 
 ### Major Changes
 
 - Removed the `sd-spinner` component _[`#3219`](https://github.com/solid-design-system/solid/pull/3219) [`cbdc1cb`](https://github.com/solid-design-system/solid/commit/cbdc1cb0098cabdbdad324803d5176de76a2215f) [@balco0110](https://github.com/balco0110)_
+- Added usage and installation documentation for the removal of deprecated values and addition of the `dist/legacy-variables.css` as an optional fallback stylesheet for these variables. Updated documentation requirements about the need for a theme installation. _[`#3240`](https://github.com/solid-design-system/solid/pull/3240) [`d645fd7`](https://github.com/solid-design-system/solid/commit/d645fd7f6c3fe24dda2644b79dd88c4222baddb5) [@martascorreia](https://github.com/martascorreia)_
 
-### 📈 Stats
-
-- Uncompressed: 625 KB (-2 KB / 0%)
-- Gzipped: 140 KB (unchanged)
-
-## 7.0.0-next.3
-
-### Major Changes
-
+- Updated `sd-dialog` to display the footer at full width across all viewport sizes. _[`#3221`](https://github.com/solid-design-system/solid/pull/3221) [`5159c3c`](https://github.com/solid-design-system/solid/commit/5159c3ca2284e606688222b7df3769bec5ce2479) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
+- Fixed the restriction of changing the font size and margin for headline in `sd-teaser`. _[`#3165`](https://github.com/solid-design-system/solid/pull/3165) [`b6f28e6`](https://github.com/solid-design-system/solid/commit/b6f28e6d427e41c3d3f2c0b68b29715e3ce6d934) [@balco0110](https://github.com/balco0110)_
+- Added `shadow` attribute to `sd-header` to control the drop shadow independently of the `fixed` attribute. _[`#3246`](https://github.com/solid-design-system/solid/pull/3246) [`cef7219`](https://github.com/solid-design-system/solid/commit/cef72199fa824909c31e636902e9f24aaa4db4ae) [@balco0110](https://github.com/balco0110)_
+- Replaced custom modal/overlay implementation in `sd-dialog` and `sd-drawer` with the browser-native `<dialog>` element and its `showModal()`/`close()` APIs. _[`#3238`](https://github.com/solid-design-system/solid/pull/3238) [`a444acb`](https://github.com/solid-design-system/solid/commit/a444acbaa5fb374ac5587bd5eef8575a8d6b16c1) [@mariohamann](https://github.com/mariohamann)_
 - The `autocorrect` property of `sd-input` and `sd-textarea` is now a `boolean` instead of a `string`, to align with the updated `HTMLElement.autocorrect` type shipped in TypeScript 5.9. Checkout the migration guide for more details. _[`#3184`](https://github.com/solid-design-system/solid/pull/3184) [`81cd65b`](https://github.com/solid-design-system/solid/commit/81cd65ba91559c9f138920a5ba505fb1461eb92a) [@mariohamann](https://github.com/mariohamann)_
+- Removed margin from `sd-notification` to improve inline styling. _[`#3147`](https://github.com/solid-design-system/solid/pull/3147) [`331332f`](https://github.com/solid-design-system/solid/commit/331332f5fdecf42abccdbdd74dda53a09bbf68f1) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
 
-## 7.0.0-next.2
+### Patch Changes
+
+- Removed the CDN installation instructions from the documentation and added a "CDN Hosting" page for self-hosting, as Solid Design System no longer provides a hosted CDN. _[`#3239`](https://github.com/solid-design-system/solid/pull/3239) [`c825a22`](https://github.com/solid-design-system/solid/commit/c825a22d9f6f984d3b6268fe30a7ea19be008f63) [@mariohamann](https://github.com/mariohamann)_
 
 ## 6.30.0
 
@@ -112,19 +182,6 @@
 ### 📈 Stats
 
 - Uncompressed: 624 KB (-1 KB / 0%)
-- Gzipped: 140 KB (unchanged)
-
-## 7.0.0-next.1
-
-## 7.0.0-next.0
-
-### Major Changes
-
-- Fixed the restriction of changing the font size and margin for headline in `sd-teaser`. _[`#3165`](https://github.com/solid-design-system/solid/pull/3165) [`b6f28e6`](https://github.com/solid-design-system/solid/commit/b6f28e6d427e41c3d3f2c0b68b29715e3ce6d934) [@balco0110](https://github.com/balco0110)_
-
-### 📈 Stats
-
-- Uncompressed: 625 KB (-1 KB / 0%)
 - Gzipped: 140 KB (unchanged)
 
 ## 6.28.1

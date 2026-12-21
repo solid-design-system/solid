@@ -6,6 +6,12 @@ export default {
   tags: ['!dev', 'autodocs'],
   title: 'Templates/Breadcrumb',
   parameters: {
+    relatedLinks: [
+      'components/sd-breadcrumb',
+      'components/sd-breadcrumb-item',
+      'components/sd-header',
+      'components/sd-navigation-item'
+    ],
     chromatic: { disableSnapshot: true },
     design: {
       type: 'figma',
@@ -17,7 +23,7 @@ export default {
 /**
  * ### Breadcrumb with Header Navigation
  *
- * Example of sd-breacrumb working in sd-navigation-item:
+ * Example of how to combine a breadcrumb trail with the header navigation to help users understand their current location within the site hierarchy. The breadcrumb appears directly below the main navigation, showing the full path to the current page alongside a page title and intro text.
  */
 export const Default = {
   name: 'Breadcrumb with Header Navigation',
@@ -34,7 +40,11 @@ export const Default = {
       <sd-header id="horizontal" fixed shadow>
         <div class="flex justify-between items-center my-0 lg:my-3">
           <a class="inline-flex sd-interactive" href="#">
-            <img class="h-8 md:h-12 lg:h-14 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.alt} />
+            <img
+              class="h-8 md:h-12 lg:h-14 w-auto object-contain"
+              src=${currentTheme.logoLg}
+              alt=${currentTheme.logoAlt}
+            />
           </a>
           <sd-navigation-item id="open-menu-navigation" class="flex lg:hidden">
             <sd-icon name="system/menu" label="Open navigation" class="text-xl"></sd-icon>

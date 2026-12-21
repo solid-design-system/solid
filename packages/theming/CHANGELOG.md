@@ -1,6 +1,6 @@
 # @solid-design-system/theming
 
-## 1.2.2-next.0
+## 1.2.2
 
 ### Patch Changes
 

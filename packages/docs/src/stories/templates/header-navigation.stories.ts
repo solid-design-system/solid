@@ -6,6 +6,7 @@ export default {
   tags: ['!dev', 'autodocs'],
   title: 'Templates/Header Navigation',
   parameters: {
+    relatedLinks: ['components/sd-header', 'components/sd-drawer', 'components/sd-dropdown'],
     chromatic: { disableSnapshot: true },
     design: {
       type: 'figma',
@@ -74,7 +75,11 @@ export const Horizontal = {
       <sd-header id="horizontal" fixed shadow>
         <div class="flex justify-between items-center my-0 lg:my-3">
           <a class="inline-flex sd-interactive" href="#">
-            <img class="h-8 md:h-12 lg:h-14 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.alt} />
+            <img
+              class="h-8 md:h-12 lg:h-14 w-auto object-contain"
+              src=${currentTheme.logoLg}
+              alt=${currentTheme.logoAlt}
+            />
           </a>
 
           <sd-navigation-item id="open-menu-navigation" class="flex lg:hidden">
@@ -797,13 +802,14 @@ export const Horizontal = {
   }
 };
 
-/** **Accessibility hint:** aria-expanded and aria-controls must be set for accessibility purpose.
+/**
+ * Full horizontal navigation with hover mega-menus and utilities navigation on the right - for public marketing/institutional sites. Same use case as A-02; choice between them comes down to utilities navigation preference.<br>
  *
- * When consuming sd-header please ensure that there are no margins applied on the left, right and bottom of the dropdown. The top margin of the dropdown should be kept otherwise the first navigation item is cutted.
+ * aria-expanded and aria-controls must be set for accessibility purpose.
  */
 
 export const SampleA = {
-  name: 'Header Sample A-01',
+  name: 'Header Variant A-01',
   render: () => {
     const currentTheme = getThemeAttributes();
 
@@ -812,7 +818,11 @@ export const SampleA = {
         <div class="flex justify-between items-center">
           <!-- top-left-area start !-->
           <a class="flex flex-shrink" href="#">
-            <img class="h-8 md:h-12 lg:h-14 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.alt} />
+            <img
+              class="h-8 md:h-12 lg:h-14 w-auto object-contain"
+              src=${currentTheme.logoLg}
+              alt=${currentTheme.logoAlt}
+            />
           </a>
           <!-- top-left-area end !-->
           <!-- top-right-area start !-->
@@ -955,8 +965,12 @@ export const SampleA = {
   }
 };
 
+/**
+ * Full horizontal navigation with utilities navigation on the right - for public marketing/institutional sites. Same use case as A-01; choice between them comes down to utilities navigation preference.
+ */
+
 export const SampleA02 = {
-  name: 'Header Sample A-02',
+  name: 'Header Variant A-02',
   render: () => {
     const currentTheme = getThemeAttributes();
 
@@ -965,7 +979,11 @@ export const SampleA02 = {
         <div class="flex justify-between items-center">
           <!-- top-left-area start !-->
           <a class="flex flex-shrink" href="#">
-            <img class="h-8 md:h-12 lg:h-14 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.alt} />
+            <img
+              class="h-8 md:h-12 lg:h-14 w-auto object-contain"
+              src=${currentTheme.logoLg}
+              alt=${currentTheme.logoAlt}
+            />
           </a>
           <!-- top-left-area end !-->
           <!-- top-right-area start !-->
@@ -1122,7 +1140,9 @@ export const SampleA02 = {
 };
 
 /**
- * Vertical Navigation - Desktop (open on click) and Mobile
+ * Vertical Navigation - Desktop (permanent) and Mobile (open on click)<br>
+ *
+ * Brand on the left and utilities navigation on the right, with main navigation in a left sidebar below the header - for logged-in client portals where users complete tasks rather than browse.
  */
 export const Vertical = {
   name: 'Header Variant A-02 (with overrides) with Header Navigation Template',
@@ -1144,7 +1164,7 @@ export const Vertical = {
         <sd-header id="vertical" fixed shadow class="col-span-2">
           <div class="flex justify-between items-center">
             <a class="inline-flex sd-interactive" href="#">
-              <img class="h-8 md:h-12 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.alt} />
+              <img class="h-8 md:h-12 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.logoAlt} />
             </a>
 
             <sd-navigation-item id="open-menu-navigation-vertical" class="lg:hidden">
@@ -1423,6 +1443,10 @@ export const Vertical = {
   }
 };
 
+/**
+ * Horizontal navigation on the left, with the 2nd Sender tag top right and utilities navigation below it - for editorial or content-hub sub-brands sitting under the main brand.
+ */
+
 export const SampleB01 = {
   name: 'Header Variant B-01',
   render: () => {
@@ -1437,7 +1461,7 @@ export const SampleB01 = {
               <img
                 class="h-8 md:h-12 lg:h-14 w-auto object-contain"
                 src=${currentTheme.logoLg}
-                alt=${currentTheme.alt}
+                alt=${currentTheme.logoAlt}
               />
             </a>
             <sd-divider orientation="vertical" class="lg:hidden h-8 md:h-12 lg:h-14 mx-4"></sd-divider>
@@ -1584,7 +1608,7 @@ export const SampleB02 = {
               <img
                 class="h-8 md:h-12 lg:h-14 w-auto object-contain"
                 src=${currentTheme.logoLg}
-                alt=${currentTheme.alt}
+                alt=${currentTheme.logoAlt}
               />
             </a>
           </div>
@@ -1713,6 +1737,10 @@ export const SampleB02 = {
   }
 };
 
+/**
+ * Minimal right-aligned navigation with a 2nd Sender tag, no utilities navigation, no divider - for lightweight campaign or landing pages that shouldn't compete with the page content.
+ */
+
 export const SampleC01 = {
   name: 'Header Variant C-01',
   render: () => {
@@ -1723,7 +1751,7 @@ export const SampleC01 = {
         <div class="flex justify-between items-center">
           <div class="flex items-center w-fit">
             <a class="flex flex-shrink" href="#">
-              <img class="h-8 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.alt} />
+              <img class="h-8 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.logoAlt} />
             </a>
             <sd-divider orientation="vertical" class="h-8 mx-4"></sd-divider>
             <div class="flex px-2 py-4 items-center justify-center bg-neutral-100 text-primary text-sm">2nd Sender</div>
@@ -1836,7 +1864,7 @@ export const SampleC02 = {
             <div class="flex px-2 py-4 items-center justify-center bg-neutral-100 text-primary text-sm">2nd Sender</div>
             <sd-divider orientation="vertical" class="h-8 mx-4"></sd-divider>
             <a class="flex flex-shrink" href="#">
-              <img class="h-8 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.alt} />
+              <img class="h-8 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.logoAlt} />
             </a>
           </div>
           <div class="hidden md:flex items-center justify-end w-fit">
@@ -1935,8 +1963,12 @@ export const SampleC02 = {
   }
 };
 
+/**
+ * Logo only, centered, no navigation - Web App header for focused in-app screens.
+ */
+
 export const SampleD01 = {
-  name: 'Header Sample D-01',
+  name: 'Header Variant D-01',
   render: () => {
     const currentTheme = getThemeAttributes();
 
@@ -1944,7 +1976,7 @@ export const SampleD01 = {
       <sd-header id="sample-d-01-header">
         <div class="flex justify-center items-center">
           <a class="flex flex-shrink" href="#">
-            <img class="h-8 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.alt} />
+            <img class="h-8 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.logoAlt} />
           </a>
         </div>
       </sd-header>
@@ -1976,8 +2008,12 @@ export const SampleD01 = {
   }
 };
 
+/**
+ * Logo centered with a back arrow, no navigation - Web App header for subpages within web apps.
+ */
+
 export const SampleD02 = {
-  name: 'Header Sample D-02',
+  name: 'Header Variant D-02',
   render: () => {
     const currentTheme = getThemeAttributes();
 
@@ -1990,7 +2026,7 @@ export const SampleD02 = {
             </sd-navigation-item>
           </div>
           <a class="flex justify-center flex-shrink" href="#">
-            <img class="h-8 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.alt} />
+            <img class="h-8 w-auto object-contain" src=${currentTheme.logoLg} alt=${currentTheme.logoAlt} />
           </a>
         </div>
       </sd-header>

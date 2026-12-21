@@ -71,7 +71,7 @@
   },
   {
     "technicalId": "flash-off",
-    "displayNameDe": "Blitz aus",
+    "displayNameDe": "Blitzlicht aus",
     "tags": ["Foto", "Taschenlampe aus"]
   },
   {
@@ -80,14 +80,14 @@
     "tags": ["Favoriten", "gespeichert", "gemerkt"]
   },
   {
+    "technicalId": "flash-on",
+    "displayNameDe": "Blitzlicht an",
+    "tags": ["Taschenlampe an", "Foto"]
+  },
+  {
     "technicalId": "battery-full",
     "displayNameDe": "Batterie voll\n",
     "tags": ["voll", "Akku", "Ladestatus"]
-  },
-  {
-    "technicalId": "flash-on",
-    "displayNameDe": "Blitz an",
-    "tags": ["Taschenlampe an", "Foto"]
   },
   {
     "technicalId": "sort-down",
@@ -105,7 +105,7 @@
     "tags": ["Akku", "halbvoll", "Ladestatus"]
   },
   {
-    "technicalId": "calender-add",
+    "technicalId": "calendar-plus",
     "displayNameDe": "Kalender hinzufügen",
     "tags": ["abonnieren", "planen", "erstellen"]
   },
@@ -185,8 +185,8 @@
     "tags": ["nachhaltig", "Natur", "Nachhaltigkeit"]
   },
   {
-    "technicalId": "start",
-    "displayNameDe": "Start",
+    "technicalId": "play",
+    "displayNameDe": "abspielen",
     "tags": ["Dreieck", "Play", "aktivieren"]
   },
   {
@@ -315,14 +315,14 @@
     "tags": ["verstecken", "komprimieren", "Seitenleiste"]
   },
   {
-    "technicalId": "shopping-cart",
-    "displayNameDe": "Einkaufswagen",
-    "tags": ["Onlineshop", "Warenkorb", "Erwerb", "Einkauf"]
-  },
-  {
     "technicalId": "bug",
     "displayNameDe": "Fehler",
     "tags": ["Mangel", "Problem"]
+  },
+  {
+    "technicalId": "shopping-cart",
+    "displayNameDe": "Einkaufswagen",
+    "tags": ["Onlineshop", "Warenkorb", "Erwerb", "Einkauf"]
   },
   {
     "technicalId": "eraser",
@@ -430,6 +430,11 @@
     "tags": ["Briefkasten", "runterladen", "Nachricht"]
   },
   {
+    "technicalId": "ai",
+    "displayNameDe": "KI",
+    "tags": ["KI", "AI", "generative KI"]
+  },
+  {
     "technicalId": "user",
     "displayNameDe": "Nutzer",
     "tags": ["anmelden", "Login", "Account", "Profil"]
@@ -465,18 +470,18 @@
     "tags": ["Sad", "unzufrieden", "enttäuscht", "mangelhaft"]
   },
   {
-    "technicalId": "expand-up",
+    "technicalId": "expand-top",
     "displayNameDe": "ausklappen oben",
-    "tags": ["Seitenleiste", "anzeigen"]
-  },
-  {
-    "technicalId": "collapse-left",
-    "displayNameDe": "ausklappen links",
     "tags": ["Seitenleiste", "anzeigen"]
   },
   {
     "technicalId": "expand-right",
     "displayNameDe": "ausklappen rechts",
+    "tags": ["Seitenleiste", "anzeigen"]
+  },
+  {
+    "technicalId": "expand-left",
+    "displayNameDe": "ausklappen links",
     "tags": ["Seitenleiste", "anzeigen"]
   },
   {
@@ -530,6 +535,11 @@
     "tags": ["Arbeitsbereich", "Arbeitsfläche"]
   },
   {
+    "technicalId": "history",
+    "displayNameDe": "Verlauf",
+    "tags": ["Browserverlauf", "Webhistorie", "Suchverlauf", "Internetverlauf"]
+  },
+  {
     "technicalId": "chevrons-small-right",
     "displayNameDe": "Pfeilspitzen klein rechts",
     "tags": []
@@ -566,11 +576,11 @@
   },
   {
     "technicalId": "eye-crossed-out",
-    "displayNameDe": "Auge offen",
+    "displayNameDe": "Auge durchgestrichen",
     "tags": ["Passwort ausblenden", "Passwort verstecken"]
   },
   {
-    "technicalId": "file-move-",
+    "technicalId": "file-move",
     "displayNameDe": "Dokument verschieben",
     "tags": ["Ordner", "verschieben", "Dokument", "Bericht"]
   },
@@ -600,7 +610,7 @@
     "tags": ["löschen", "Favorit"]
   },
   {
-    "technicalId": "flashlight",
+    "technicalId": "flash",
     "displayNameDe": "Blitzlicht",
     "tags": ["Schnelligkeit", "Blitz", "schnelle Aktion"]
   },
@@ -615,24 +625,24 @@
     "tags": ["klicken", "auswählen"]
   },
   {
-    "technicalId": "file-read-out",
-    "displayNameDe": "Dokument vorlesen",
-    "tags": ["vorlesen", "Audio", "Lautstärke"]
-  },
-  {
     "technicalId": "layers",
     "displayNameDe": "Ebenen",
     "tags": ["gruppieren", "Stapel", "mehrere Folien erzeugen"]
   },
   {
-    "technicalId": "file-wai",
-    "displayNameDe": "Dokument wAI",
-    "tags": ["Dokument", "Datei", "wAI"]
+    "technicalId": "file-read-out",
+    "displayNameDe": "Dokument vorlesen",
+    "tags": ["vorlesen", "Audio", "Lautstärke"]
   },
   {
     "technicalId": "collapse-left",
     "displayNameDe": "einklappen links",
     "tags": ["komprimieren", "verstecken", "Seitenleiste"]
+  },
+  {
+    "technicalId": "file-wai",
+    "displayNameDe": "Dokument wAI",
+    "tags": ["Dokument", "Datei", "wAI"]
   },
   {
     "technicalId": "download",
@@ -850,7 +860,7 @@
     "tags": ["Pfeil", "vorwärts", "weiter"]
   },
   {
-    "technicalId": "flash",
+    "technicalId": "lightning",
     "displayNameDe": "Blitz",
     "tags": ["Pfeil", "Fehler", "falsch"]
   },
@@ -890,7 +900,7 @@
     "tags": ["fallend", "Anzeige", "Pfeil"]
   },
   {
-    "technicalId": "filter-filled",
+    "technicalId": "filter-full",
     "displayNameDe": "Filter voll",
     "tags": ["Filter", "Filterfunktion", "aktiviert"]
   },
@@ -995,8 +1005,8 @@
     "tags": ["Wolke", "schlechtes Wetter", "Regen"]
   },
   {
-    "technicalId": "play",
-    "displayNameDe": "abspielen",
+    "technicalId": "play-circle",
+    "displayNameDe": "abspielen Kreis",
     "tags": ["Datei abspielen", "Beginn", "Pfeil"]
   },
   {
@@ -1045,14 +1055,14 @@
     "tags": ["Rückmeldung", "Nachricht", "Kommunikation"]
   },
   {
-    "technicalId": "e-mail-send",
-    "displayNameDe": "E-Mail abschicken",
-    "tags": ["Brief", "E-Mail", "Kommunikation"]
-  },
-  {
     "technicalId": "password",
     "displayNameDe": "Passwort",
     "tags": ["sicherheitsgeschützt", "privat", "verschlüsselt"]
+  },
+  {
+    "technicalId": "e-mail-send",
+    "displayNameDe": "E-Mail abschicken",
+    "tags": ["Brief", "E-Mail", "Kommunikation"]
   },
   {
     "technicalId": "e-mail-exclamation",

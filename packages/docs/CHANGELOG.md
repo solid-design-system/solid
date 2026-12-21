@@ -1,51 +1,164 @@
 # @solid-design-system/docs
 
-## 3.0.0-next.9
+## 3.10.1
 
 ### Patch Changes
 
-- Updated `sd-dialog` to display the footer at full width across all viewport sizes. _[`#3221`](https://github.com/solid-design-system/solid/pull/3221) [`5159c3c`](https://github.com/solid-design-system/solid/commit/5159c3ca2284e606688222b7df3769bec5ce2479) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
+- Updated the `sd-combobox` and `sd-select` stories to state that the `floating-label` variant should always be combined with `sm` tags. _[`#3415`](https://github.com/solid-design-system/solid/pull/3415) [`2464ee8`](https://github.com/solid-design-system/solid/commit/2464ee8b36676b90e927b2d48a15036cff53952c) [@MartaPintoTeixeira](https://github.com/MartaPintoTeixeira)_
 
-## 3.0.0-next.8
+## 3.10.0
+
+### Minor Changes
+
+- Added `centered` property to `sd-tab-group` to center the tabs within the tab group. _[`#3400`](https://github.com/solid-design-system/solid/pull/3400) [`0824505`](https://github.com/solid-design-system/solid/commit/0824505774384ed04ff22110b3834098fd99a8af) [@MartaPintoTeixeira](https://github.com/MartaPintoTeixeira)_
+
+  - Added `Tab Group Mobile with Icons` template.
+  - Updated `Tab center` template to use the new property.
+
+## 3.9.0
+
+### Minor Changes
+
+- Added empty state templates (first-time use, no results, filtered to zero, error-related, permission-restricted and loading-to-empty). _[`#3395`](https://github.com/solid-design-system/solid/pull/3395) [`15cfb9d`](https://github.com/solid-design-system/solid/commit/15cfb9d7020113f78a2d0009e9bd0794cdc21cd5) [@coraliefeil](https://github.com/coraliefeil)_
+
+## 3.8.0
+
+### Minor Changes
+
+- Added error page templates (404, 403, 500, maintenance and session expired). _[`#3394`](https://github.com/solid-design-system/solid/pull/3394) [`053bcf6`](https://github.com/solid-design-system/solid/commit/053bcf6c31b9b6feccc00408d6a03eee038b8002) [@coraliefeil](https://github.com/coraliefeil)_
+
+## 3.7.1
 
 ### Patch Changes
 
-- Removed the CDN installation instructions from the documentation and added a "CDN Hosting" page for self-hosting, as Solid Design System no longer provides a hosted CDN. _[`#3239`](https://github.com/solid-design-system/solid/pull/3239) [`c825a22`](https://github.com/solid-design-system/solid/commit/c825a22d9f6f984d3b6268fe30a7ea19be008f63) [@mariohamann](https://github.com/mariohamann)_
+- Updated descriptions for `file-selector`, `input`, `status-badge` & the `supernumber` templates. _[`#3377`](https://github.com/solid-design-system/solid/pull/3377) [`d401ab9`](https://github.com/solid-design-system/solid/commit/d401ab98a54f31678331728329eeaec6012d54d5) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
 
-## 3.0.0-next.7
+## 3.7.0
 
-### Major Changes
+### Minor Changes
 
-- Consolidated `sd-chip` and `sd-flag`: _[`#3267`](https://github.com/solid-design-system/solid/pull/3267) [`12db708`](https://github.com/solid-design-system/solid/commit/12db708ea227bc2ce2a7835d12190ee1ae40f891) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+- Added changelog pages for each icon library to track, display and download changes made to icons stored in Celum. _[`#3346`](https://github.com/solid-design-system/solid/pull/3346) [`b34079d`](https://github.com/solid-design-system/solid/commit/b34079d7ced69eb155a77b81dd2146ea5418ad2b) [@martascorreia](https://github.com/martascorreia)_
 
-  - Removed the `sd-flag` style.
-  - Added `sd-chip--color-{primary,neutral,white}`, `sd-chip--shade-{subtle,low,medium,high}`, `sd-chip--size-{sm,lg}`, `sd-chip--outline` and `sd-chip--sharp` classes.
-
-## 3.0.0-next.6
-
-### Major Changes
-
-- Added `shadow` attribute to `sd-header` to control the drop shadow independently of the `fixed` attribute. _[`#3246`](https://github.com/solid-design-system/solid/pull/3246) [`cef7219`](https://github.com/solid-design-system/solid/commit/cef72199fa824909c31e636902e9f24aaa4db4ae) [@balco0110](https://github.com/balco0110)_
-
-## 3.0.0-next.5
+## 3.6.1
 
 ### Patch Changes
 
-- Removed margin from `sd-notification` to improve inline styling. _[`#3147`](https://github.com/solid-design-system/solid/pull/3147) [`331332f`](https://github.com/solid-design-system/solid/commit/331332f5fdecf42abccdbdd74dda53a09bbf68f1) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
+- Fixed the ordered `sd-footnotes` examples to use anchor markers with the existing primary link color. _[`#3360`](https://github.com/solid-design-system/solid/pull/3360) [`dfdb08b`](https://github.com/solid-design-system/solid/commit/dfdb08be3c9e9037ff33b5e1de799dfbd0f288a4) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
 
-## 3.0.0-next.4
+## 3.6.0
+
+### Minor Changes
+
+- Added `sd-interactive--variant-secondary` to `sd-interactive`. Updated the sd-dialog, sd-drawer and sd-notification to use this variable. _[`#3327`](https://github.com/solid-design-system/solid/pull/3327) [`59d6c7d`](https://github.com/solid-design-system/solid/commit/59d6c7de9af1384a8f11200503b50f1c6b8f2a33) [@balco0110](https://github.com/balco0110)_
+- Extended the `sd-input` and `sd-combobox` templates. _[`#3359`](https://github.com/solid-design-system/solid/pull/3359) [`eab6f59`](https://github.com/solid-design-system/solid/commit/eab6f59dce76dc023825b7c790afeba02367e461) [@balco0110](https://github.com/balco0110)_
+
+### Patch Changes
+
+- Removed unnecessary style classes from the `sd-prose` docs. _[`#3350`](https://github.com/solid-design-system/solid/pull/3350) [`28c3a43`](https://github.com/solid-design-system/solid/commit/28c3a43788236e36923935a307836b0e2ee9e681) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
+- Updated the `sd-notification` documentation. _[`#3335`](https://github.com/solid-design-system/solid/pull/3335) [`e847576`](https://github.com/solid-design-system/solid/commit/e847576c3fe0af1e88c172e5b3a912396554314a) [@balco0110](https://github.com/balco0110)_
+- Removed the `neutral-100` variant of `sd-brandshape` from the documentation. _[`#3362`](https://github.com/solid-design-system/solid/pull/3362) [`d189c50`](https://github.com/solid-design-system/solid/commit/d189c503a1b8024267782dee88a5a8ee0c9d48c7) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
+## 3.5.2
+
+### Patch Changes
+
+- Fixed menu template dropdowns closing on clicks outside the dropdown component. _[`#3336`](https://github.com/solid-design-system/solid/pull/3336) [`ef80e48`](https://github.com/solid-design-system/solid/commit/ef80e48dafeb614ab84be2caf586f39b06c037b3) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
+
+## 3.5.1
+
+### Patch Changes
+
+- Extend `sd-status-badge` style: _[`#3328`](https://github.com/solid-design-system/solid/pull/3328) [`78a0fbc`](https://github.com/solid-design-system/solid/commit/78a0fbc3772273812ac929cda3748438b857d1de) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
+  - Add `sd-status-badge` neutral variant documentation;
+  - Add `sd-status-badge` size variants documentation;
+  - Extend `sd-status-badge with custom icon` with the `sd-status-badge` neutral variant;
+  - Update documentation to `sd-status-badge`, `sd-chip` and `sd-badge` to support when to use which of the 3 components.
+
+## 3.5.0
+
+### Minor Changes
+
+- Added a new 'Dropdown with Menu Items' story in the dropdown template. _[`#3322`](https://github.com/solid-design-system/solid/pull/3322) [`9b3f8a3`](https://github.com/solid-design-system/solid/commit/9b3f8a30fd7e613bfe9811d9e394e83d690e0339) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
+
+## 3.4.3
+
+### Patch Changes
+
+- Adding documentation for the new UX Guidelines tool of the MCP. _[`#3331`](https://github.com/solid-design-system/solid/pull/3331) [`9851c09`](https://github.com/solid-design-system/solid/commit/9851c09e9b67d8caca259007c462e3a36a49ea2a) [@martascorreia](https://github.com/martascorreia)_
+
+## 3.4.2
+
+### Patch Changes
+
+- Adding a footer to templates with the utilized components and styles. _[`#3319`](https://github.com/solid-design-system/solid/pull/3319) [`e08aef1`](https://github.com/solid-design-system/solid/commit/e08aef17a308a6a229aa64041c67f1d5e118d976) [@martascorreia](https://github.com/martascorreia)_
+
+## 3.4.1
+
+### Patch Changes
+
+- Improved the `sd-flipcard` slots story for better visibility of the highlighted slots. _[`#3303`](https://github.com/solid-design-system/solid/pull/3303) [`ccbf895`](https://github.com/solid-design-system/solid/commit/ccbf895dc615ac15078a8d948a405441bf51574f) [@balco0110](https://github.com/balco0110)_
+
+## 3.4.0
+
+### Minor Changes
+
+- Removing `kid-starter` theme from documentation. _[`#3318`](https://github.com/solid-design-system/solid/pull/3318) [`6e0087f`](https://github.com/solid-design-system/solid/commit/6e0087fa75da5ff6d4220a1f4842894cc5eb46a6) [@martascorreia](https://github.com/martascorreia)_
+
+## 3.3.3
+
+### Patch Changes
+
+- Changed the theme passwords to use Github Secrets. _[`#3285`](https://github.com/solid-design-system/solid/pull/3285) [`531ff5c`](https://github.com/solid-design-system/solid/commit/531ff5cef76b4f87b2cec3ebe837508be4870f93) [@martascorreia](https://github.com/martascorreia)_
+
+## 3.3.2
+
+### Patch Changes
+
+- Replaced `_internal` icon library usage with the `default` library in the templates. _[`#3300`](https://github.com/solid-design-system/solid/pull/3300) [`7c1976e`](https://github.com/solid-design-system/solid/commit/7c1976edc0ee225657dd2ce5bb4150c341c7921b) [@martascorreia](https://github.com/martascorreia)_
+
+## 3.3.1
+
+### Patch Changes
+
+- Updated titles and descriptions for the templates to optimize documentation. _[`#3299`](https://github.com/solid-design-system/solid/pull/3299) [`20d98a9`](https://github.com/solid-design-system/solid/commit/20d98a9446e4466a8cf1b4ca98e49ba51c84167d) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
+
+## 3.3.0
+
+### Minor Changes
+
+- Added `clearable` attribute for the `sd-datepicker`. _[`#3304`](https://github.com/solid-design-system/solid/pull/3304) [`2ae7b81`](https://github.com/solid-design-system/solid/commit/2ae7b81a3e5bd57e451f652a25984021faab8620) [@balco0110](https://github.com/balco0110)_
+
+## 3.2.0
+
+### Minor Changes
+
+- Added `sd-file-selector` templates. _[`#3291`](https://github.com/solid-design-system/solid/pull/3291) [`61b6ccc`](https://github.com/solid-design-system/solid/commit/61b6ccca362ab6a8a31cb8ff107fa40bcd47237a) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
+## 3.1.0
+
+### Minor Changes
+
+- Added an inverted `sd-footnotes` template. _[`#3283`](https://github.com/solid-design-system/solid/pull/3283) [`d7ba7e1`](https://github.com/solid-design-system/solid/commit/d7ba7e16152c39a82ca8d5891fe4bf90075dfd1d) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
+## 3.0.0
 
 ### Major Changes
 
 - Removed the `sd-spinner` component _[`#3219`](https://github.com/solid-design-system/solid/pull/3219) [`cbdc1cb`](https://github.com/solid-design-system/solid/commit/cbdc1cb0098cabdbdad324803d5176de76a2215f) [@balco0110](https://github.com/balco0110)_
-
-## 3.0.0-next.3
+- Fixed the restriction of changing the font size and margin for headline in `sd-teaser`. _[`#3165`](https://github.com/solid-design-system/solid/pull/3165) [`b6f28e6`](https://github.com/solid-design-system/solid/commit/b6f28e6d427e41c3d3f2c0b68b29715e3ce6d934) [@balco0110](https://github.com/balco0110)_
+- Added `shadow` attribute to `sd-header` to control the drop shadow independently of the `fixed` attribute. _[`#3246`](https://github.com/solid-design-system/solid/pull/3246) [`cef7219`](https://github.com/solid-design-system/solid/commit/cef72199fa824909c31e636902e9f24aaa4db4ae) [@balco0110](https://github.com/balco0110)_
+- Consolidated `sd-chip` and `sd-flag`: _[`#3267`](https://github.com/solid-design-system/solid/pull/3267) [`12db708`](https://github.com/solid-design-system/solid/commit/12db708ea227bc2ce2a7835d12190ee1ae40f891) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+  - Removed the `sd-flag` style.
+  - Added `sd-chip--color-{primary,neutral,white}`, `sd-chip--shade-{subtle,low,medium,high}`, `sd-chip--size-{sm,lg}`, `sd-chip--outline` and `sd-chip--sharp` classes.
 
 ### Patch Changes
 
+- Removed SDS's CDN usage from the Codepen extension. Added fonts, logos and `sd-icon` theming to the Codepen extension. _[`#3200`](https://github.com/solid-design-system/solid/pull/3200) [`bfcd108`](https://github.com/solid-design-system/solid/commit/bfcd10845b25f9aa410ec69b16ad6468117d473b) [@martascorreia](https://github.com/martascorreia)_
+- Updated `sd-dialog` to display the footer at full width across all viewport sizes. _[`#3221`](https://github.com/solid-design-system/solid/pull/3221) [`5159c3c`](https://github.com/solid-design-system/solid/commit/5159c3ca2284e606688222b7df3769bec5ce2479) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
 - Dependencies updated. For further details, please refer to the associated Pull Request. _[`#3184`](https://github.com/solid-design-system/solid/pull/3184) [`81cd65b`](https://github.com/solid-design-system/solid/commit/81cd65ba91559c9f138920a5ba505fb1461eb92a) [@mariohamann](https://github.com/mariohamann)_
-
-## 3.0.0-next.2
+- Removed the CDN installation instructions from the documentation and added a "CDN Hosting" page for self-hosting, as Solid Design System no longer provides a hosted CDN. _[`#3239`](https://github.com/solid-design-system/solid/pull/3239) [`c825a22`](https://github.com/solid-design-system/solid/commit/c825a22d9f6f984d3b6268fe30a7ea19be008f63) [@mariohamann](https://github.com/mariohamann)_
+- Removed margin from `sd-notification` to improve inline styling. _[`#3147`](https://github.com/solid-design-system/solid/pull/3147) [`331332f`](https://github.com/solid-design-system/solid/commit/331332f5fdecf42abccdbdd74dda53a09bbf68f1) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
 
 ## 2.22.0
 
@@ -58,20 +171,6 @@
 ### Patch Changes
 
 - Updated dependencies. See details in the Pull Request _[`#3163`](https://github.com/solid-design-system/solid/pull/3163) [`91ff1c8`](https://github.com/solid-design-system/solid/commit/91ff1c81831fb3522c534306a61b8a5be3562f64) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
-
-## 3.0.0-next.1
-
-### Patch Changes
-
-- - Removed SDS's cdn usage from the Codepen extension. _[`#3200`](https://github.com/solid-design-system/solid/pull/3200) [`bfcd108`](https://github.com/solid-design-system/solid/commit/bfcd10845b25f9aa410ec69b16ad6468117d473b) [@martascorreia](https://github.com/martascorreia)_
-
-  - Added fonts, logos and `sd-icon` theming to the Codepen extension.
-
-## 3.0.0-next.0
-
-### Major Changes
-
-- Fixed the restriction of changing the font size and margin for headline in `sd-teaser`. _[`#3165`](https://github.com/solid-design-system/solid/pull/3165) [`b6f28e6`](https://github.com/solid-design-system/solid/commit/b6f28e6d427e41c3d3f2c0b68b29715e3ce6d934) [@balco0110](https://github.com/balco0110)_
 
 ## 2.21.4
 

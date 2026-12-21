@@ -1,7 +1,10 @@
 /* eslint-disable @typescript-eslint/no-unsafe-assignment */
-import { elementUpdated, expect, fixture, html, oneEvent } from '@open-wc/testing';
+import { elementUpdated, expect, fixture, html, nextFrame, oneEvent, waitUntil } from '@open-wc/testing';
+import sinon from 'sinon';
 import { registerIconLibrary } from '../../../dist/solid-components';
 import type SdIcon from './icon';
+import internalLibrary, { icons as internalIcons } from './library.internal';
+import statusLibrary, { icons as statusIcons } from './library.status';
 
 const testLibraryIcons = {
   'test-icon1': `
@@ -85,6 +88,54 @@ describe('<sd-icon>', () => {
       expect(el.getAttribute('role')).to.be.null;
       expect(el.getAttribute('aria-label')).to.be.null;
       expect(el.getAttribute('aria-hidden')).to.equal('true');
+    });
+  });
+
+  describe('bundled Figma icons', () => {
+    it('keeps internal base icons, branded paths and CSS override precedence', async () => {
+      const element = await fixture<HTMLDivElement>(html`<div style="--sd-theme: ui-light"></div>`);
+      const base = internalLibrary.resolver('risk', element);
+      expect(base).to.match(/^data:image\/svg\+xml,/);
+      expect(decodeURIComponent(base.split(',').slice(1).join(','))).to.include('viewBox');
+      for (const [theme, folder] of [
+        ['vb', 'vb'],
+        ['bb', 'bbbank'],
+        ['sp', 'sparda']
+      ]) {
+        element.style.setProperty('--sd-theme', theme);
+        expect(internalLibrary.resolver('risk', element)).to.equal(
+          `https://celum-icons.fe.union-investment.de/${folder}/internal/risk.svg`
+        );
+      }
+      element.style.setProperty(
+        '--sd-icon--risk',
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"></svg>'
+      );
+      expect(internalLibrary.resolver('risk', element)).to.match(/^data:image\/svg\+xml,/);
+      expect(Object.keys(internalIcons)).to.have.length(28);
+    });
+
+    it('renders every status asset with currentColor in light and dark themes', async () => {
+      expect(Object.keys(statusIcons)).to.have.length(7);
+      for (const theme of ['ui-light', 'ui-dark']) {
+        for (const name of Object.keys(statusIcons)) {
+          const element = await fixture<SdIcon>(
+            html`<sd-icon
+              library="sd-status-assets"
+              style=${`--sd-theme: ${theme}; color: rgb(180, 30, 70)`}
+            ></sd-icon>`
+          );
+          const loaded = oneEvent(element, 'sd-load');
+          element.name = name;
+          await loaded;
+          await elementUpdated(element);
+          const svg = element.shadowRoot!.querySelector('svg')!;
+          expect(svg).to.exist;
+          expect(svg.querySelector('path')?.getAttribute('fill')).to.equal('currentColor');
+          expect(getComputedStyle(svg.querySelector('path')!).fill).to.equal('rgb(180, 30, 70)');
+          expect(statusLibrary.resolver(name)).to.match(/^data:image\/svg\+xml,/);
+        }
+      }
     });
   });
 
@@ -186,6 +237,57 @@ describe('<sd-icon>', () => {
 
       expect(el.shadowRoot?.querySelector('svg')).to.be.null;
       expect(ev).to.exist;
+    });
+  });
+
+  describe('when the theme changes', () => {
+    it('should not render a theme listener', async () => {
+      const el = await fixture<SdIcon>(html`<sd-icon library="test-library" name="test-icon1"></sd-icon>`);
+      expect(el.shadowRoot!.querySelector('sd-theme-listener')).not.to.exist;
+    });
+
+    it('should reload icons whose library depends on the theme', async () => {
+      // Stubbed on the prototype, so the multi-theming icon never requests the CDN
+      const SdIconClass = customElements.get('sd-icon') as typeof SdIcon;
+      const setIcon = sinon.stub(SdIconClass.prototype, 'setIcon');
+
+      try {
+        const wrapper = await fixture<HTMLElement>(html`
+          <div style="--sd-theme: 'ui-light'">
+            <sd-icon library="sd-multi-theming" name="system/home"></sd-icon>
+          </div>
+        `);
+        const el = wrapper.querySelector<SdIcon>('sd-icon')!;
+        // The shared theme observer starts observing in the next frame
+        await nextFrame();
+        await nextFrame();
+        setIcon.resetHistory();
+
+        wrapper.style.setProperty('--sd-theme', `'vb'`);
+        await waitUntil(() => setIcon.calledOn(el));
+
+        expect(setIcon).to.have.been.calledOnce;
+      } finally {
+        setIcon.restore();
+      }
+    });
+
+    it('should not observe the theme for libraries that do not depend on it', async () => {
+      const wrapper = await fixture<HTMLElement>(html`
+        <div style="--sd-theme: 'ui-light'">
+          <sd-icon library="test-library" name="test-icon1"></sd-icon>
+        </div>
+      `);
+      const el = wrapper.querySelector<SdIcon>('sd-icon')!;
+      await nextFrame();
+      await nextFrame();
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      const setIcon = sinon.spy(el as any, 'setIcon');
+
+      wrapper.style.setProperty('--sd-theme', `'vb'`);
+      await new Promise(resolve => setTimeout(resolve, 200));
+
+      expect(setIcon).not.to.have.been.called;
     });
   });
 });

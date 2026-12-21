@@ -1,7 +1,6 @@
-Use the `max-options-visible` attribute to define the maximum number of selected options that will be visible.
+Use the `max-options-visible` attribute to define the maximum number of selected options that will be visible. The `floating-label` variant should always be combined with `sm` tags.
 **Hint:** It requires the `multiple` and `useTags` attributes to be set.<br />
-Once the maximum number of options is reached, the selection will display a message indicating how many additional options have been selected.<br />
-To remove the limit, set the attribute to `0`.
+Once the maximum number of options is reached, the selection will display a message indicating how many additional options have been selected. To remove the limit, set the attribute to `0`.
 
 ```html
 <div class="h-[400px] min-w-[200px] md:min-w-0 max-w-[700px]">

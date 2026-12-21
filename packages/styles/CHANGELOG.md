@@ -1,38 +1,69 @@
 # @solid-design-system/styles
 
-## 7.0.0-next.12
+## 7.6.1
+
+## 7.6.0
+
+## 7.5.3
+
+## 7.5.2
+
+## 7.5.1
+
+## 7.5.0
+
+### Minor Changes
+
+- Added `sd-interactive--variant-secondary` to `sd-interactive`. Updated the sd-dialog, sd-drawer and sd-notification to use this variable. _[`#3327`](https://github.com/solid-design-system/solid/pull/3327) [`59d6c7d`](https://github.com/solid-design-system/solid/commit/59d6c7de9af1384a8f11200503b50f1c6b8f2a33) [@balco0110](https://github.com/balco0110)_
+
+### Patch Changes
+
+- Removed unnecessary style classes from the `sd-prose` docs. _[`#3350`](https://github.com/solid-design-system/solid/pull/3350) [`28c3a43`](https://github.com/solid-design-system/solid/commit/28c3a43788236e36923935a307836b0e2ee9e681) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
+
+## 7.4.3
+
+### Patch Changes
+
+- Updated dependencies. See details in the Pull request. _[`#3352`](https://github.com/solid-design-system/solid/pull/3352) [`ae74189`](https://github.com/solid-design-system/solid/commit/ae7418912567d35f031b0540d0b12d8ef942cbd6) [@balco0110](https://github.com/balco0110)_
+
+## 7.4.2
+
+## 7.4.1
+
+## 7.4.0
+
+### Minor Changes
+
+- Added a neutral variant and medium and small sizes to sd-status-badge. _[`#3328`](https://github.com/solid-design-system/solid/pull/3328) [`78a0fbc`](https://github.com/solid-design-system/solid/commit/78a0fbc3772273812ac929cda3748438b857d1de) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
+## 7.3.0
+
+## 7.2.0
+
+## 7.1.1
+
+## 7.1.0
+
+## 7.0.3
+
+## 7.0.2
+
+## 7.0.1
+
+## 7.0.0
 
 ### Major Changes
 
-- - Added fallback values from the `ui-light` theme to styles so applications can work without installing a theme. _[`#3240`](https://github.com/solid-design-system/solid/pull/3240) [`d645fd7`](https://github.com/solid-design-system/solid/commit/d645fd7f6c3fe24dda2644b79dd88c4222baddb5) [@martascorreia](https://github.com/martascorreia)_
-
-## 7.0.0-next.11
-
-## 7.0.0-next.10
-
-## 7.0.0-next.9
-
-## 7.0.0-next.8
-
-### Major Changes
-
+- Added fallback values from the `ui-light` theme to styles so applications can work without installing a theme. _[`#3240`](https://github.com/solid-design-system/solid/pull/3240) [`d645fd7`](https://github.com/solid-design-system/solid/commit/d645fd7f6c3fe24dda2644b79dd88c4222baddb5) [@martascorreia](https://github.com/martascorreia)_
 - Consolidated `sd-chip` and `sd-flag` (checkout the [migration guide](./?path=/docs/packages-styles-migration-from-v6--docs) for details): _[`#3267`](https://github.com/solid-design-system/solid/pull/3267) [`12db708`](https://github.com/solid-design-system/solid/commit/12db708ea227bc2ce2a7835d12190ee1ae40f891) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
 
   - Removed the `sd-flag` style and consolidated it into `sd-chip`.
   - Added `sd-chip--color-{primary,neutral,white}`, `sd-chip--shade-{subtle,low,medium,high}`, `sd-chip--size-{sm,lg}`, `sd-chip--outline` and `sd-chip--sharp` classes.
   - Removed `sd-chip--primary-200/300/500` and `sd-chip--white` variants.
 
-## 7.0.0-next.7
+### Patch Changes
 
-## 7.0.0-next.6
-
-## 7.0.0-next.5
-
-## 7.0.0-next.4
-
-## 7.0.0-next.3
-
-## 7.0.0-next.2
+- Fix versioned icons to work with next versions. _[`#3186`](https://github.com/solid-design-system/solid/pull/3186) [`30af3ad`](https://github.com/solid-design-system/solid/commit/30af3ad6d2e8daebeaa9d6a863fdd5794a015da9) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
 
 ## 6.30.0
 
@@ -45,14 +76,6 @@
 ### Patch Changes
 
 - Updated dependencies. See details in the Pull Request _[`#3163`](https://github.com/solid-design-system/solid/pull/3163) [`91ff1c8`](https://github.com/solid-design-system/solid/commit/91ff1c81831fb3522c534306a61b8a5be3562f64) [@rahulsuvarna18](https://github.com/rahulsuvarna18)_
-
-## 7.0.0-next.1
-
-### Patch Changes
-
-- Fix versioned icons to work with next versions. _[`#3186`](https://github.com/solid-design-system/solid/pull/3186) [`30af3ad`](https://github.com/solid-design-system/solid/commit/30af3ad6d2e8daebeaa9d6a863fdd5794a015da9) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
-
-## 7.0.0-next.0
 
 ## 6.28.1
 
