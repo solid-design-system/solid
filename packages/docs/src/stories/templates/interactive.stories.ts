@@ -1,4 +1,3 @@
-import { OpenOnClick } from './autocomplete.stories';
 import '../../../../components/src/solid-components';
 import { html } from 'lit-html';
 
