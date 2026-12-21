@@ -1,3 +1,4 @@
+import { OpenOnClick } from './autocomplete.stories';
 import '../../../../components/src/solid-components';
 import { html } from 'lit-html';
 
@@ -26,33 +27,31 @@ export default {
 export const RightIconWithLabel = {
   name: 'Interactive with Right Icon with Label',
   render: () => html`
-    <div class="flex flex-wrap gap-8">
-      <div class="flex items-center gap-2">
+    <div class="flex flex-row gap-8">
+      <a
+        class="sd-interactive sd-interactive--reset flex flex-row items-center gap-2"
+        title="Open storybook"
+        href="https://storybook.js.org"
+        target="_blank"
+      >
         <span class="flex items-center justify-center w-10 h-10 rounded-full bg-neutral-200">
           <img src="./images/icon-storybook.svg" alt="" class="h-5" />
         </span>
-        <a
-          href="https://storybook.js.org"
-          target="_blank"
-          class="sd-interactive sd-interactive--reset flex flex-row items-center gap-2 font-bold"
-        >
-          <span>Storybook</span>
-          <sd-icon name="system/arrow-right"></sd-icon>
-        </a>
-      </div>
-      <div class="flex items-center gap-2">
+        <span>Storybook</span>
+        <sd-icon name="system/arrow-right"></sd-icon>
+      </a>
+      <a
+        class="sd-interactive sd-interactive--reset flex flex-row items-center gap-2"
+        title="Open figma"
+        href="https://www.figma.com"
+        target="_blank"
+      >
         <span class="flex items-center justify-center w-10 h-10 rounded-full bg-neutral-200">
           <img src="./images/icon-figma.svg" alt="" class="h-5" />
         </span>
-        <a
-          href="https://www.figma.com"
-          target="_blank"
-          class="sd-interactive sd-interactive--reset flex flex-row items-center gap-2 font-bold"
-        >
-          <span>Figma</span>
-          <sd-icon name="system/arrow-right"></sd-icon>
-        </a>
-      </div>
+        <span>Figma</span>
+        <sd-icon name="system/arrow-right"></sd-icon>
+      </a>
     </div>
   `
 };
