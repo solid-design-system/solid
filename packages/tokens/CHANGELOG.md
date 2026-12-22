@@ -1,5 +1,7 @@
 # @solid-design-system/tokens
 
+## 7.6.2-next.0
+
 ## 7.6.1
 
 ## 7.6.0

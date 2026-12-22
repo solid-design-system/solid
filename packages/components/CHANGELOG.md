@@ -1,5 +1,7 @@
 # @solid-design-system/components
 
+## 7.6.2-next.0
+
 ## 7.6.1
 
 ### Patch Changes
@@ -11,8 +13,9 @@
   - Fixed theme listeners not being removed when components disconnect.
 
 ### 📈 Stats
-* Uncompressed: 639 KB (+1 KB / +0%)
-* Gzipped: 144 KB (unchanged)
+
+- Uncompressed: 639 KB (+1 KB / +0%)
+- Gzipped: 144 KB (unchanged)
 
 ## 7.6.0
 
