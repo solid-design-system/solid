@@ -4,7 +4,7 @@ Use the `orientation` attribute to set the axis of a step:
 - `vertical`
 
 ```html
-<div class="flex gap-24 w-min">
+<div class="flex flex-wrap gap-24 w-min">
   <sd-step orientation="horizontal">
     <span slot="label">Horizontal</span>
   </sd-step>

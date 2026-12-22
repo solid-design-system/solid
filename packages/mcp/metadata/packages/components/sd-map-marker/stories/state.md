@@ -5,7 +5,7 @@ Use the `state` attribute to change the appearance of the marker:
 - `active`: When the marker is active
 
 ```html
-<div class="flex gap-12">
+<div class="flex flex-wrap gap-12">
   <div class="flex flex-col space-y-5">
     <sd-map-marker state="default">
       <span class="sr-only">Pinned location with default state</span>

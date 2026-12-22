@@ -6,7 +6,7 @@ Use the `variant` attribute to set the button’s variant:
 - `cta` (Call to Action): The call-to-action button is only used once on a page (main conversion of the page)
 
 ```html
-<div class="flex gap-12">
+<div class="flex flex-wrap gap-12">
   <sd-button variant="primary">Primary</sd-button>
   <sd-button variant="secondary">Secondary</sd-button>
   <sd-button variant="tertiary">Tertiary</sd-button>

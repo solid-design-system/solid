@@ -7,7 +7,7 @@ Use the `&--shade-*` classes to select an emphasis level within the chosen color
 - `sd-chip--shade-none` (white only)
 
 ```html
-<div class="flex gap-12 items-center">
+<div class="flex flex-wrap gap-12 items-center">
   <div class="sd-chip sd-chip--shade-subtle">subtle</div>
   <div class="sd-chip sd-chip--shade-low">low</div>
   <div class="sd-chip sd-chip--shade-medium">medium</div>

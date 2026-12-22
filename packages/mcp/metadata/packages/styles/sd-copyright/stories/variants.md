@@ -4,7 +4,7 @@ Use the `sd-copyright--color-*` class for alternative appearances:
 - `sd-copyright--color-black`
 
 ```html
-<div class="flex">
+<div class="flex-wrap md:flex">
   <div class="sd-copyright flex-1" style="--copyright: '© Union Investment 2025';">
     <div class="sd-container sd-container--variant-primary h-full"></div>
   </div>

@@ -9,7 +9,7 @@ Use the `sd-copyright--placement-*` class to set the copyright placement:
     z-index: 10;
   }
 </style>
-<div class="grid grid-cols-2 gap-4">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
   <div class="sd-copyright max-w-xl" style="--copyright: '© Union Investment 2025';">
     <img src="./placeholders/images/generic.jpg" alt="" class="aspect-video object-cover h-full" />
   </div>

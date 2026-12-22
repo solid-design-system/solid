@@ -3,7 +3,7 @@ Use the `visually-disabled` attribute to style the component as if it was disabl
 **Accessibility Hint:** Disabling elements is not recommended for accessibility reasons.
 
 ```html
-<div class="flex gap-12 h-[100px] mt-12">
+<div class="flex flex-wrap gap-12 h-[100px] mt-12">
   <sd-tooltip content="Visually disabled" trigger="hover focus" size="sm" placement="top">
     <sd-button variant="primary" visually-disabled>Visually disabled</sd-button>
   </sd-tooltip>

@@ -3,7 +3,7 @@
 - Use the `download` attribute to tell the browser to download the linked file as this filename.
 
 ```html
-<div class="flex gap-12">
+<div class="flex flex-wrap gap-12">
   <sd-link href="https://solid-design-system.fe.union-investment.de/docs/?path=/docs/docs-general-introduction--docs"
     >Link</sd-link
   ><sd-link href="https://union-investment.com" target="_blank">New window</sd-link

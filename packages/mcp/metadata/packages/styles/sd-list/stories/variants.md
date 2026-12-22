@@ -5,7 +5,7 @@ Use `sd-list` modifiers for alternative appearances:
 - `sd-list--icon` class to create an icon list
 
 ```html
-<div class="grid grid-cols-3 gap-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
   <ul class="sd-list">
     <li>Unordered list</li>
     <li>Unordered list</li>
