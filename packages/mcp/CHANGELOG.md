@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.7.0-next.1
+
+### Minor Changes
+
+- Added the PSD theme. _[`#3470`](https://github.com/solid-design-system/solid/pull/3470) [`32d0d6d`](https://github.com/solid-design-system/solid/commit/32d0d6da07de1cb22e0ac8c18ba56e851a3a73fa) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
 ## 7.6.2-next.0
 
 ### Patch Changes
