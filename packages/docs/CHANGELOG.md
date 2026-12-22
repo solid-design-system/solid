@@ -1,5 +1,11 @@
 # @solid-design-system/docs
 
+## 3.10.2-next.0
+
+### Patch Changes
+
+- Updated the `checkbox-group` templates with realistic content, added a parent checkbox that selects all options in the selectable example, and made the error example responsive with the error text shown by default. _[`#3481`](https://github.com/solid-design-system/solid/pull/3481) [`7e768d8`](https://github.com/solid-design-system/solid/commit/7e768d8413ed420d1c5a62d611fadb1421bd519f) [@MartaPintoTeixeira](https://github.com/MartaPintoTeixeira)_
+
 ## 3.10.1
 
 ### Patch Changes

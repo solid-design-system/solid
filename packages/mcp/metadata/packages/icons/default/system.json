@@ -1070,6 +1070,11 @@
     "tags": ["Brief", "E-Mail", "Kommunikation"]
   },
   {
+    "technicalId": "password",
+    "displayNameDe": "Passwort",
+    "tags": ["sicherheitsgeschützt", "privat", "verschlüsselt"]
+  },
+  {
     "technicalId": "e-mail-exclamation",
     "displayNameDe": "E-Mail Ausrufezeichen",
     "tags": ["Achtung", "Brief"]
