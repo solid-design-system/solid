@@ -18,10 +18,10 @@ import SolidElement from '../../internal/solid-element';
  * @cssproperty --sd-badge--blue--inverted-color-background - The background color for the blue badge in its inverted state.
  * @cssproperty --sd-badge--blue--inverted-color-text - The text color for the blue badge in its inverted state.
  * @cssproperty --sd-badge--blue-color-background - The background color for the blue badge in its standard state.
- * @cssproperty --sd-badge--green-color--inverted-background - The background color for the green badge in its inverted state.
- * @cssproperty --sd-badge--green-color--inverted-text - The text color for the green badge in its inverted state.
  * @cssproperty --sd-badge--inverted-color-border - The border color used in inverted state.
  * @cssproperty --sd-badge--green-color-background - The background color for the green badge.
+ * @cssproperty --sd-badge--green-color--inverted-background - This custom property is **deprecated**. Use `--sd-badge--green--inverted-color-background` instead.
+ * @cssproperty --sd-badge--green-color--inverted-text - This custom property is **deprecated**. Use `--sd-badge--green--inverted-color-text` instead.
  * @cssproperty --sd-badge--red--inverted-background - The background color for the red badge in its inverted state.
  * @cssproperty --sd-badge--red--inverted-text - The text color for the red badge in its inverted state.
  * @cssproperty --sd-badge--red-color-background - The background color for the red badge in its standard state.
@@ -94,6 +94,18 @@ export default class SdBadge extends SolidElement {
       :host([size='lg'])::part(base) {
         padding-left: 0.313rem;
         padding-right: 0.313rem;
+      }
+
+      /* To delete once the breaking changes v8 are here: in render(), replace the legacy
+         sd-badge--green-color--inverted-* classes with sd-badge--green--inverted-color-* */
+      .sd-badge--green-color--inverted-background {
+        background-color: rgba(
+          var(--sd-badge--green--inverted-color-background, var(--sd-badge--green-color--inverted-background))
+        );
+      }
+
+      .sd-badge--green-color--inverted-text {
+        color: rgba(var(--sd-badge--green--inverted-color-text, var(--sd-badge--green-color--inverted-text)));
       }
     `
   ];

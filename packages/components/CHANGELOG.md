@@ -1,5 +1,49 @@
 # @solid-design-system/components
 
+## 7.7.0-next.1
+
+### Minor Changes
+
+- Added PSD theme: _[`#3470`](https://github.com/solid-design-system/solid/pull/3470) [`32d0d6d`](https://github.com/solid-design-system/solid/commit/32d0d6da07de1cb22e0ac8c18ba56e851a3a73fa) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
+  ```
+  - `sd-audio`: new `--sd-audio--play-button-border-radius` CSS property
+  - `sd-video`: new `--sd-video--play-button-border-radius` CSS property
+  - `sd-link`: new `--sd-link--inverted--hover-color-text` and `--sd-link--inverted--active-color-text` CSS properties
+  - `sd-teaser-media`: new `--sd-teaser-media--primary-color-background` and `--sd-teaser-media--primary--hover-color-background` CSS properties
+  - `sd-radio-button` : new `--sd-radio-button-group-color-border` CSS property
+  - `sd-icon`: `sd-multi-theming` and internal icons resolve to the PSD icon set when the PSD theme is active
+  ```
+  - Updated `sd-button` colors:
+    - `cta`: adjusted the default and hover background colors
+    - `secondary` inverted: the active border color now follows the theme
+  - Minor fixes and improvements:
+    - `sd-dropdown`: Reduced the border radius across all themes
+    - `sd-step`: Aligned the border color with the Figma specifications across all themes
+  - Deprecated CSS properties:
+    - `sd-badge`: `--sd-badge--green-color--inverted-background` and `--sd-badge--green-color--inverted-text` are deprecated. Use `--sd-badge--green--inverted-color-background` and `--sd-badge--green--inverted-color-text` instead. The deprecated properties keep working until the next major version.
+
+### 📈 Stats
+* Uncompressed: 640 KB (+1 KB / +0%)
+* Gzipped: 144 KB (unchanged)
+
+## 7.6.2-next.0
+
+## 7.6.1
+
+### Patch Changes
+
+- Improved render performance on pages with many components: _[`#3437`](https://github.com/solid-design-system/solid/pull/3437) [`1f1b35b`](https://github.com/solid-design-system/solid/commit/1f1b35bb8361d480ac3b457b274ed75922b61dde) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
+  - Replaced the per-component `sd-theme-listener` with one shared `style-observer`.
+  - `sd-button` and `sd-dialog` check theme only before animations, not continuously.
+  - Fixed theme listeners not being removed when components disconnect.
+
+### 📈 Stats
+
+- Uncompressed: 639 KB (+1 KB / +0%)
+- Gzipped: 144 KB (unchanged)
+
 ## 7.6.0
 
 ### Minor Changes
