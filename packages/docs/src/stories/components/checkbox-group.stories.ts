@@ -39,10 +39,9 @@ export const Default = {
 };
 
 /**
- * Use the `size` attribute to change the size (`md` equals `lg` but added for consistency reason on input elements):
+ * Use the `size` attribute to change the size. This attribute affects the font-size within the element, while the element itself remains the same size:
  *
- * - `lg` (default)
- * - `md`
+ * - `lg` - `md` (default)
  * - `sm`
  */
 export const Size = {
