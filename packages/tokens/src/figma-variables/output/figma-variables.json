@@ -4814,7 +4814,7 @@
         "_docs": {
           "description": "Used in: sd-tab, sd-navigation-item and sd-menu",
           "type": "string",
-          "value": "ℹ️ See description"
+          "value": "\u2139\ufe0f See description"
         }
       },
       "sd-badge": {
@@ -5575,16 +5575,6 @@
               }
             }
           }
-        }
-      },
-      "sd-teaser": {
-        "--neutral-100": {
-          "color": {
-            "background": {
-              "type": "color",
-              "value": "{ui-light.utilities.color.neutral.100}"
-            }
-          }
         },
         "--primary": {
           "color": {
@@ -6060,6 +6050,10 @@
             "background": {
               "type": "color",
               "value": "{ui-light.utilities.color.primary.800}"
+            }
+          }
+        }
+      },
       "sd-meta": {
         "--light": {
           "--inverted": {
@@ -9464,6 +9458,17 @@
             "background": {
               "type": "color",
               "value": "rgba(0, 53, 142, 0.80)"
+            }
+          },
+          "--hover": {
+            "color": {
+              "background": {
+                "type": "color",
+                "value": "rgba(0, 53, 142, 0.90)"
+              }
+            }
+          }
+        },
         "--primary": {
           "color": {
             "background": {
@@ -9475,8 +9480,6 @@
           "--hover": {
             "color": {
               "background": {
-                "type": "color",
-                "value": "rgba(0, 53, 142, 0.90)"
                 "description": "Used for teaser-media",
                 "type": "color",
                 "value": "{ui-dark.utilities.color.background._transparent.primary|90}"
@@ -9940,6 +9943,10 @@
             "background": {
               "type": "color",
               "value": "{ui-dark.utilities.color.primary.600}"
+            }
+          }
+        }
+      },
       "sd-meta": {
         "--light": {
           "--inverted": {
@@ -13354,10 +13361,7 @@
               }
             }
           }
-        }
-      },
-      "sd-teaser": {
-        "--neutral-100": {
+        },
         "--primary": {
           "color": {
             "background": {
@@ -13832,6 +13836,10 @@
             "background": {
               "type": "color",
               "value": "{vb.utilities.color.primary.800}"
+            }
+          }
+        }
+      },
       "sd-meta": {
         "--light": {
           "--inverted": {
@@ -17231,6 +17239,22 @@
             "value": "{sp.utilities.color.neutral.600}"
           }
         },
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "rgba(0, 90, 170, 0.90)"
+            }
+          },
+          "--hover": {
+            "color": {
+              "background": {
+                "type": "color",
+                "value": "rgba(0, 90, 170, 0.95)"
+              }
+            }
+          }
+        },
         "--primary": {
           "color": {
             "background": {
@@ -17278,6 +17302,14 @@
         "border-radius": {
           "type": "float",
           "value": "0"
+        },
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "{sp.utilities.color.primary.default}"
+            }
+          }
         }
       },
       "sd-carousel": {
@@ -17687,6 +17719,16 @@
                 "type": "color",
                 "value": "{sp.utilities.color.white.default}"
               }
+            }
+          }
+        }
+      },
+      "sd-flipcard": {
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "{sp.utilities.color.primary.default}"
             }
           }
         }
@@ -21107,22 +21149,6 @@
               }
             }
           }
-        },
-        "--primary-800": {
-          "color": {
-            "background": {
-              "type": "color",
-              "value": "rgba(0, 90, 170, 0.90)"
-            }
-          },
-          "--hover": {
-            "color": {
-              "background": {
-                "type": "color",
-                "value": "rgba(0, 90, 170, 0.95)"
-              }
-            }
-          }
         }
       },
       "sd-teaser": {
@@ -21153,14 +21179,6 @@
         "border-radius": {
           "type": "float",
           "value": "0"
-        },
-        "--primary-800": {
-          "color": {
-            "background": {
-              "type": "color",
-              "value": "{sp.utilities.color.primary.default}"
-            }
-          }
         }
       },
       "sd-carousel": {
@@ -21638,16 +21656,6 @@
                 "type": "color",
                 "value": "rgba(255, 255, 255, 0.96)"
               }
-            }
-          }
-        }
-      },
-      "sd-flipcard": {
-        "--primary-800": {
-          "color": {
-            "background": {
-              "type": "color",
-              "value": "{sp.utilities.color.primary.default}"
             }
           }
         }
@@ -24988,6 +24996,17 @@
             "background": {
               "type": "color",
               "value": "rgba(0, 92, 169, 0.90)"
+            }
+          },
+          "--hover": {
+            "color": {
+              "background": {
+                "type": "color",
+                "value": "rgba(0, 92, 169, 0.95)"
+              }
+            }
+          }
+        },
         "--primary": {
           "color": {
             "background": {
@@ -24999,8 +25018,6 @@
           "--hover": {
             "color": {
               "background": {
-                "type": "color",
-                "value": "rgba(0, 92, 169, 0.95)"
                 "description": "Used for teaser-media",
                 "type": "color",
                 "value": "{bb.utilities.color.background._transparent.primary|90}"
@@ -25464,6 +25481,10 @@
             "background": {
               "type": "color",
               "value": "{bb.utilities.color.primary.default}"
+            }
+          }
+        }
+      },
       "sd-meta": {
         "--light": {
           "--inverted": {

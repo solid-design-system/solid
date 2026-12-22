@@ -590,8 +590,8 @@
         "VariableID:43979:261",
         "VariableID:43979:262",
         "VariableID:43979:263",
-        "VariableID:43979:264",
         "VariableID:43979:299",
+        "VariableID:43979:264",
         "VariableID:43979:300",
         "VariableID:43979:265",
         "VariableID:43979:301",
@@ -619,9 +619,7 @@
         "VariableID:43979:305",
         "VariableID:43979:306",
         "VariableID:43979:307",
-        "VariableID:73544:61715",
         "VariableID:43979:308",
-        "VariableID:73544:61716",
         "VariableID:43979:309",
         "VariableID:43979:310",
         "VariableID:44336:5060",
@@ -640,8 +638,8 @@
         "VariableID:43979:252",
         "VariableID:56149:47181",
         "VariableID:44271:64020",
-        "VariableID:58990:4429",
         "VariableID:44625:20357",
+        "VariableID:58990:4429",
         "VariableID:44762:16901",
         "VariableID:44271:64197",
         "VariableID:58510:2611",
@@ -695,12 +693,12 @@
         "VariableID:43979:253",
         "VariableID:43979:294",
         "VariableID:43979:254",
-        "VariableID:73885:21798",
         "VariableID:43979:295",
         "VariableID:46396:101273",
         "VariableID:47208:17564",
         "VariableID:47961:6096",
         "VariableID:47961:6198",
+        "VariableID:67176:41138",
         "VariableID:43979:296",
         "VariableID:43979:255",
         "VariableID:43979:293",
@@ -823,7 +821,6 @@
         "VariableID:58375:40343",
         "VariableID:44837:7261",
         "VariableID:47031:407",
-        "VariableID:69194:8968",
         "VariableID:44294:66968",
         "VariableID:44837:15833",
         "VariableID:48127:24317",
@@ -895,8 +892,8 @@
         "VariableID:44883:20780",
         "VariableID:44883:24906",
         "VariableID:44883:24608",
-        "VariableID:54634:38691",
         "VariableID:47783:193767",
+        "VariableID:54634:38691",
         "VariableID:47783:193768",
         "VariableID:47783:193769",
         "VariableID:46871:963",
@@ -1078,6 +1075,11 @@
         "VariableID:47728:7239",
         "VariableID:43373:35315",
         "VariableID:43373:35316",
+        "VariableID:44318:24450",
+        "VariableID:47958:17170",
+        "VariableID:47958:21546",
+        "VariableID:44318:24451",
+        "VariableID:44318:24496",
         "VariableID:44300:68678",
         "VariableID:45365:12253",
         "VariableID:49594:15491",
@@ -1094,12 +1096,6 @@
         "VariableID:43373:35437",
         "VariableID:43343:16783",
         "VariableID:44966:21201",
-        "VariableID:67176:41138",
-        "VariableID:47958:17170",
-        "VariableID:47958:21546",
-        "VariableID:44318:24450",
-        "VariableID:44318:24451",
-        "VariableID:44318:24496",
         "VariableID:44973:32108",
         "VariableID:47877:97571",
         "VariableID:47899:5274",
@@ -1128,7 +1124,11 @@
         "VariableID:73305:1645",
         "VariableID:73305:1646",
         "VariableID:73305:1647",
-        "VariableID:73305:1648"
+        "VariableID:73305:1648",
+        "VariableID:73544:61715",
+        "VariableID:73544:61716",
+        "VariableID:73885:21798",
+        "VariableID:69194:8968",
         "VariableID:72752:266179",
         "VariableID:72880:213171",
         "VariableID:72880:213176",
@@ -2513,9 +2513,7 @@
       "name": "utilities/color/background/white/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -2555,9 +2553,7 @@
       "name": "utilities/color/background/neutral/100",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:214",
@@ -2597,9 +2593,7 @@
       "name": "utilities/color/background/neutral/200",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:215",
@@ -2639,9 +2633,7 @@
       "name": "utilities/color/background/neutral/300",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:216",
@@ -2681,9 +2673,7 @@
       "name": "utilities/color/background/neutral/400",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:217",
@@ -2723,9 +2713,7 @@
       "name": "utilities/color/background/neutral/500",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -2765,9 +2753,7 @@
       "name": "utilities/color/background/success/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:224",
@@ -2807,9 +2793,7 @@
       "name": "utilities/color/background/error/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:222",
@@ -2849,9 +2833,7 @@
       "name": "utilities/color/background/error/400",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:223",
@@ -2889,9 +2871,7 @@
       "name": "utilities/color/background/_transparent/primary-100|80",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.800000011920929,
@@ -2941,9 +2921,7 @@
       "name": "utilities/color/background/_transparent/primary-100|90",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.8999999761581421,
@@ -2993,9 +2971,7 @@
       "name": "utilities/color/background/_transparent/neutral-100|80",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.800000011920929,
@@ -3045,9 +3021,7 @@
       "name": "utilities/color/background/_transparent/neutral-100|90",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.8999999761581421,
@@ -3097,9 +3071,7 @@
       "name": "utilities/color/background/_transparent/white|90",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.8999999761581421,
@@ -3149,9 +3121,7 @@
       "name": "utilities/color/background/_transparent/white|80",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.800000011920929,
@@ -6730,9 +6700,7 @@
       "name": "utilities/color/icon-fill/primary/100",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -6772,9 +6740,7 @@
       "name": "utilities/color/icon-fill/primary/200",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:194",
@@ -6814,9 +6780,7 @@
       "name": "utilities/color/icon-fill/primary/400",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:196",
@@ -6864,9 +6828,7 @@
       "name": "utilities/color/icon-fill/primary/500",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -6906,9 +6868,7 @@
       "name": "utilities/color/icon-fill/primary/800",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -6948,9 +6908,7 @@
       "name": "utilities/color/icon-fill/primary/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -6990,9 +6948,7 @@
       "name": "utilities/color/icon-fill/white/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -7032,9 +6988,7 @@
       "name": "utilities/color/icon-fill/accent/550",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:209",
@@ -7074,9 +7028,7 @@
       "name": "utilities/color/icon-fill/accent/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -7116,9 +7068,7 @@
       "name": "utilities/color/icon-fill/neutral/500",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -7158,9 +7108,7 @@
       "name": "utilities/color/icon-fill/neutral/600",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:219",
@@ -7208,9 +7156,7 @@
       "name": "utilities/color/icon-fill/neutral/800",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:221",
@@ -7250,9 +7196,7 @@
       "name": "utilities/color/icon-fill/success/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:224",
@@ -7292,9 +7236,7 @@
       "name": "utilities/color/icon-fill/error/400",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:223",
@@ -7374,9 +7316,7 @@
       "name": "utilities/color/border/primary/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -7416,9 +7356,7 @@
       "name": "utilities/color/border/accent/550",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:209",
@@ -7458,9 +7396,7 @@
       "name": "utilities/color/border/neutral/400",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:217",
@@ -7500,9 +7436,7 @@
       "name": "utilities/color/border/neutral/800",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:221",
@@ -7542,9 +7476,7 @@
       "name": "utilities/color/border/success/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:224",
@@ -7584,9 +7516,7 @@
       "name": "utilities/color/border/error/400",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:223",
@@ -7626,9 +7556,7 @@
       "name": "utilities/color/border/error/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:222",
@@ -7668,9 +7596,7 @@
       "name": "utilities/color/background/primary/200",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:194",
@@ -7710,9 +7636,7 @@
       "name": "utilities/color/background/primary/300",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:195",
@@ -7752,9 +7676,7 @@
       "name": "utilities/color/background/primary/500",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -7794,9 +7716,7 @@
       "name": "utilities/color/background/primary/800",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -7836,9 +7756,7 @@
       "name": "utilities/color/background/primary/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -7878,9 +7796,7 @@
       "name": "utilities/color/background/accent/550",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:209",
@@ -7920,9 +7836,7 @@
       "name": "utilities/color/background/info/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:234",
@@ -7962,9 +7876,7 @@
       "name": "utilities/color/background/warning/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:235",
@@ -8004,9 +7916,7 @@
       "name": "utilities/color/text/primary/200",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:194",
@@ -8046,9 +7956,7 @@
       "name": "utilities/color/text/primary/400",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:196",
@@ -8092,9 +8000,7 @@
       "name": "utilities/color/text/primary/500",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -8134,9 +8040,7 @@
       "name": "utilities/color/text/primary/800",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -8176,9 +8080,7 @@
       "name": "utilities/color/text/primary/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -8218,9 +8120,7 @@
       "name": "utilities/color/text/white/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -8260,9 +8160,7 @@
       "name": "utilities/color/text/black/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:225",
@@ -8302,9 +8200,7 @@
       "name": "utilities/color/text/neutral/500",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -8344,9 +8240,7 @@
       "name": "utilities/color/text/neutral/700",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:220",
@@ -8386,9 +8280,7 @@
       "name": "utilities/color/text/error/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:222",
@@ -8428,9 +8320,7 @@
       "name": "utilities/color/text/success/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:224",
@@ -8470,9 +8360,7 @@
       "name": "utilities/color/border/primary/500",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -8512,9 +8400,7 @@
       "name": "utilities/color/border/primary/800",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -8554,9 +8440,7 @@
       "name": "utilities/color/icon-fill/risk/low",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:229",
@@ -8596,9 +8480,7 @@
       "name": "utilities/color/icon-fill/risk/moderate",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:230",
@@ -8638,9 +8520,7 @@
       "name": "utilities/color/icon-fill/risk/increased",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:231",
@@ -8680,9 +8560,7 @@
       "name": "utilities/color/icon-fill/risk/high",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:232",
@@ -8722,9 +8600,7 @@
       "name": "utilities/color/icon-fill/risk/veryhigh",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:233",
@@ -8764,9 +8640,7 @@
       "name": "utilities/color/border/primary/100",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -8806,9 +8680,7 @@
       "name": "utilities/color/border/primary/200",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:194",
@@ -8848,9 +8720,7 @@
       "name": "utilities/color/border/primary/400",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:196",
@@ -8890,9 +8760,7 @@
       "name": "utilities/color/border/white/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -8932,9 +8800,7 @@
       "name": "utilities/color/border/accent/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -8974,9 +8840,7 @@
       "name": "utilities/color/border/neutral/500",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -9016,9 +8880,7 @@
       "name": "utilities/color/border/neutral/600",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:219",
@@ -9058,9 +8920,7 @@
       "name": "utilities/color/background/accent/300",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:206",
@@ -9100,9 +8960,7 @@
       "name": "utilities/color/background/accent/500",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:208",
@@ -9142,9 +9000,7 @@
       "name": "utilities/color/background/accent/700",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:211",
@@ -9184,9 +9040,7 @@
       "name": "utilities/color/background/accent/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -9226,9 +9080,7 @@
       "name": "utilities/color/background/neutral/600",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:219",
@@ -9268,9 +9120,7 @@
       "name": "utilities/color/background/neutral/800",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:221",
@@ -9308,9 +9158,7 @@
       "name": "utilities/color/background/_transparent/primary|10",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.10000000149011612,
@@ -9360,9 +9208,7 @@
       "name": "utilities/color/background/_transparent/primary|30",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.30000001192092896,
@@ -9412,9 +9258,7 @@
       "name": "utilities/color/background/_transparent/primary|80",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.800000011920929,
@@ -9464,9 +9308,7 @@
       "name": "utilities/color/background/_transparent/primary|90",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.8999999761581421,
@@ -9516,9 +9358,7 @@
       "name": "utilities/color/background/_transparent/white|20",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.20000000298023224,
@@ -9568,9 +9408,7 @@
       "name": "utilities/color/background/_transparent/primary-800|90",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.8999999761581421,
@@ -9622,9 +9460,7 @@
       "name": "utilities/color/text/primary/100",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -9664,9 +9500,7 @@
       "name": "utilities/color/text/accent/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -9706,9 +9540,7 @@
       "name": "utilities/color/text/neutral/600",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:219",
@@ -9754,9 +9586,7 @@
       "name": "utilities/shadow/default/color",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.75,
@@ -9808,9 +9638,7 @@
       "name": "utilities/color/icon-fill/error/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:222",
@@ -9850,9 +9678,7 @@
       "name": "components/sd-breadcrumb/__separator/color",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44032:68245",
@@ -9892,9 +9718,7 @@
       "name": "components/sd-header/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35293",
@@ -9934,9 +9758,7 @@
       "name": "components/sd-tag/--selected/--default/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -9976,9 +9798,7 @@
       "name": "components/form-control/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:221",
@@ -10018,9 +9838,7 @@
       "name": "components/panel/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -11015,10 +10833,7 @@
       "name": "utilities/opacity/0",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1615",
@@ -11058,10 +10873,7 @@
       "name": "utilities/opacity/5",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1616",
@@ -11101,10 +10913,7 @@
       "name": "utilities/opacity/10",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1618",
@@ -11144,10 +10953,7 @@
       "name": "utilities/opacity/20",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1619",
@@ -11187,10 +10993,7 @@
       "name": "utilities/opacity/30",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1620",
@@ -11230,10 +11033,7 @@
       "name": "utilities/opacity/50",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1621",
@@ -11273,10 +11073,7 @@
       "name": "utilities/opacity/55",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1622",
@@ -11316,10 +11113,7 @@
       "name": "utilities/opacity/60",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1623",
@@ -11359,10 +11153,7 @@
       "name": "utilities/opacity/70",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1624",
@@ -11402,10 +11193,7 @@
       "name": "utilities/opacity/75",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1625",
@@ -11445,10 +11233,7 @@
       "name": "utilities/opacity/80",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1626",
@@ -11488,10 +11273,7 @@
       "name": "utilities/opacity/\b85",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1627",
@@ -11531,10 +11313,7 @@
       "name": "utilities/opacity/\b90",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1628",
@@ -11574,10 +11353,7 @@
       "name": "utilities/opacity/\b100",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "EFFECT_FLOAT",
-        "OPACITY"
-      ],
+      "scopes": ["EFFECT_FLOAT", "OPACITY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1629",
@@ -11617,9 +11393,7 @@
       "name": "utilities/sizing/2",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1554",
@@ -11659,9 +11433,7 @@
       "name": "utilities/sizing/3",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1555",
@@ -11701,9 +11473,7 @@
       "name": "utilities/sizing/4",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1556",
@@ -11743,9 +11513,7 @@
       "name": "utilities/sizing/5",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1557",
@@ -11785,9 +11553,7 @@
       "name": "utilities/sizing/6",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1558",
@@ -11827,9 +11593,7 @@
       "name": "utilities/sizing/8",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1560",
@@ -11869,9 +11633,7 @@
       "name": "utilities/sizing/10",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1562",
@@ -11911,9 +11673,7 @@
       "name": "utilities/sizing/12",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1564",
@@ -11953,9 +11713,7 @@
       "name": "utilities/sizing/16",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1566",
@@ -11995,9 +11753,7 @@
       "name": "utilities/sizing/24",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1568",
@@ -12037,9 +11793,7 @@
       "name": "utilities/sizing/2,5",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1614",
@@ -12079,9 +11833,7 @@
       "name": "utilities/spacing/1",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1553",
@@ -12121,9 +11873,7 @@
       "name": "utilities/spacing/2",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1554",
@@ -12163,9 +11913,7 @@
       "name": "utilities/spacing/3",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1555",
@@ -12205,9 +11953,7 @@
       "name": "utilities/spacing/4",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1556",
@@ -12247,9 +11993,7 @@
       "name": "utilities/spacing/6",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1558",
@@ -12289,9 +12033,7 @@
       "name": "utilities/spacing/8",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1560",
@@ -12331,9 +12073,7 @@
       "name": "utilities/spacing/10",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1562",
@@ -12373,9 +12113,7 @@
       "name": "utilities/spacing/12",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1564",
@@ -12415,9 +12153,7 @@
       "name": "utilities/spacing/16",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1566",
@@ -12457,9 +12193,7 @@
       "name": "utilities/spacing/20",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1567",
@@ -12499,9 +12233,7 @@
       "name": "utilities/spacing/24",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1568",
@@ -12541,9 +12273,7 @@
       "name": "utilities/spacing/32",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1570",
@@ -12583,9 +12313,7 @@
       "name": "utilities/spacing/40",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1572",
@@ -12625,9 +12353,7 @@
       "name": "utilities/spacing/0,5",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1611",
@@ -12667,9 +12393,7 @@
       "name": "utilities/spacing/0,25",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1610",
@@ -12709,9 +12433,7 @@
       "name": "utilities/spacing/1,5",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1612",
@@ -12751,9 +12473,7 @@
       "name": "utilities/rounded/default",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1604",
@@ -12793,9 +12513,7 @@
       "name": "utilities/rounded/sm",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1606",
@@ -12835,9 +12553,7 @@
       "name": "utilities/rounded/md",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1607",
@@ -12877,9 +12593,7 @@
       "name": "utilities/rounded/lg",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1608",
@@ -12919,9 +12633,7 @@
       "name": "utilities/rounded/full",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1603",
@@ -12961,9 +12673,7 @@
       "name": "utilities/rounded/none",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1605",
@@ -13003,9 +12713,7 @@
       "name": "utilities/border-width/2",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1600",
@@ -13045,9 +12753,7 @@
       "name": "utilities/border-width/4",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1601",
@@ -13087,9 +12793,7 @@
       "name": "utilities/border-width/6",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1602",
@@ -13129,9 +12833,7 @@
       "name": "utilities/border-width/default",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1599",
@@ -13171,9 +12873,7 @@
       "name": "utilities/font-family/primary",
       "remote": false,
       "resolvedType": "STRING",
-      "scopes": [
-        "FONT_FAMILY"
-      ],
+      "scopes": ["FONT_FAMILY"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35452",
@@ -13213,9 +12913,7 @@
       "name": "utilities/color/icon-fill/neutral/400",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:217",
@@ -13255,9 +12953,7 @@
       "name": "components/sd-button/--primary/--default/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -13297,9 +12993,7 @@
       "name": "components/sd-button/--secondary/--active/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:194",
@@ -13339,9 +13033,7 @@
       "name": "components/sd-button/--primary/--active/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:194",
@@ -13381,9 +13073,7 @@
       "name": "components/sd-button/--secondary/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -13423,9 +13113,7 @@
       "name": "components/sd-button/--tertiary/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:56943:436",
@@ -13465,9 +13153,7 @@
       "name": "components/sd-button/--tertiary/--inverted/--hover/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -13507,9 +13193,7 @@
       "name": "components/sd-button/--tertiary/--inverted/--active/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -13549,9 +13233,7 @@
       "name": "components/sd-footnotes/--target/--inverted/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -13591,9 +13273,7 @@
       "name": "components/interactive/--active/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -13633,9 +13313,7 @@
       "name": "components/sd-button/--primary/--inverted/--default/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -13675,9 +13353,7 @@
       "name": "components/sd-button/--primary/--inverted/--default/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -13717,9 +13393,7 @@
       "name": "components/sd-button/--primary/--inverted/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -13759,9 +13433,7 @@
       "name": "components/sd-button/--primary/--inverted/--hover/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -13801,9 +13473,7 @@
       "name": "components/sd-button/--primary/--inverted/--active/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -13843,9 +13513,7 @@
       "name": "components/sd-button/--secondary/--inverted/--active/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -13885,11 +13553,7 @@
       "name": "components/sd-button/padding-inline",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1661",
@@ -13927,9 +13591,7 @@
       "name": "_todo/sd-tag/--tmplt/--default/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -13967,9 +13629,7 @@
       "name": "_todo/sd-tag/--tmplt/--selected/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -14007,9 +13667,7 @@
       "name": "_todo/sd-tag/--tmplt/--selected/color/icon-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -14049,9 +13707,7 @@
       "name": "utilities/sizing/20",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1567",
@@ -14089,9 +13745,7 @@
       "name": "utilities/shadow/default/y",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 1,
         "43174:14": 0,
@@ -14111,9 +13765,7 @@
       "name": "utilities/shadow/default/blur",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 3,
         "43174:14": 0,
@@ -14133,9 +13785,7 @@
       "name": "utilities/shadow/sm/y",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 0.5,
         "43174:14": 0.5,
@@ -14155,9 +13805,7 @@
       "name": "utilities/shadow/sm/spread",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -14177,9 +13825,7 @@
       "name": "utilities/shadow/sm/x",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 0.5,
         "43174:14": 0.5,
@@ -14199,9 +13845,7 @@
       "name": "utilities/shadow/sm/blur",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 1.5,
         "43174:14": 1.5,
@@ -14221,9 +13865,7 @@
       "name": "utilities/color/background/_gradient/components/informational/gradient/--white/background/color/0%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -14273,9 +13915,7 @@
       "name": "utilities/color/background/_gradient/neutral-800/40%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.4000000059604645,
@@ -14325,9 +13965,7 @@
       "name": "utilities/color/background/_gradient/neutral-800/0%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -14377,9 +14015,7 @@
       "name": "utilities/color/background/_gradient/neutral-800/10%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.10000000149011612,
@@ -14429,9 +14065,7 @@
       "name": "utilities/color/background/_gradient/components/informational/gradient/--white/background/color/60%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.6000000238418579,
@@ -14481,9 +14115,7 @@
       "name": "utilities/color/background/_gradient/components/informational/gradient/--white/background/color/5%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.05000000074505806,
@@ -14533,9 +14165,7 @@
       "name": "utilities/color/background/_gradient/components/informational/gradient/--primary-800/background/color/60%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.6000000238418579,
@@ -14585,9 +14215,7 @@
       "name": "utilities/color/background/_gradient/components/informational/gradient/--primary-800/background/color/75%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.75,
@@ -14637,9 +14265,7 @@
       "name": "utilities/color/background/_gradient/components/informational/gradient/--primary-800/background/color/0%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -14689,9 +14315,7 @@
       "name": "utilities/color/background/_gradient/components/informational/gradient/--white/background/color/75%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.75,
@@ -14741,9 +14365,7 @@
       "name": "utilities/color/background/_gradient/components/informational/gradient/--white/background/color/80%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.800000011920929,
@@ -14793,9 +14415,7 @@
       "name": "components/sd-header/color/_shadow",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.4000000059604645,
@@ -14847,9 +14467,7 @@
       "name": "components/sd-button/--primary/--default/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:264",
@@ -14889,9 +14507,7 @@
       "name": "components/sd-tag/--selected/--default/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:264",
@@ -14931,9 +14547,7 @@
       "name": "components/sd-brandshape/--white/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35293",
@@ -14981,9 +14595,7 @@
       "name": "components/sd-brandshape/--neutral-100/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35301",
@@ -15031,9 +14643,7 @@
       "name": "components/overlay/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.8999999761581421,
@@ -15085,9 +14695,7 @@
       "name": "components/sd-button/--primary/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -15127,9 +14735,7 @@
       "name": "components/informational/gradient/--white/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35293",
@@ -15169,9 +14775,7 @@
       "name": "components/informational/gradient/--primary-800/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -15211,9 +14815,7 @@
       "name": "components/sd-button/--size/md/font-size",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:47899:5276",
@@ -15253,11 +14855,7 @@
       "name": "components/sd-button/--size/md/padding-block",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1659",
@@ -15697,9 +15295,7 @@
       "name": "components/sd-button/--size/lg/icon/height",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1651",
@@ -15919,9 +15515,7 @@
       "name": "components/sd-accordion/--open/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:272",
@@ -15961,11 +15555,7 @@
       "name": "components/sd-header/padding-bottom",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -15999,9 +15589,7 @@
       "name": "components/sd-accordion/__indicator/color",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:294",
@@ -16049,11 +15637,7 @@
       "name": "components/sd-accordion/padding-block",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1660",
@@ -16081,9 +15665,7 @@
       "name": "components/sd-accordion/border-width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:48719:146279",
@@ -16123,9 +15705,7 @@
       "name": "components/sd-button/--size/lg/font-size",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:47899:5276",
@@ -16165,9 +15745,7 @@
       "name": "components/sd-button/border-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1674",
@@ -16207,11 +15785,7 @@
       "name": "components/sd-button/--size/lg/padding-block",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1660",
@@ -16251,9 +15825,7 @@
       "name": "components/sd-button/font-weight",
       "remote": false,
       "resolvedType": "STRING",
-      "scopes": [
-        "FONT_STYLE"
-      ],
+      "scopes": ["FONT_STYLE"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44953:15244",
@@ -16293,9 +15865,7 @@
       "name": "utilities/font-weight/normal",
       "remote": false,
       "resolvedType": "STRING",
-      "scopes": [
-        "FONT_STYLE"
-      ],
+      "scopes": ["FONT_STYLE"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1630",
@@ -16335,9 +15905,7 @@
       "name": "utilities/font-weight/bold",
       "remote": false,
       "resolvedType": "STRING",
-      "scopes": [
-        "FONT_STYLE"
-      ],
+      "scopes": ["FONT_STYLE"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1631",
@@ -16375,9 +15943,7 @@
       "name": "theme/icon-set",
       "remote": false,
       "resolvedType": "STRING",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": "UI",
         "43174:14": "UI",
@@ -16399,9 +15965,7 @@
       "name": "theme/name",
       "remote": false,
       "resolvedType": "STRING",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": "UI Light",
         "43174:14": "UI Dark",
@@ -16423,9 +15987,7 @@
       "name": "components/navigable/__current-indicator/border-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -16459,9 +16021,7 @@
       "name": "components/navigable/__current-indicator/height",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1658",
@@ -16489,9 +16049,7 @@
       "name": "components/navigable/border-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -16525,9 +16083,7 @@
       "name": "components/navigable/font-size",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:47899:5276",
@@ -16565,9 +16121,7 @@
       "name": "utilities/shadow/default/x",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -16587,9 +16141,7 @@
       "name": "utilities/shadow/default/spread",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -16609,9 +16161,7 @@
       "name": "utilities/shadow/sm/color",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:221",
@@ -16651,7 +16201,7 @@
       "resolvedType": "STRING",
       "scopes": [],
       "valuesByMode": {
-        "43174:13": "ℹ️ See description",
+        "43174:13": "\u2139\ufe0f See description",
         "43174:14": "-",
         "44883:0": "-",
         "56479:0": "-",
@@ -16671,9 +16221,7 @@
       "name": "components/navigable/__current-indicator/width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1658",
@@ -16699,9 +16247,7 @@
       "name": "_internal/slot",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 1,
@@ -16751,9 +16297,7 @@
       "name": "VB/azure/50",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43138:0": {
           "a": 1,
@@ -16775,9 +16319,7 @@
       "name": "components/form-control/--invalid/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -16817,9 +16359,7 @@
       "name": "components/sd-badge/--blue/--inverted/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -16859,9 +16399,7 @@
       "name": "components/sd-badge/--red/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:251",
@@ -16901,9 +16439,7 @@
       "name": "components/sd-badge/--green/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:209",
@@ -16943,9 +16479,7 @@
       "name": "components/sd-badge/--blue/--inverted/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -16985,9 +16519,7 @@
       "name": "components/sd-badge/--green/--inverted/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:209",
@@ -17027,9 +16559,7 @@
       "name": "components/sd-badge/--green/--inverted/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -17069,9 +16599,7 @@
       "name": "components/sd-radio-button-group/border-width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1684",
@@ -17111,9 +16639,7 @@
       "name": "components/sd-radio-button-group/border-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1678",
@@ -17153,9 +16679,7 @@
       "name": "components/sd-radio-button/border-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1678",
@@ -17195,11 +16719,7 @@
       "name": "components/sd-radio-button-group/padding",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -17233,9 +16753,7 @@
       "name": "components/sd-tag/--selected/border-width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -17269,9 +16787,7 @@
       "name": "components/sd-tag/--default/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -17315,9 +16831,7 @@
       "name": "components/sd-tag/--selected/--default/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -17361,9 +16875,7 @@
       "name": "components/sd-tag/--selected/--hover/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -17403,9 +16915,7 @@
       "name": "components/sd-tag/--selected/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -17445,9 +16955,7 @@
       "name": "components/sd-tag/--selected/--hover/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -17489,9 +16997,7 @@
       "name": "VB/azure/250",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43138:0": {
           "a": 1,
@@ -17513,9 +17019,7 @@
       "name": "components/sd-tooltip/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -17555,9 +17059,7 @@
       "name": "components/sd-tooltip/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -17597,9 +17099,7 @@
       "name": "components/sd-tag/border-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1678",
@@ -17639,9 +17139,7 @@
       "name": "components/sd-notification/--error/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -17681,9 +17179,7 @@
       "name": "components/sd-notification/--warning/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -17723,9 +17219,7 @@
       "name": "components/sd-notification/--success/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -17785,9 +17279,7 @@
       "name": "components/sd-notification/--info/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -17827,9 +17319,7 @@
       "name": "components/sd-range/scale-ticks/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:275",
@@ -17949,9 +17439,7 @@
       "name": "components/sd-chip/--primary-low/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:194",
@@ -17991,9 +17479,7 @@
       "name": "components/sd-chip/--primary-low/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:194",
@@ -18033,9 +17519,7 @@
       "name": "components/sd-chip/--primary-medium/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:195",
@@ -18075,9 +17559,7 @@
       "name": "components/sd-chip/--primary-medium/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:195",
@@ -18117,9 +17599,7 @@
       "name": "components/sd-chip/--primary-strong/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -18159,9 +17639,7 @@
       "name": "components/sd-chip/border-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1674",
@@ -18201,9 +17679,7 @@
       "name": "components/sd-chip/--white/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -18243,9 +17719,7 @@
       "name": "components/sd-radio/--checked/--default/__icon/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -18285,9 +17759,7 @@
       "name": "components/sd-radio/--checked/--hover/__icon/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:209",
@@ -18327,9 +17799,7 @@
       "name": "components/sd-radio/--default/--invalid/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -18369,9 +17839,7 @@
       "name": "components/sd-radio/--checked/--default/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -18411,9 +17879,7 @@
       "name": "components/sd-radio/--checked/--invalid/--default/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -18453,9 +17919,7 @@
       "name": "components/sd-radio/--checked/--invalid/--default/__icon/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:222",
@@ -18495,9 +17959,7 @@
       "name": "components/sd-radio/--checked/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -18537,9 +17999,7 @@
       "name": "components/sd-radio/--checked/--invalid/--hover/__icon/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:223",
@@ -18579,9 +18039,7 @@
       "name": "components/sd-audio/__slide-bar/--inverted/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:196",
@@ -18709,9 +18167,7 @@
       "name": "components/sd-radio/border-width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1684",
@@ -18751,9 +18207,7 @@
       "name": "components/sd-step/__tail/border-width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1684",
@@ -18793,9 +18247,7 @@
       "name": "components/sd-step/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:272",
@@ -18835,9 +18287,7 @@
       "name": "components/sd-step/__circle/border-width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1684",
@@ -18877,9 +18327,7 @@
       "name": "components/sd-map-marker/--cluster/--default/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:264",
@@ -18919,9 +18367,7 @@
       "name": "components/sd-map-marker/--cluster/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:262",
@@ -18961,9 +18407,7 @@
       "name": "components/sd-video/--play-button/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35314",
@@ -19003,9 +18447,7 @@
       "name": "components/sd-quickfact/--expandable/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:272",
@@ -19045,9 +18487,7 @@
       "name": "components/sd-teaser-media/--primary-100/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35310",
@@ -19095,9 +18535,7 @@
       "name": "components/sd-teaser-media/--neutral-100/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35311",
@@ -19145,9 +18583,7 @@
       "name": "components/sd-teaser-media/--neutral-100/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35312",
@@ -19195,9 +18631,7 @@
       "name": "components/sd-teaser/--neutral-100/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:214",
@@ -19237,9 +18671,7 @@
       "name": "components/sd-teaser/--primary-100/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -19279,9 +18711,7 @@
       "name": "components/sd-teaser/--neutral-400/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:254",
@@ -19321,9 +18751,7 @@
       "name": "components/sd-carousel/__pager-dot/border-width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1684",
@@ -19363,9 +18791,7 @@
       "name": "components/sd-checkbox/border-width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1684",
@@ -19405,9 +18831,7 @@
       "name": "components/sd-tab/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:254",
@@ -19447,9 +18871,7 @@
       "name": "components/sd-switch/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:275",
@@ -19489,9 +18911,7 @@
       "name": "components/sd-switch/--unchecked/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:248",
@@ -19531,9 +18951,7 @@
       "name": "components/sd-switch/--unchecked/__icon/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:248",
@@ -19573,9 +18991,7 @@
       "name": "components/sd-switch/--checked/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:209",
@@ -19615,9 +19031,7 @@
       "name": "components/sd-video/--play-button/color/icon-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -19657,9 +19071,7 @@
       "name": "components/sd-divider/--inverted/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:196",
@@ -19705,9 +19117,7 @@
       "name": "utilities/color/background/_gradient/components/informational/gradient/--white/background/color/20%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.20000000298023224,
@@ -19757,9 +19167,7 @@
       "name": "utilities/color/background/_gradient/components/informational/gradient/--white/background/color/50%",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.5,
@@ -19811,9 +19219,7 @@
       "name": "components/sd-carousel/--active/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -19853,9 +19259,7 @@
       "name": "components/sd-menu-item/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:272",
@@ -19895,9 +19299,7 @@
       "name": "components/sd-menu-item/color/icon-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:241",
@@ -19937,9 +19339,7 @@
       "name": "components/sd-menu-item/--disabled/color/icon-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:246",
@@ -19987,9 +19387,7 @@
       "name": "components/sd-menu-item/--disabled/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:277",
@@ -20037,9 +19435,7 @@
       "name": "components/sd-radio-button/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -20079,9 +19475,7 @@
       "name": "components/sd-button/--secondary/--inverted/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -20121,9 +19515,7 @@
       "name": "components/sd-button/--tertiary/--inverted/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -20163,9 +19555,7 @@
       "name": "components/sd-badge/--inverted/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:293",
@@ -20205,9 +19595,7 @@
       "name": "components/sd-button/--cta/--inverted/--default/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:208",
@@ -20247,9 +19635,7 @@
       "name": "components/sd-button/--cta/--inverted/--default/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -20289,9 +19675,7 @@
       "name": "components/sd-button/--inverted/--disabled/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:219",
@@ -20331,9 +19715,7 @@
       "name": "components/sd-button/--inverted/--disabled/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:219",
@@ -20373,9 +19755,7 @@
       "name": "components/sd-button/--cta/--inverted/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:209",
@@ -20415,9 +19795,7 @@
       "name": "components/sd-button/--cta/--inverted/--hover/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -20457,9 +19835,7 @@
       "name": "components/sd-button/--cta/--inverted/--active/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:211",
@@ -20499,9 +19875,7 @@
       "name": "components/sd-button/--inverted/--disabled/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:219",
@@ -20541,9 +19915,7 @@
       "name": "components/sd-button/--cta/--inverted/--active/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -20583,9 +19955,7 @@
       "name": "components/sd-radio-button/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -20629,9 +19999,7 @@
       "name": "components/sd-radio-button/--hover/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -20671,9 +20039,7 @@
       "name": "components/interactive/--default/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -20713,9 +20079,7 @@
       "name": "components/form-control/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:275",
@@ -20755,9 +20119,7 @@
       "name": "components/sd-tag/--default/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -20797,9 +20159,7 @@
       "name": "components/choice-control/font-weight",
       "remote": false,
       "resolvedType": "STRING",
-      "scopes": [
-        "FONT_STYLE"
-      ],
+      "scopes": ["FONT_STYLE"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44953:15244",
@@ -20839,9 +20199,7 @@
       "name": "utilities/sizing/1",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1553",
@@ -20881,9 +20239,7 @@
       "name": "utilities/sizing/0,5",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1611",
@@ -20923,9 +20279,7 @@
       "name": "components/sd-button/--tertiary/--active/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:194",
@@ -20965,9 +20319,7 @@
       "name": "components/form-control/--filled/__floating-label/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:278",
@@ -21007,9 +20359,7 @@
       "name": "components/sd-datepicker/__date-item/--hover/--default/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -21049,9 +20399,7 @@
       "name": "components/sd-datepicker/__date-item/--hover/--prev-next/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -21091,9 +20439,7 @@
       "name": "components/sd-datepicker/__date-item/--selected/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -21133,9 +20479,7 @@
       "name": "components/sd-datepicker/__date-item/--hover/--default/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -21175,9 +20519,7 @@
       "name": "components/sd-datepicker/__date-item/--hover/--prev-next/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:220",
@@ -21217,9 +20559,7 @@
       "name": "components/sd-button/--size/sm/font-size",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:47899:5274",
@@ -21259,11 +20599,7 @@
       "name": "components/sd-button/--size/sm/padding-block",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": 5.5,
         "43174:14": 5.5,
@@ -21285,9 +20621,7 @@
       "name": "utilities/spacing/14",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1565",
@@ -21372,9 +20706,7 @@
       "name": "components/sd-button/--primary/--inverted/--active/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:194",
@@ -21414,9 +20746,7 @@
       "name": "utilities/text/xs",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "FONT_SIZE"
-      ],
+      "scopes": ["FONT_SIZE"],
       "valuesByMode": {
         "43174:13": 12,
         "43174:14": 12,
@@ -21453,9 +20783,7 @@
       "name": "utilities/text/sm",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "FONT_SIZE"
-      ],
+      "scopes": ["FONT_SIZE"],
       "valuesByMode": {
         "43174:13": 14,
         "43174:14": 14,
@@ -21477,9 +20805,7 @@
       "name": "utilities/text/base",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "FONT_SIZE"
-      ],
+      "scopes": ["FONT_SIZE"],
       "valuesByMode": {
         "43174:13": 16,
         "43174:14": 16,
@@ -21501,9 +20827,7 @@
       "name": "utilities/text/lg",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "FONT_SIZE"
-      ],
+      "scopes": ["FONT_SIZE"],
       "valuesByMode": {
         "43174:13": 20,
         "43174:14": 20,
@@ -21525,9 +20849,7 @@
       "name": "utilities/text/xl",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "FONT_SIZE"
-      ],
+      "scopes": ["FONT_SIZE"],
       "valuesByMode": {
         "43174:13": 24,
         "43174:14": 24,
@@ -21549,9 +20871,7 @@
       "name": "utilities/text/2xl",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "FONT_SIZE"
-      ],
+      "scopes": ["FONT_SIZE"],
       "valuesByMode": {
         "43174:13": 28,
         "43174:14": 28,
@@ -21573,9 +20893,7 @@
       "name": "utilities/text/3xl",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "FONT_SIZE"
-      ],
+      "scopes": ["FONT_SIZE"],
       "valuesByMode": {
         "43174:13": 32,
         "43174:14": 32,
@@ -21597,9 +20915,7 @@
       "name": "utilities/text/4xl",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "FONT_SIZE"
-      ],
+      "scopes": ["FONT_SIZE"],
       "valuesByMode": {
         "43174:13": 40,
         "43174:14": 40,
@@ -21619,9 +20935,7 @@
       "name": "_todo/components/sd-radio/--size/lg/__icon",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1649",
@@ -21659,9 +20973,7 @@
       "name": "_todo/components/sd-checkbox/--size/lg/__icon",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1649",
@@ -21701,9 +21013,7 @@
       "name": "components/sd-tag/--default/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -21755,9 +21065,7 @@
       "name": "components/sd-tag/--default/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:252",
@@ -21797,9 +21105,7 @@
       "name": "components/sd-tag/--size/lg/font-size",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:47899:5276",
@@ -21839,9 +21145,7 @@
       "name": "components/sd-tag/--size/sm/font-size",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:47899:5274",
@@ -21879,9 +21183,7 @@
       "name": "components/sd-input/--size/_label/font-size",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:47899:5276",
@@ -21921,9 +21223,7 @@
       "name": "components/marker/font-weight",
       "remote": false,
       "resolvedType": "STRING",
-      "scopes": [
-        "FONT_STYLE"
-      ],
+      "scopes": ["FONT_STYLE"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44953:15244",
@@ -21963,9 +21263,7 @@
       "name": "components/sd-chip/border-width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -21999,9 +21297,7 @@
       "name": "components/marker/font-size",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:47899:5274",
@@ -22041,9 +21337,7 @@
       "name": "components/sd-combobox/__tag/border-width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1684",
@@ -22081,9 +21375,7 @@
       "name": "utilities/leading/3",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "LINE_HEIGHT"
-      ],
+      "scopes": ["LINE_HEIGHT"],
       "valuesByMode": {
         "43174:13": 14,
         "43174:14": 14,
@@ -22103,9 +21395,7 @@
       "name": "utilities/leading/4",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "LINE_HEIGHT"
-      ],
+      "scopes": ["LINE_HEIGHT"],
       "valuesByMode": {
         "43174:13": 16,
         "43174:14": 16,
@@ -22125,9 +21415,7 @@
       "name": "utilities/leading/6",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "LINE_HEIGHT"
-      ],
+      "scopes": ["LINE_HEIGHT"],
       "valuesByMode": {
         "43174:13": 24,
         "43174:14": 24,
@@ -22147,9 +21435,7 @@
       "name": "utilities/leading/7",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "LINE_HEIGHT"
-      ],
+      "scopes": ["LINE_HEIGHT"],
       "valuesByMode": {
         "43174:13": 28.799999237060547,
         "43174:14": 28.799999237060547,
@@ -22169,9 +21455,7 @@
       "name": "utilities/leading/8",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "LINE_HEIGHT"
-      ],
+      "scopes": ["LINE_HEIGHT"],
       "valuesByMode": {
         "43174:13": 30,
         "43174:14": 30,
@@ -22191,9 +21475,7 @@
       "name": "utilities/leading/8,5",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "LINE_HEIGHT"
-      ],
+      "scopes": ["LINE_HEIGHT"],
       "valuesByMode": {
         "43174:13": 33.599998474121094,
         "43174:14": 33.599998474121094,
@@ -22213,9 +21495,7 @@
       "name": "utilities/leading/5",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "LINE_HEIGHT"
-      ],
+      "scopes": ["LINE_HEIGHT"],
       "valuesByMode": {
         "43174:13": 21,
         "43174:14": 21,
@@ -22235,9 +21515,7 @@
       "name": "utilities/leading/9",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "LINE_HEIGHT"
-      ],
+      "scopes": ["LINE_HEIGHT"],
       "valuesByMode": {
         "43174:13": 36,
         "43174:14": 36,
@@ -22257,9 +21535,7 @@
       "name": "utilities/leading/9,5",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "LINE_HEIGHT"
-      ],
+      "scopes": ["LINE_HEIGHT"],
       "valuesByMode": {
         "43174:13": 38.400001525878906,
         "43174:14": 38.400001525878906,
@@ -22279,9 +21555,7 @@
       "name": "utilities/leading/12",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "LINE_HEIGHT"
-      ],
+      "scopes": ["LINE_HEIGHT"],
       "valuesByMode": {
         "43174:13": 48,
         "43174:14": 48,
@@ -22301,9 +21575,7 @@
       "name": "utilities/leading/15",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "LINE_HEIGHT"
-      ],
+      "scopes": ["LINE_HEIGHT"],
       "valuesByMode": {
         "43174:13": 60,
         "43174:14": 60,
@@ -22323,9 +21595,7 @@
       "name": "utilities/leading/4,5",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "LINE_HEIGHT"
-      ],
+      "scopes": ["LINE_HEIGHT"],
       "valuesByMode": {
         "43174:13": 18,
         "43174:14": 18,
@@ -22347,9 +21617,7 @@
       "name": "components/sd-header/__underline/height",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1647",
@@ -22389,9 +21657,7 @@
       "name": "components/sd-header/__underline/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -22455,9 +21721,7 @@
       "name": "utilities/sizing/0,25",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1610",
@@ -22497,9 +21761,7 @@
       "name": "components/sd-carousel/__pager-dot/--inverted/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -22539,9 +21801,7 @@
       "name": "components/sd-carousel/__pager-dot/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -22581,9 +21841,7 @@
       "name": "components/sd-carousel/__pager-dot/--inverted/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -22623,9 +21881,7 @@
       "name": "components/sd-carousel/__pager-dot/--inverted/--hovered/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -22665,9 +21921,7 @@
       "name": "components/sd-breadcrumb/__separator/--current/color",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -22707,9 +21961,7 @@
       "name": "components/sd-map-marker/--main/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:300",
@@ -22749,9 +22001,7 @@
       "name": "components/sd-skeleton/color",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:215",
@@ -22791,9 +22041,7 @@
       "name": "components/sd-badge/--blue/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -22833,9 +22081,7 @@
       "name": "components/sd-teaser/border-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -22855,9 +22101,7 @@
       "name": "_internal/slot-inverted",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 1,
@@ -22909,9 +22153,7 @@
       "name": "components/sd-pagination/--inverted/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -22951,9 +22193,7 @@
       "name": "components/sd-pagination/--default/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -22993,9 +22233,7 @@
       "name": "components/form-control/border-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1674",
@@ -23035,9 +22273,7 @@
       "name": "components/sd-notification/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:217",
@@ -23077,9 +22313,7 @@
       "name": "components/sd-dropdown/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -23119,9 +22353,7 @@
       "name": "components/sd-datepicker/__date-item/--default/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -23161,9 +22393,7 @@
       "name": "components/sd-datepicker/__date-item/--current/font-weight",
       "remote": false,
       "resolvedType": "STRING",
-      "scopes": [
-        "FONT_STYLE"
-      ],
+      "scopes": ["FONT_STYLE"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44953:15245",
@@ -23203,9 +22433,7 @@
       "name": "components/sd-carousel/--active/--inverted/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -23245,9 +22473,7 @@
       "name": "components/sd-button/--secondary/--default/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -23287,9 +22513,7 @@
       "name": "components/sd-button/--tertiary/--default/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -23329,9 +22553,7 @@
       "name": "components/sd-button/--secondary/--inverted/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -23371,9 +22593,7 @@
       "name": "components/sd-button/--secondary/--disabled/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -23413,9 +22633,7 @@
       "name": "components/sd-button/--tertiary/--disabled/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -23453,9 +22671,7 @@
       "name": "components/sd-accordion-group/_gap",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": -1,
         "43174:14": -1,
@@ -23477,9 +22693,7 @@
       "name": "components/sd-accordion/color/icon-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -23519,9 +22733,7 @@
       "name": "components/sd-audio/__track-bar/--inverted/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -23561,9 +22773,7 @@
       "name": "components/sd-tab/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:215",
@@ -23603,9 +22813,7 @@
       "name": "utilities/shadow/xs/color",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:221",
@@ -23643,9 +22851,7 @@
       "name": "utilities/shadow/xs/x",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 0.5,
         "43174:14": 0.5,
@@ -23665,9 +22871,7 @@
       "name": "utilities/shadow/xs/y",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 0.5,
         "43174:14": 0.5,
@@ -23687,9 +22891,7 @@
       "name": "utilities/shadow/xs/blur",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 1.5,
         "43174:14": 1.5,
@@ -23709,9 +22911,7 @@
       "name": "utilities/shadow/xs/spread",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -23733,9 +22933,7 @@
       "name": "components/sd-map-marker/--cluster/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -23775,9 +22973,7 @@
       "name": "components/sd-map-marker/--pin/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:56943:436",
@@ -23817,9 +23013,7 @@
       "name": "components/sd-map-marker/--pin/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:264",
@@ -23859,9 +23053,7 @@
       "name": "components/sd-tag/--disabled/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -23901,9 +23093,7 @@
       "name": "components/sd-teaser-media/--white/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35313",
@@ -23951,9 +23141,7 @@
       "name": "components/sd-teaser-media/--white/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35314",
@@ -24001,9 +23189,7 @@
       "name": "components/sd-teaser-media/--primary-100/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35309",
@@ -24051,9 +23237,7 @@
       "name": "components/sd-button/border-width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1684",
@@ -24093,9 +23277,7 @@
       "name": "components/sd-button/--secondary/--active/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -24135,9 +23317,7 @@
       "name": "components/sd-button/--tertiary/--active/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -24177,9 +23357,7 @@
       "name": "components/sd-button/--secondary/--inverted/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -24219,9 +23397,7 @@
       "name": "components/sd-button/--tertiary/--inverted/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -24261,9 +23437,7 @@
       "name": "components/sd-button/--secondary/--inverted/--hover/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -24303,9 +23477,7 @@
       "name": "components/sd-button/--secondary/--inverted/--active/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -24345,9 +23517,7 @@
       "name": "components/sd-button/--tertiary/--inverted/--active/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:194",
@@ -24387,9 +23557,7 @@
       "name": "utilities/spacing/2,5",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "GAP"
-      ],
+      "scopes": ["GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1614",
@@ -24429,9 +23597,7 @@
       "name": "components/sd-button/--size/lg/min-height",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1654",
@@ -24459,9 +23625,7 @@
       "name": "components/sd-button/--size/md/min-height",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1653",
@@ -24489,11 +23653,7 @@
       "name": "components/sd-button/--secondary/--size/lg/padding-block",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": 11,
         "43174:14": 11,
@@ -24515,11 +23675,7 @@
       "name": "components/sd-button/--secondary/padding-inline",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": 15,
         "43174:14": 15,
@@ -24541,11 +23697,7 @@
       "name": "components/sd-button/--secondary/--size/md/padding-block",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": 7,
         "43174:14": 7,
@@ -24567,11 +23719,7 @@
       "name": "components/sd-button/--secondary/--size/sm/padding-block",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": 4.5,
         "43174:14": 4.5,
@@ -24591,11 +23739,7 @@
       "name": "components/sd-accordion/_panel-padding",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": 1,
         "43174:14": 1,
@@ -24617,9 +23761,7 @@
       "name": "components/sd-notification/__duration-indicator/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -24659,9 +23801,7 @@
       "name": "components/sd-datepicker/__date-item/--hover/--default/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -25578,9 +24718,7 @@
       "name": "BB/turquoise/50",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43138:0": {
           "a": 1,
@@ -25782,9 +24920,7 @@
       "name": "components/sd-headline/--3xl-onwards/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:272",
@@ -25824,9 +24960,7 @@
       "name": "components/sd-datepicker/__date-item/--selected/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -25866,9 +25000,7 @@
       "name": "components/sd-datepicker/__date-item/--selected/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -25908,9 +25040,7 @@
       "name": "components/sd-datepicker/__date-item/--range/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -25950,9 +25080,7 @@
       "name": "components/sd-datepicker/__date-item/--current/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -25992,9 +25120,7 @@
       "name": "utilities/color/background/primary/100",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -26034,9 +25160,7 @@
       "name": "components/sd-switch/--unchecked/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:215",
@@ -26076,9 +25200,7 @@
       "name": "components/sd-accordion/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43927:4957",
@@ -26118,9 +25240,7 @@
       "name": "components/sd-accordion/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:217",
@@ -26162,9 +25282,7 @@
       "name": "components/sd-accordion/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:215",
@@ -26224,9 +25342,7 @@
       "name": "BB/blue/50",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43138:0": {
           "a": 1,
@@ -26248,9 +25364,7 @@
       "name": "components/sd-breadcrumb/--current/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:220",
@@ -26290,9 +25404,7 @@
       "name": "components/sd-switch/border-width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1684",
@@ -26330,9 +25442,7 @@
       "name": "utilities/shadow/listbox/x",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -26352,9 +25462,7 @@
       "name": "utilities/shadow/listbox/y",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 1,
         "43174:14": 0,
@@ -26374,9 +25482,7 @@
       "name": "utilities/shadow/listbox/blur",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 3,
         "43174:14": 0,
@@ -26396,9 +25502,7 @@
       "name": "utilities/shadow/listbox/spread",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": 0,
         "43174:14": 0,
@@ -26418,9 +25522,7 @@
       "name": "utilities/shadow/listbox/color",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.75,
@@ -26472,9 +25574,7 @@
       "name": "components/form-control/__listbox/border-bottom-left-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1674",
@@ -26514,9 +25614,7 @@
       "name": "components/form-control/__listbox/border-top-right-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1674",
@@ -26556,9 +25654,7 @@
       "name": "components/form-control/__listbox/border-bottom-right-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1674",
@@ -26598,9 +25694,7 @@
       "name": "components/form-control/__listbox/border-top-left-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1674",
@@ -26640,9 +25734,7 @@
       "name": "components/sd-tab/--active/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -26682,9 +25774,7 @@
       "name": "components/sd-tab/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -26724,9 +25814,7 @@
       "name": "components/form-control/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:215",
@@ -26766,9 +25854,7 @@
       "name": "components/sd-button/--primary/--active/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:263",
@@ -26808,9 +25894,7 @@
       "name": "components/sd-button/--primary/--disabled/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -26850,9 +25934,7 @@
       "name": "components/sd-button/--secondary/--hover/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -26892,9 +25974,7 @@
       "name": "components/sd-button/--secondary/--default/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -26934,9 +26014,7 @@
       "name": "components/sd-button/--secondary/--disabled/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -26976,9 +26054,7 @@
       "name": "components/sd-button/--secondary/--hover/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -27018,9 +26094,7 @@
       "name": "components/sd-button/--secondary/--active/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -27060,9 +26134,7 @@
       "name": "components/sd-brandshape/--primary/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -27110,9 +26182,7 @@
       "name": "components/sd-brandshape/--primary/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -27160,9 +26230,7 @@
       "name": "components/sd-brandshape/color/border/white/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -27210,9 +26278,7 @@
       "name": "components/sd-button/--primary/--hover/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -27252,9 +26318,7 @@
       "name": "components/sd-button/--tertiary/--hover/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:197",
@@ -27294,9 +26358,7 @@
       "name": "components/sd-tab/--disabled/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -27334,9 +26396,7 @@
       "name": "components/sd-radio/--checked/--default/__icon/color/_border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -27374,9 +26434,7 @@
       "name": "components/sd-radio/--checked/--hover/__icon/color/_border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:209",
@@ -27414,9 +26472,7 @@
       "name": "components/sd-radio/--checked/--invalid/--default/__icon/color/_border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:222",
@@ -27454,9 +26510,7 @@
       "name": "components/sd-radio/--checked/--invalid/--hover/__icon/color/_border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:223",
@@ -27496,9 +26550,7 @@
       "name": "components/sd-radio/--checked/--disabled/__icon/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -27536,9 +26588,7 @@
       "name": "components/sd-radio/--checked/--disabled/__icon/color/_border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -27576,9 +26626,7 @@
       "name": "components/sd-radio/--checked/--disabled/color/_background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -27618,9 +26666,7 @@
       "name": "utilities/sizing/0",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1552",
@@ -27660,9 +26706,7 @@
       "name": "components/sd-header/__shadow/height",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:47226:13297",
@@ -27702,9 +26746,7 @@
       "name": "components/sd-map-marker/--pin/--default/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -27744,11 +26786,7 @@
       "name": "components/sd-button/--size/md/--icon/only/padding-inline",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1657",
@@ -27788,9 +26826,7 @@
       "name": "components/sd-navigation-item/--default/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:272",
@@ -27830,9 +26866,7 @@
       "name": "components/sd-radio/__checked/width",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "STROKE_FLOAT"
-      ],
+      "scopes": ["STROKE_FLOAT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1657",
@@ -27872,9 +26906,7 @@
       "name": "components/sd-radio/__checked/height",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1657",
@@ -27914,9 +26946,7 @@
       "name": "utilities/sizing/1,5",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "WIDTH_HEIGHT"
-      ],
+      "scopes": ["WIDTH_HEIGHT"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1612",
@@ -27956,9 +26986,7 @@
       "name": "components/sd-brandshape/--primary/80/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.800000011920929,
@@ -28010,9 +27038,7 @@
       "name": "components/sd-brandshape/--white/80/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0.800000011920929,
@@ -28062,9 +27088,7 @@
       "name": "components/sd-brandshape/_internal/slot",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 1,
@@ -28114,9 +27138,7 @@
       "name": "components/sd-brandshape/_internal/slot-inverted",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 1,
@@ -28168,9 +27190,7 @@
       "name": "components/form-control/--disabled/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -28210,9 +27230,7 @@
       "name": "components/form-control/--read-only/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:215",
@@ -28252,9 +27270,7 @@
       "name": "components/sd-datepicker/__date-item/--selected/--hover/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -28294,9 +27310,7 @@
       "name": "components/sd-container/--primary-800/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:201",
@@ -28336,9 +27350,7 @@
       "name": "components/sd-progress-bar/__slide-bar/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:217",
@@ -28378,9 +27390,7 @@
       "name": "components/sd-progress-bar/__slide-bar/--inverted/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:196",
@@ -28428,9 +27438,7 @@
       "name": "components/sd-progress-bar/--active/--inverted/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:213",
@@ -28964,9 +27972,7 @@
       "name": "SP/blue/50",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43138:0": {
           "a": 1,
@@ -29046,9 +28052,7 @@
       "name": "SP/blue/250",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43138:0": {
           "a": 1,
@@ -29751,9 +28755,7 @@
       "name": "components/sd-checkbox/--invalid/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43373:35293",
@@ -29813,9 +28815,7 @@
       "name": "components/form-control/color/icon-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -29853,9 +28853,7 @@
       "name": "_todo/components/sd-tag/--tmpl/--default/color/icon-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:252",
@@ -29895,9 +28893,7 @@
       "name": "components/sd-teaser-media/color/icon-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -29937,9 +28933,7 @@
       "name": "components/sd-navigation-item/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:272",
@@ -29979,9 +28973,7 @@
       "name": "utilities/color/icon-fill/content-icons/primary/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -30021,11 +29013,7 @@
       "name": "components/sd-tag/--size/lg/padding-inline",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1660",
@@ -30065,11 +29053,7 @@
       "name": "components/sd-tag/--size/sm/padding-inline",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1660",
@@ -30109,11 +29093,7 @@
       "name": "components/sd-tag/--removable/--size/lg/padding-right",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1660",
@@ -30153,11 +29133,7 @@
       "name": "components/sd-tag/--removable/--size/lg/padding-left",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1661",
@@ -30197,11 +29173,7 @@
       "name": "components/sd-tag/--removable/--size/sm/padding-right",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1659",
@@ -30241,11 +29213,7 @@
       "name": "components/sd-tag/--removable/--size/sm/padding-left",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1660",
@@ -30283,11 +29251,7 @@
       "name": "components/sd-tag/--size/lg/_internal/padding-inline",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1660",
@@ -30325,11 +29289,7 @@
       "name": "components/sd-tag/--size/sm/_internal/padding-inline",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "TEXT_CONTENT",
-        "WIDTH_HEIGHT",
-        "GAP"
-      ],
+      "scopes": ["TEXT_CONTENT", "WIDTH_HEIGHT", "GAP"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1659",
@@ -30369,9 +29329,7 @@
       "name": "components/sd-chip/--neutral-low/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:215",
@@ -30411,9 +29369,7 @@
       "name": "components/sd-chip/--neutral-medium/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:216",
@@ -30453,9 +29409,7 @@
       "name": "components/sd-chip/--neutral-subtle/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:214",
@@ -30495,9 +29449,7 @@
       "name": "components/sd-chip/--neutral-high/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:217",
@@ -30537,9 +29489,7 @@
       "name": "components/sd-chip/--primary-subtle/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:193",
@@ -30579,9 +29529,7 @@
       "name": "components/sd-chip/--primary-high/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:196",
@@ -30621,9 +29569,7 @@
       "name": "components/sd-chip/--neutral-low/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:215",
@@ -30663,9 +29609,7 @@
       "name": "components/sd-chip/--neutral-medium/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:216",
@@ -30705,9 +29649,7 @@
       "name": "components/sd-chip/--neutral-high/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:217",
@@ -30747,9 +29689,7 @@
       "name": "components/sd-chip/--primary-high/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:196",
@@ -30789,9 +29729,7 @@
       "name": "components/sd-chip/--neutral-strong/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:218",
@@ -30831,9 +29769,7 @@
       "name": "components/sd-chip/--primary-low/color/outline-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -30877,9 +29813,7 @@
       "name": "components/sd-chip/--primary-medium/color/outline-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -30923,9 +29857,7 @@
       "name": "components/sd-chip/--primary-high/color/outline-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -30969,9 +29901,7 @@
       "name": "components/sd-chip/--primary-strong/color/outline-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31015,9 +29945,7 @@
       "name": "components/sd-chip/--neutral-low/color/outline-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31061,9 +29989,7 @@
       "name": "components/sd-chip/--neutral-medium/color/outline-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31107,9 +30033,7 @@
       "name": "components/sd-chip/--neutral-high/color/outline-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31153,9 +30077,7 @@
       "name": "components/sd-chip/--neutral-strong/color/outline-fill",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31199,9 +30121,7 @@
       "name": "components/sd-chip/--primary-subtle/color/filled-border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31245,9 +30165,7 @@
       "name": "components/sd-chip/--primary-low/color/filled-border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31291,9 +30209,7 @@
       "name": "components/sd-chip/--primary-medium/color/filled-border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31337,9 +30253,7 @@
       "name": "components/sd-chip/--primary-high/color/filled-border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31383,9 +30297,7 @@
       "name": "components/sd-chip/--neutral-subtle/color/filled-border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31429,9 +30341,7 @@
       "name": "components/sd-chip/--neutral-low/color/filled-border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31475,9 +30385,7 @@
       "name": "components/sd-chip/--neutral-medium/color/filled-border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31521,9 +30429,7 @@
       "name": "components/sd-chip/--neutral-high/color/filled-border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31567,9 +30473,7 @@
       "name": "components/sd-chip/--white/color/filled-border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31613,9 +30517,7 @@
       "name": "utilities/color/background/neutral-grey/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31659,9 +30561,7 @@
       "name": "utilities/color/background/neutral-blue/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31707,9 +30607,7 @@
       "name": "utilities/color/border/neutral-blue/default",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31755,9 +30653,7 @@
       "name": "utilities/color/background/white/translucent",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "a": 0,
@@ -31798,6 +30694,162 @@
       },
       "variableCollectionId": "VariableCollectionId:43174:55999"
     },
+    "VariableID:73305:1645": {
+      "codeSyntax": {},
+      "description": "",
+      "hiddenFromPublishing": true,
+      "id": "VariableID:73305:1645",
+      "key": "7f9b05d49de7ab861258d92a831c1586e91b473b",
+      "name": "components/sd-teaser/--primary-800/color/background",
+      "remote": false,
+      "resolvedType": "COLOR",
+      "scopes": ["FRAME_FILL", "SHAPE_FILL"],
+      "valuesByMode": {
+        "43174:13": {
+          "id": "VariableID:43979:201",
+          "type": "VARIABLE_ALIAS"
+        },
+        "43174:14": {
+          "id": "VariableID:43979:198",
+          "type": "VARIABLE_ALIAS"
+        },
+        "44883:0": {
+          "id": "VariableID:43979:201",
+          "type": "VARIABLE_ALIAS"
+        },
+        "56479:0": {
+          "id": "VariableID:43979:203",
+          "type": "VARIABLE_ALIAS"
+        },
+        "66194:0": {
+          "id": "VariableID:43979:203",
+          "type": "VARIABLE_ALIAS"
+        }
+      },
+      "variableCollectionId": "VariableCollectionId:43174:55999"
+    },
+    "VariableID:73305:1646": {
+      "codeSyntax": {},
+      "description": "",
+      "hiddenFromPublishing": true,
+      "id": "VariableID:73305:1646",
+      "key": "0ef331870803c779e3458f8e27049ade98c03968",
+      "name": "components/sd-flipcard/--primary-800/color/background",
+      "remote": false,
+      "resolvedType": "COLOR",
+      "scopes": ["FRAME_FILL", "SHAPE_FILL"],
+      "valuesByMode": {
+        "43174:13": {
+          "id": "VariableID:43979:201",
+          "type": "VARIABLE_ALIAS"
+        },
+        "43174:14": {
+          "id": "VariableID:43979:198",
+          "type": "VARIABLE_ALIAS"
+        },
+        "44883:0": {
+          "id": "VariableID:43979:201",
+          "type": "VARIABLE_ALIAS"
+        },
+        "56479:0": {
+          "id": "VariableID:43979:203",
+          "type": "VARIABLE_ALIAS"
+        },
+        "66194:0": {
+          "id": "VariableID:43979:203",
+          "type": "VARIABLE_ALIAS"
+        }
+      },
+      "variableCollectionId": "VariableCollectionId:43174:55999"
+    },
+    "VariableID:73305:1647": {
+      "codeSyntax": {},
+      "description": "",
+      "hiddenFromPublishing": true,
+      "id": "VariableID:73305:1647",
+      "key": "e1905bc137f141c6490b1ac823ffedee269ad2f4",
+      "name": "components/sd-teaser-media/--primary-800/color/background",
+      "remote": false,
+      "resolvedType": "COLOR",
+      "scopes": ["FRAME_FILL", "SHAPE_FILL"],
+      "valuesByMode": {
+        "43174:13": {
+          "a": 0.800000011920929,
+          "b": 0.1882352977991104,
+          "g": 0.08235294371843338,
+          "r": 0.019607843831181526
+        },
+        "43174:14": {
+          "a": 0.800000011920929,
+          "b": 0.5568627715110779,
+          "g": 0.2078431397676468,
+          "r": 0
+        },
+        "44883:0": {
+          "a": 0.800000011920929,
+          "b": 0.40392157435417175,
+          "g": 0.1764705926179886,
+          "r": 0
+        },
+        "56479:0": {
+          "a": 0.8999999761581421,
+          "b": 0.6627451181411743,
+          "g": 0.3607843220233917,
+          "r": 0
+        },
+        "66194:0": {
+          "a": 0.8999999761581421,
+          "b": 0.6666666865348816,
+          "g": 0.3529411852359772,
+          "r": 0
+        }
+      },
+      "variableCollectionId": "VariableCollectionId:43174:55999"
+    },
+    "VariableID:73305:1648": {
+      "codeSyntax": {},
+      "description": "",
+      "hiddenFromPublishing": true,
+      "id": "VariableID:73305:1648",
+      "key": "064733b58a2afd32ed23093ec4768c0f080247e9",
+      "name": "components/sd-teaser-media/--primary-800/--hover/color/background",
+      "remote": false,
+      "resolvedType": "COLOR",
+      "scopes": ["FRAME_FILL", "SHAPE_FILL"],
+      "valuesByMode": {
+        "43174:13": {
+          "a": 0.8999999761581421,
+          "b": 0.1882352977991104,
+          "g": 0.08235294371843338,
+          "r": 0.019607843831181526
+        },
+        "43174:14": {
+          "a": 0.8999999761581421,
+          "b": 0.5568627715110779,
+          "g": 0.2078431397676468,
+          "r": 0
+        },
+        "44883:0": {
+          "a": 0.8999999761581421,
+          "b": 0.40392157435417175,
+          "g": 0.1764705926179886,
+          "r": 0
+        },
+        "56479:0": {
+          "a": 0.949999988079071,
+          "b": 0.6627451181411743,
+          "g": 0.3607843220233917,
+          "r": 0
+        },
+        "66194:0": {
+          "a": 0.949999988079071,
+          "b": 0.6666666865348816,
+          "g": 0.3529411852359772,
+          "r": 0
+        }
+      },
+      "variableCollectionId": "VariableCollectionId:43174:55999"
+    },
     "VariableID:69194:8968": {
       "codeSyntax": {
         "WEB": "var(--sd-interactive--secondary-color-text)"
@@ -31809,9 +30861,7 @@
       "name": "components/interactive/--secondary/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:203",
@@ -32389,9 +31439,7 @@
       "name": "PSD/green/50",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43138:0": {
           "a": 1,
@@ -32451,9 +31499,7 @@
       "name": "PSD/green/250",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43138:0": {
           "a": 1,
@@ -32916,9 +31962,7 @@
       "name": "components/sd-audio/__wave/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:264",
@@ -32958,9 +32002,7 @@
       "name": "components/sd-meta/--light/--inverted/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:269",
@@ -33008,9 +32050,7 @@
       "name": "components/sd-media/--description/--inverted/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:269",
@@ -33052,9 +32092,7 @@
       "name": "components/sd-video/--description/--inverted/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:269",
@@ -33096,9 +32134,7 @@
       "name": "components/sd-interactive/--inverted/--hover/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:268",
@@ -33138,9 +32174,7 @@
       "name": "components/sd-interactive/--inverted/--active/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:269",
@@ -33180,9 +32214,7 @@
       "name": "components/sd-link/--inverted/--hover/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:268",
@@ -33226,9 +32258,7 @@
       "name": "components/sd-link/--inverted/--active/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:269",
@@ -33270,9 +32300,7 @@
       "name": "components/sd-footnotes/--inverted/color/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:269",
@@ -33332,9 +32360,7 @@
       "name": "components/sd-video/--play-button/border-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1678",
@@ -33374,9 +32400,7 @@
       "name": "components/sd-audio/--play-button/border-radius",
       "remote": false,
       "resolvedType": "FLOAT",
-      "scopes": [
-        "CORNER_RADIUS"
-      ],
+      "scopes": ["CORNER_RADIUS"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:44029:1678",
@@ -33416,9 +32440,7 @@
       "name": "components/sd-teaser-media/--primary/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:307",
@@ -33458,9 +32480,7 @@
       "name": "components/sd-teaser-media/--primary/--hover/color/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:308",
@@ -33500,9 +32520,7 @@
       "name": "components/sd-radio-button-group/color/border",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:252",
@@ -33542,9 +32560,7 @@
       "name": "utilities/color/border/neutral/700",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:220",
@@ -33584,9 +32600,7 @@
       "name": "components/sd-badge/--red/--inverted/background",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:251",
@@ -33626,9 +32640,7 @@
       "name": "components/sd-badge/--red/--inverted/text",
       "remote": false,
       "resolvedType": "COLOR",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
+      "scopes": ["ALL_SCOPES"],
       "valuesByMode": {
         "43174:13": {
           "id": "VariableID:43979:227",
@@ -33653,174 +32665,6 @@
         "72063:0": {
           "id": "VariableID:43979:227",
           "type": "VARIABLE_ALIAS"
-        }
-      },
-      "variableCollectionId": "VariableCollectionId:43174:55999"
-    },
-    "VariableID:73305:1645": {
-      "codeSyntax": {},
-      "description": "",
-      "hiddenFromPublishing": true,
-      "id": "VariableID:73305:1645",
-      "key": "7f9b05d49de7ab861258d92a831c1586e91b473b",
-      "name": "components/sd-teaser/--primary-800/color/background",
-      "remote": false,
-      "resolvedType": "COLOR",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "valuesByMode": {
-        "43174:13": {
-          "id": "VariableID:43979:201",
-          "type": "VARIABLE_ALIAS"
-        },
-        "43174:14": {
-          "id": "VariableID:43979:198",
-          "type": "VARIABLE_ALIAS"
-        },
-        "44883:0": {
-          "id": "VariableID:43979:201",
-          "type": "VARIABLE_ALIAS"
-        },
-        "56479:0": {
-          "id": "VariableID:43979:203",
-          "type": "VARIABLE_ALIAS"
-        },
-        "66194:0": {
-          "id": "VariableID:43979:203",
-          "type": "VARIABLE_ALIAS"
-        }
-      },
-      "variableCollectionId": "VariableCollectionId:43174:55999"
-    },
-    "VariableID:73305:1646": {
-      "codeSyntax": {},
-      "description": "",
-      "hiddenFromPublishing": true,
-      "id": "VariableID:73305:1646",
-      "key": "0ef331870803c779e3458f8e27049ade98c03968",
-      "name": "components/sd-flipcard/--primary-800/color/background",
-      "remote": false,
-      "resolvedType": "COLOR",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "valuesByMode": {
-        "43174:13": {
-          "id": "VariableID:43979:201",
-          "type": "VARIABLE_ALIAS"
-        },
-        "43174:14": {
-          "id": "VariableID:43979:198",
-          "type": "VARIABLE_ALIAS"
-        },
-        "44883:0": {
-          "id": "VariableID:43979:201",
-          "type": "VARIABLE_ALIAS"
-        },
-        "56479:0": {
-          "id": "VariableID:43979:203",
-          "type": "VARIABLE_ALIAS"
-        },
-        "66194:0": {
-          "id": "VariableID:43979:203",
-          "type": "VARIABLE_ALIAS"
-        }
-      },
-      "variableCollectionId": "VariableCollectionId:43174:55999"
-    },
-    "VariableID:73305:1647": {
-      "codeSyntax": {},
-      "description": "",
-      "hiddenFromPublishing": true,
-      "id": "VariableID:73305:1647",
-      "key": "e1905bc137f141c6490b1ac823ffedee269ad2f4",
-      "name": "components/sd-teaser-media/--primary-800/color/background",
-      "remote": false,
-      "resolvedType": "COLOR",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "valuesByMode": {
-        "43174:13": {
-          "a": 0.800000011920929,
-          "b": 0.1882352977991104,
-          "g": 0.08235294371843338,
-          "r": 0.019607843831181526
-        },
-        "43174:14": {
-          "a": 0.800000011920929,
-          "b": 0.5568627715110779,
-          "g": 0.2078431397676468,
-          "r": 0
-        },
-        "44883:0": {
-          "a": 0.800000011920929,
-          "b": 0.40392157435417175,
-          "g": 0.1764705926179886,
-          "r": 0
-        },
-        "56479:0": {
-          "a": 0.8999999761581421,
-          "b": 0.6627451181411743,
-          "g": 0.3607843220233917,
-          "r": 0
-        },
-        "66194:0": {
-          "a": 0.8999999761581421,
-          "b": 0.6666666865348816,
-          "g": 0.3529411852359772,
-          "r": 0
-        }
-      },
-      "variableCollectionId": "VariableCollectionId:43174:55999"
-    },
-    "VariableID:73305:1648": {
-      "codeSyntax": {},
-      "description": "",
-      "hiddenFromPublishing": true,
-      "id": "VariableID:73305:1648",
-      "key": "064733b58a2afd32ed23093ec4768c0f080247e9",
-      "name": "components/sd-teaser-media/--primary-800/--hover/color/background",
-      "remote": false,
-      "resolvedType": "COLOR",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "valuesByMode": {
-        "43174:13": {
-          "a": 0.8999999761581421,
-          "b": 0.1882352977991104,
-          "g": 0.08235294371843338,
-          "r": 0.019607843831181526
-        },
-        "43174:14": {
-          "a": 0.8999999761581421,
-          "b": 0.5568627715110779,
-          "g": 0.2078431397676468,
-          "r": 0
-        },
-        "44883:0": {
-          "a": 0.8999999761581421,
-          "b": 0.40392157435417175,
-          "g": 0.1764705926179886,
-          "r": 0
-        },
-        "56479:0": {
-          "a": 0.949999988079071,
-          "b": 0.6627451181411743,
-          "g": 0.3607843220233917,
-          "r": 0
-        },
-        "66194:0": {
-          "a": 0.949999988079071,
-          "b": 0.6666666865348816,
-          "g": 0.3529411852359772,
-          "r": 0
         }
       },
       "variableCollectionId": "VariableCollectionId:43174:55999"
