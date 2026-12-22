@@ -4,7 +4,7 @@ Use the `variant` attribute to display to change the appearance:
 - `container`: Highlighted tab and content linked to a background container, typically for specific sections like sub-pages or teasers
 
 ```html
-<div class="grid grid-cols-2 gap-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
   <sd-tab-group>
     <sd-tab slot="nav" panel="tab-1" variant="default">Default 1</sd-tab>
     <sd-tab-panel name="tab-1">

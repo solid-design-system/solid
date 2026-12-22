@@ -7,7 +7,7 @@ Use the `variant` attribute to use the appropriate teaser for your context:
 - `primary`
 
 ```html
-<div class="grid grid-cols-2 gap-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
   <sd-teaser variant="white" inset>
     <h3 slot="headline">Teaser with white background</h3>
     <p class="sd-paragraph">Lorem ipsum dolor sit amet, consetetur sadi pscing elitr, sed diam nonumy eirmod tempor.</p>

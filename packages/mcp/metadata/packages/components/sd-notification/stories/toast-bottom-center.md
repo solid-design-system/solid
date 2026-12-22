@@ -1,7 +1,7 @@
 Use the `toastStack` attribute with the value `bottom-center` to align the toast to the bottom center.
 
 ```html
-<div class="flex gap-2">
+<div class="flex flex-wrap gap-2">
   <sd-button variant="secondary" class="w-24" onclick="notifyBottomCenter('info')"> Info </sd-button>
   <sd-button variant="secondary" class="w-24" onclick="notifyBottomCenter('success')"> Success </sd-button>
   <sd-button variant="secondary" class="w-24" onclick="notifyBottomCenter('warning')">Warning</sd-button>

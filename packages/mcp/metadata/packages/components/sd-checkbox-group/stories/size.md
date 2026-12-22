@@ -4,7 +4,7 @@ Use the `size` attribute to change the size. This attribute affects the font-siz
 - `sm`
 
 ```html
-<div class="flex gap-12">
+<div class="flex flex-wrap gap-12">
   <sd-checkbox-group size="lg" label="Group label">
     <sd-checkbox value="1">Checkbox 1</sd-checkbox>
     <sd-checkbox value="2">Checkbox 2</sd-checkbox>

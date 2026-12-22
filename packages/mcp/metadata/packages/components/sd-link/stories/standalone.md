@@ -3,7 +3,7 @@ If true, the icon and text will be displayed side by side, each occupying its ow
 If false or not provided, the icon will be displayed inline within the text.
 
 ```html
-<div class="flex gap-12">
+<div class="flex flex-wrap gap-12">
   <div class="sd-prose">
     <ul>
       <li>

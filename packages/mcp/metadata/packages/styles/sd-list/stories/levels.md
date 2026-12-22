@@ -1,7 +1,7 @@
 List items can be nested up to 3 levels.
 
 ```html
-<div class="grid grid-cols-2 gap-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
   <ul class="sd-list">
     <li>
       Unordered list level 1

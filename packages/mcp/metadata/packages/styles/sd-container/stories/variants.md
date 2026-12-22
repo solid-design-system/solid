@@ -8,7 +8,7 @@ Use the `sd-container--variant-*` classes for alternative appearances:
 - `sd-container--variant-white`
 
 ```html
-<div class="grid grid-cols-2 gap-4">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
   <div class="sd-container">
     <div class="slot slot--border slot--text h-12">Default slot</div>
   </div>

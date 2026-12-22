@@ -5,7 +5,7 @@ Use the `variant` attribute to change the appearance of the marker:
 - `cluster`: Used to show multiple locations on the map
 
 ```html
-<div class="flex items-center gap-12">
+<div class="flex flex-wrap items-center gap-12">
   <sd-map-marker>
     <span class="sr-only">Pinned Location</span>
   </sd-map-marker>

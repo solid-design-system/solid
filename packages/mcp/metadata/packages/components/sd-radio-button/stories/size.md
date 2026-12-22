@@ -5,7 +5,7 @@ Use the `size` attribute to change the size:
 - `sm`
 
 ```html
-<div class="flex flex-col gap-12">
+<div class="flex flex-wrap gap-12">
   <sd-radio-group value="1" size="lg">
     <sd-radio-button value="1">
       <sd-icon name="system/image" slot="icon"></sd-icon>

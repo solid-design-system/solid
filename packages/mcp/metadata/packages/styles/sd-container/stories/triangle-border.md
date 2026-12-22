@@ -6,7 +6,7 @@ Use the `sd-container--triangle-*-border` classes to create a triangle with a bo
 - `sd-container--triangle-left-border`
 
 ```html
-<div class="grid grid-cols-2 gap-4">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
   <div class="sd-container sd-container--variant-border-neutral-400 sd-container--triangle-top-border">
     <div class="slot slot--border slot--text h-12">Default slot</div>
   </div>
