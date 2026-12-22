@@ -1,5 +1,17 @@
 # Changelog
 
+## 7.7.0-next.1
+
+### Minor Changes
+
+- Added the PSD theme. _[`#3470`](https://github.com/solid-design-system/solid/pull/3470) [`32d0d6d`](https://github.com/solid-design-system/solid/commit/32d0d6da07de1cb22e0ac8c18ba56e851a3a73fa) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
+## 7.6.2-next.0
+
+### Patch Changes
+
+- Updated the `checkbox-group` templates with realistic content, added a parent checkbox that selects all options in the selectable example, and made the error example responsive with the error text shown by default. _[`#3481`](https://github.com/solid-design-system/solid/pull/3481) [`7e768d8`](https://github.com/solid-design-system/solid/commit/7e768d8413ed420d1c5a62d611fadb1421bd519f) [@MartaPintoTeixeira](https://github.com/MartaPintoTeixeira)_
+
 ## 7.6.1
 
 ## 7.6.0
