@@ -1,5 +1,11 @@
 # @solid-design-system/docs
 
+## 3.11.0-next.3
+
+### Minor Changes
+
+- Remove autocomplete template. _[`#3428`](https://github.com/solid-design-system/solid/pull/3428) [`abe7c62`](https://github.com/solid-design-system/solid/commit/abe7c6219c6764f41ea012968187538b80260950) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
 ## 3.11.0-next.2
 
 ### Patch Changes
