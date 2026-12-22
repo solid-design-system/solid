@@ -6,7 +6,7 @@ Use the `size` attribute to change the option’s size:
   This will be inherited automatically from the size attribute of the parent `sd-select`.
 
 ```html
-<div class="flex flex-row gap-4 h-[260px]">
+<div class="flex flex-wrap gap-4 h-[260px]">
   <sd-select label="Large" placeholder="Please select" placement="bottom" max-options-visible="3">
     <sd-option value="option-1" size="lg">option 1</sd-option>
     <sd-option value="option-2" size="lg">option 2</sd-option>

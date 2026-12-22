@@ -29,7 +29,7 @@ Use the `toastStack` attribute to change the position of the toast notifications
 Use the `toastStack` attribute with the value `top-right` to align the toast to the top right.
 
 ```html
-<div class="flex gap-2">
+<div class="flex flex-wrap gap-2">
   <sd-button variant="secondary" class="w-24" onclick="notify('info')"> Info </sd-button>
   <sd-button variant="secondary" class="w-24" onclick="notify('success')"> Success </sd-button>
   <sd-button variant="secondary" class="w-24" onclick="notify('warning')">Warning</sd-button>

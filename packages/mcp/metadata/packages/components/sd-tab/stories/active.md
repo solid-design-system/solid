@@ -1,7 +1,7 @@
 Use the `active` attribute to toggle the active state.
 
 ```html
-<div class="grid grid-cols-2 gap-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
   <sd-tab-group activation="auto" id="active">
     <sd-tab slot="nav" panel="tab-1" variant="default">Default 1</sd-tab>
     <sd-tab-panel name="tab-1">

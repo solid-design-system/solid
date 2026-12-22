@@ -1,5 +1,11 @@
 # @solid-design-system/docs
 
+## 3.11.0-next.2
+
+### Patch Changes
+
+- Improve mobile view for the components `sd-button`, `sd-carousel`, `sd-checkbox-group`, `sd-checkbox`, `sd-datepicker`, `sd-flipcard`, `sd-link`, `sd-loader`, `sd-map-marker`, `sd-notification`, `sd-optgroup`, `sd-option`, `sd-progress-bar`, `sd-radio-button`, `sd-radio-group`, `sd-radio`, `sd-scrollable`, `sd-skeleton`, `sd-step`, `sd-tab`, `sd-tag`, and `sd-teaser`; and styles `sd-chip`, `sd-container`, `sd-copyright`, `sd-interactive`, `sd-list`, `sd-pagination`, and `sd-table`. _[`#3434`](https://github.com/solid-design-system/solid/pull/3434) [`5904f56`](https://github.com/solid-design-system/solid/commit/5904f569a422be2d1b8388c81367058ca4ea1369) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
 ## 3.11.0-next.1
 
 ### Minor Changes

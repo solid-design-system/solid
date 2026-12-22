@@ -23,7 +23,7 @@ Use the `sd-interactive--reset` class to reset the default browser styles of e. 
     background-color: rgb(204, 204, 204);
   }
 </style>
-<div class="flex flex-row gap-8">
+<div class="flex flex-wrap gap-8">
   <button class="sd-interactive" title="Action name">Default</button>
   <button class="sd-interactive sd-interactive--reset" title="Action name">Reset</button>
 </div>

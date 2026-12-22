@@ -5,7 +5,7 @@ Use the `&--color-*` classes to switch between color families:
 - `sd-chip--color-white`
 
 ```html
-<div class="flex gap-12 items-center">
+<div class="flex flex-wrap gap-12 items-center">
   <div class="sd-chip sd-chip--color-primary">primary</div>
   <div class="sd-chip sd-chip--color-neutral">neutral</div>
   <div class="sd-chip sd-chip--color-white">white</div>

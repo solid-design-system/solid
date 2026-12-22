@@ -6,7 +6,7 @@ Use the `variant` attribute to set the color variant for front or back:
 - `gradient-dark`
 
 ```html
-<div class="grid grid-cols-2 gap-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
   <sd-flipcard flip-direction="horizontal" front-variant="primary" back-variant="primary">
     <p slot="front" class="slot slot--border slot--text slot--inverted h-12 w-full">Front slot</p>
     <p slot="back" class="slot slot--border slot--text slot--inverted h-12 w-full">Back slot</p>

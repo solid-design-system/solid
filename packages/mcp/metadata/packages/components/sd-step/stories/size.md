@@ -5,7 +5,7 @@ Use the `size` attribute to set the size of a step:
 - `xs` (only available with vertical orientation)
 
 ```html
-<div class="flex gap-12 w-min-content">
+<div class="flex flex-wrap gap-12 w-min-content">
   <sd-step size="lg">
     <span slot="label">Large</span>
   </sd-step>
