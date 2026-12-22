@@ -1,5 +1,20 @@
 # @solid-design-system/styles
 
+## 7.7.0-next.1
+
+### Minor Changes
+
+- Added PSD theme: _[`#3470`](https://github.com/solid-design-system/solid/pull/3470) [`32d0d6d`](https://github.com/solid-design-system/solid/commit/32d0d6da07de1cb22e0ac8c18ba56e851a3a73fa) [@auroraVasconcelos](https://github.com/auroraVasconcelos)_
+
+  ```
+  - `sd-footnotes`: new `--sd-footnotes--inverted-color-text` CSS property
+  - `sd-interactive`: new `--sd-interactive--inverted--hover-color-text` and `--sd-interactive--inverted--active-color-text` CSS properties
+  - `sd-media`: new `--sd-media--description--inverted-color-text` CSS property
+  - `sd-meta`: new `--sd-meta--light--inverted-color-text` CSS property
+  ```
+
+## 7.6.2-next.0
+
 ## 7.6.1
 
 ## 7.6.0

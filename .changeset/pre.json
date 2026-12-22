@@ -1,0 +1,24 @@
+{
+  "mode": "pre",
+  "tag": "next",
+  "initialVersions": {
+    "@solid-design-system/components": "7.6.1",
+    "@solid-design-system/docs": "3.10.1",
+    "@solid-design-system/eslint-plugin": "1.0.8",
+    "@solid-design-system/mcp": "7.6.1",
+    "@solid-design-system/placeholders": "3.2.0",
+    "@solid-design-system/styles": "7.6.1",
+    "@solid-design-system/theming": "1.2.2",
+    "@solid-design-system/tokens": "7.6.1",
+    "@solid-design-system/versioning": "1.0.2"
+  },
+  "changesets": [
+    "chatty-ravens-chew",
+    "clever-plants-shave",
+    "funny-spies-know",
+    "quiet-tokens-grow",
+    "some-poems-follow",
+    "spicy-kiwis-read",
+    "stale-icons-jog"
+  ]
+}

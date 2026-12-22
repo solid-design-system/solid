@@ -54,6 +54,7 @@
   --border-color-neutral-400: rgba(var(--sd-color-border-neutral-400, 195 195 195));
   --border-color-neutral-500: rgba(var(--sd-color-border-neutral-500, 174 174 174));
   --border-color-neutral-600: rgba(var(--sd-color-border-neutral-600, 136 136 136));
+  --border-color-neutral-700: rgba(var(--sd-color-border-neutral-700, 104 104 104));
   --border-color-neutral-800: rgba(var(--sd-color-border-neutral-800, 81 81 81));
   --border-color-neutral-blue: rgba(var(--sd-color-border-neutral-blue, 255 255 255 / 0));
   --border-color-primary-100: rgba(var(--sd-color-border-primary-100, 236 240 249));
