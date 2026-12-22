@@ -1,5 +1,11 @@
 # @solid-design-system/docs
 
+## 3.10.1
+
+### Patch Changes
+
+- Updated the `sd-combobox` and `sd-select` stories to state that the `floating-label` variant should always be combined with `sm` tags. _[`#3415`](https://github.com/solid-design-system/solid/pull/3415) [`2464ee8`](https://github.com/solid-design-system/solid/commit/2464ee8b36676b90e927b2d48a15036cff53952c) [@MartaPintoTeixeira](https://github.com/MartaPintoTeixeira)_
+
 ## 3.10.0
 
 ### Minor Changes
