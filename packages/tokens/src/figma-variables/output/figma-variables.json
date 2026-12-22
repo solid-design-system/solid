@@ -4814,7 +4814,7 @@
         "_docs": {
           "description": "Used in: sd-tab, sd-navigation-item and sd-menu",
           "type": "string",
-          "value": "ℹ️ See description"
+          "value": "\u2139\ufe0f See description"
         }
       },
       "sd-badge": {
@@ -5560,6 +5560,22 @@
             "value": "{ui-light.utilities.color.primary.default}"
           }
         },
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "rgba(5, 21, 48, 0.80)"
+            }
+          },
+          "--hover": {
+            "color": {
+              "background": {
+                "type": "color",
+                "value": "rgba(5, 21, 48, 0.90)"
+              }
+            }
+          }
+        },
         "--primary": {
           "color": {
             "background": {
@@ -5607,6 +5623,14 @@
         "border-radius": {
           "type": "float",
           "value": "0"
+        },
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "{ui-light.utilities.color.primary.800}"
+            }
+          }
         }
       },
       "sd-carousel": {
@@ -6016,6 +6040,16 @@
                 "type": "color",
                 "value": "{ui-light.utilities.color.accent.default}"
               }
+            }
+          }
+        }
+      },
+      "sd-flipcard": {
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "{ui-light.utilities.color.primary.800}"
             }
           }
         }
@@ -9419,6 +9453,22 @@
             "value": "{ui-dark.utilities.color.white.default}"
           }
         },
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "rgba(0, 53, 142, 0.80)"
+            }
+          },
+          "--hover": {
+            "color": {
+              "background": {
+                "type": "color",
+                "value": "rgba(0, 53, 142, 0.90)"
+              }
+            }
+          }
+        },
         "--primary": {
           "color": {
             "background": {
@@ -9466,6 +9516,14 @@
         "border-radius": {
           "type": "float",
           "value": "0"
+        },
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "{ui-dark.utilities.color.primary.600}"
+            }
+          }
         }
       },
       "sd-carousel": {
@@ -9875,6 +9933,16 @@
                 "type": "color",
                 "value": "{ui-dark.utilities.color.accent.default}"
               }
+            }
+          }
+        }
+      },
+      "sd-flipcard": {
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "{ui-dark.utilities.color.primary.600}"
             }
           }
         }
@@ -13278,6 +13346,22 @@
             "value": "{vb.utilities.color.neutral.600}"
           }
         },
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "rgba(0, 45, 103, 0.80)"
+            }
+          },
+          "--hover": {
+            "color": {
+              "background": {
+                "type": "color",
+                "value": "rgba(0, 45, 103, 0.90)"
+              }
+            }
+          }
+        },
         "--primary": {
           "color": {
             "background": {
@@ -13325,6 +13409,14 @@
         "border-radius": {
           "type": "float",
           "value": "0"
+        },
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "{vb.utilities.color.primary.800}"
+            }
+          }
         }
       },
       "sd-carousel": {
@@ -13734,6 +13826,16 @@
                 "type": "color",
                 "value": "{vb.utilities.color.white.default}"
               }
+            }
+          }
+        }
+      },
+      "sd-flipcard": {
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "{vb.utilities.color.primary.800}"
             }
           }
         }
@@ -17137,6 +17239,22 @@
             "value": "{sp.utilities.color.neutral.600}"
           }
         },
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "rgba(0, 90, 170, 0.90)"
+            }
+          },
+          "--hover": {
+            "color": {
+              "background": {
+                "type": "color",
+                "value": "rgba(0, 90, 170, 0.95)"
+              }
+            }
+          }
+        },
         "--primary": {
           "color": {
             "background": {
@@ -17184,6 +17302,14 @@
         "border-radius": {
           "type": "float",
           "value": "0"
+        },
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "{sp.utilities.color.primary.default}"
+            }
+          }
         }
       },
       "sd-carousel": {
@@ -17593,6 +17719,16 @@
                 "type": "color",
                 "value": "{sp.utilities.color.white.default}"
               }
+            }
+          }
+        }
+      },
+      "sd-flipcard": {
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "{sp.utilities.color.primary.default}"
             }
           }
         }
@@ -24855,6 +24991,22 @@
             "value": "{bb.utilities.color.primary.default}"
           }
         },
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "rgba(0, 92, 169, 0.90)"
+            }
+          },
+          "--hover": {
+            "color": {
+              "background": {
+                "type": "color",
+                "value": "rgba(0, 92, 169, 0.95)"
+              }
+            }
+          }
+        },
         "--primary": {
           "color": {
             "background": {
@@ -24902,6 +25054,14 @@
         "border-radius": {
           "type": "float",
           "value": "0"
+        },
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "{bb.utilities.color.primary.default}"
+            }
+          }
         }
       },
       "sd-carousel": {
@@ -25311,6 +25471,16 @@
                 "type": "color",
                 "value": "{bb.utilities.color.white.default}"
               }
+            }
+          }
+        }
+      },
+      "sd-flipcard": {
+        "--primary-800": {
+          "color": {
+            "background": {
+              "type": "color",
+              "value": "{bb.utilities.color.primary.default}"
             }
           }
         }
