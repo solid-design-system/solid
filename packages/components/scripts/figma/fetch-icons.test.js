@@ -55,7 +55,7 @@ test('maps allowlists, automatically skips incomplete collections and includes c
   const assets = selectAssets(fixture(), 'all', skipped);
   assert.equal(assets.filter(asset => asset.path.startsWith('bundled/_internal/')).length, 28);
   assert.equal(assets.filter(asset => asset.path.startsWith('bundled/sd-status-assets/')).length, 7);
-  assert.equal(assets.filter(asset => asset.path.includes('/internal/')).length, 84);
+  assert.equal(assets.filter(asset => asset.path.includes('/internal/')).length, 112);
   assert.equal(assets.find(asset => asset.path === 'bundled/_internal/risk.svg').id, 'warning-UI-false');
   assert.equal(assets.find(asset => asset.path.endsWith('/status-questionmark.svg')).id, 'status-question-mark-sm');
   assert(!assets.some(asset => asset.path.includes('union-investment') || asset.path.includes('brand-logo')));
@@ -64,13 +64,13 @@ test('maps allowlists, automatically skips incomplete collections and includes c
     skipped,
     ['coins', 'people-files'].map(name => ({
       collection: `${prefixes.content}${name}`,
-      missingThemes: ['VB', 'SP']
+      missingThemes: ['VB', 'SP', 'PSD']
     }))
   );
   const complete = [
     ...fixture(),
     ...['coins', 'people-files'].flatMap(name =>
-      ['VB', 'SP'].map(theme => ({
+      ['VB', 'SP', 'PSD'].map(theme => ({
         id: `${name}-${theme}`,
         name: `${prefixes.content}${name}/set=${theme}`
       }))
@@ -78,7 +78,7 @@ test('maps allowlists, automatically skips incomplete collections and includes c
   ];
   const completedWarnings = [];
   const completedAssets = selectAssets(complete, 'celum', completedWarnings);
-  assert.equal(completedAssets.filter(asset => /\/(coins|people-files)\.svg$/.test(asset.path)).length, 6);
+  assert.equal(completedAssets.filter(asset => /\/(coins|people-files)\.svg$/.test(asset.path)).length, 8);
   assert.deepEqual(completedWarnings, []);
   const incompleteSystem = { id: 'public-BB', name: `${prefixes.system}public-only/set=BB` };
   const systemWarnings = [];

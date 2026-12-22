@@ -1,3 +1,4 @@
+<sd-notification variant="warning" open>The CSS custom properties <b>--sd-badge--green-color--inverted-background</b> and <b>--sd-badge--green-color--inverted-text</b> are deprecated and will be removed in the next breaking release. Please use <b>--sd-badge--green--inverted-color-background</b> and <b>--sd-badge--green--inverted-color-text</b> instead.</sd-notification>
 **Known browser issues:**
 
 - When the `sd-badge` with `role="status"` is placed inside a `sd-button`, Safari is not announcing any update
